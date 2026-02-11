@@ -1,0 +1,306 @@
+{
+  "language": "it",
+  "level": "A1",
+  "units": [
+    {
+      "id": "it_a1_u1",
+      "title": "Greetings",
+      "lessons": [
+        {
+          "id": "it_a1_u1_l1",
+          "title": "Hello and Goodbye",
+          "items": [
+            {
+              "id": "it_ciao",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "it",
+              "type": "phrase",
+              "text": "Ciao",
+              "translation": "Hi / Bye",
+              "pos": "interjection",
+              "tags": ["A1", "greetings"]
+            },
+            {
+              "id": "it_buongiorno",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "it",
+              "type": "phrase",
+              "text": "Buongiorno",
+              "translation": "Good morning",
+              "pos": "interjection",
+              "tags": ["A1", "greetings"]
+            },
+            {
+              "id": "it_buonasera",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "it",
+              "type": "phrase",
+              "text": "Buonasera",
+              "translation": "Good evening",
+              "pos": "interjection",
+              "tags": ["A1", "greetings"]
+            },
+            {
+              "id": "it_arrivederci",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "it",
+              "type": "phrase",
+              "text": "Arrivederci",
+              "translation": "Goodbye",
+              "pos": "phrase",
+              "tags": ["A1", "greetings"]
+            },
+            {
+              "id": "it_a_presto",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "it",
+              "type": "phrase",
+              "text": "A presto",
+              "translation": "See you soon",
+              "pos": "phrase",
+              "tags": ["A1", "greetings"]
+            }
+          ]
+        },
+        {
+          "id": "it_a1_u1_l2",
+          "title": "Introductions",
+          "items": [
+            {
+              "id": "it_mi_chiamo",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "it",
+              "type": "phrase",
+              "text": "Mi chiamo ...",
+              "translation": "My name is ...",
+              "pos": "phrase",
+              "tags": ["A1", "introductions"]
+            },
+            {
+              "id": "it_come_stai",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "it",
+              "type": "phrase",
+              "text": "Come stai?",
+              "translation": "How are you? (informal)",
+              "pos": "phrase",
+              "tags": ["A1", "introductions"]
+            },
+            {
+              "id": "it_come_sta",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "it",
+              "type": "phrase",
+              "text": "Come sta?",
+              "translation": "How are you? (formal)",
+              "pos": "phrase",
+              "tags": ["A1", "introductions"]
+            },
+            {
+              "id": "it_sto_bene",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "it",
+              "type": "phrase",
+              "text": "Sto bene.",
+              "translation": "I am fine.",
+              "pos": "phrase",
+              "tags": ["A1", "introductions"]
+            },
+            {
+              "id": "it_piacere",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "it",
+              "type": "phrase",
+              "text": "Piacere.",
+              "translation": "Nice to meet you.",
+              "pos": "phrase",
+              "tags": ["A1", "introductions"]
+            },
+            {
+              "id": "it_e_tu",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "it",
+              "type": "phrase",
+              "text": "E tu?",
+              "translation": "And you? (informal)",
+              "pos": "phrase",
+              "tags": ["A1", "introductions"]
+            },
+            {
+              "id": "it_e_lei",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "it",
+              "type": "phrase",
+              "text": "E Lei?",
+              "translation": "And you? (formal)",
+              "pos": "phrase",
+              "tags": ["A1", "introductions"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "it_a1_u2",
+      "title": "Basics",
+      "lessons": [
+        {
+          "id": "it_a1_u2_l1",
+          "title": "Please and Thanks",
+          "items": [
+            {
+              "id": "it_grazie",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "it",
+              "type": "word",
+              "text": "Grazie",
+              "translation": "Thank you",
+              "pos": "interjection",
+              "tags": ["A1", "polite"]
+            },
+            {
+              "id": "it_grazie_mille",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "it",
+              "type": "phrase",
+              "text": "Grazie mille",
+              "translation": "Thank you very much",
+              "pos": "phrase",
+              "tags": ["A1", "polite"]
+            },
+            {
+              "id": "it_per_favore",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "it",
+              "type": "phrase",
+              "text": "Per favore",
+              "translation": "Please",
+              "pos": "phrase",
+              "tags": ["A1", "polite"]
+            },
+            {
+              "id": "it_prego",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "it",
+              "type": "word",
+              "text": "Prego",
+              "translation": "You are welcome / Please",
+              "pos": "interjection",
+              "tags": ["A1", "polite"]
+            },
+            {
+              "id": "it_mi_scusi",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "it",
+              "type": "phrase",
+              "text": "Mi scusi",
+              "translation": "Excuse me (formal)",
+              "pos": "phrase",
+              "tags": ["A1", "polite"]
+            }
+          ]
+        },
+        {
+          "id": "it_a1_u2_l2",
+          "title": "Numbers 1-5",
+          "items": [
+            {
+              "id": "it_uno",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "it",
+              "type": "word",
+              "text": "uno",
+              "translation": "one",
+              "pos": "number",
+              "tags": ["A1", "numbers"]
+            },
+            {
+              "id": "it_due",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "it",
+              "type": "word",
+              "text": "due",
+              "translation": "two",
+              "pos": "number",
+              "tags": ["A1", "numbers"]
+            },
+            {
+              "id": "it_tre",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "it",
+              "type": "word",
+              "text": "tre",
+              "translation": "three",
+              "pos": "number",
+              "tags": ["A1", "numbers"]
+            },
+            {
+              "id": "it_quattro",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "it",
+              "type": "word",
+              "text": "quattro",
+              "translation": "four",
+              "pos": "number",
+              "tags": ["A1", "numbers"]
+            },
+            {
+              "id": "it_cinque",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "it",
+              "type": "word",
+              "text": "cinque",
+              "translation": "five",
+              "pos": "number",
+              "tags": ["A1", "numbers"]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

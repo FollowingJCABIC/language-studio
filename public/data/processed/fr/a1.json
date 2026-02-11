@@ -1,0 +1,1137 @@
+{
+  "language": "fr",
+  "level": "A1",
+  "units": [
+    {
+      "id": "fr_a1_u1",
+      "title": "Greetings",
+      "lessons": [
+        {
+          "id": "fr_a1_u1_l1",
+          "title": "Hello and Goodbye",
+          "items": [
+            {
+              "id": "fr_bonjour",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "Bonjour",
+              "translation": "Hello",
+              "pos": "interjection",
+              "tags": [
+                "A1",
+                "greetings"
+              ]
+            },
+            {
+              "id": "fr_salut",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "Salut",
+              "translation": "Hi",
+              "pos": "interjection",
+              "tags": [
+                "A1",
+                "greetings"
+              ]
+            },
+            {
+              "id": "fr_au_revoir",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "Au revoir",
+              "translation": "Goodbye",
+              "pos": "phrase",
+              "tags": [
+                "A1",
+                "greetings"
+              ]
+            },
+            {
+              "id": "fr_a_bientot",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "À bientôt",
+              "translation": "See you soon",
+              "pos": "phrase",
+              "tags": [
+                "A1",
+                "greetings"
+              ]
+            },
+            {
+              "id": "fr_bonsoir",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "Bonsoir",
+              "translation": "Good evening",
+              "pos": "interjection",
+              "tags": [
+                "A1",
+                "greetings"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "fr_a1_u1_l2",
+          "title": "Introductions",
+          "items": [
+            {
+              "id": "fr_je_mappelle",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "Je m'appelle ...",
+              "translation": "My name is ...",
+              "pos": "phrase",
+              "tags": [
+                "A1",
+                "introductions"
+              ]
+            },
+            {
+              "id": "fr_comment_ca_va",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "Comment ça va ?",
+              "translation": "How are you?",
+              "pos": "phrase",
+              "tags": [
+                "A1",
+                "introductions"
+              ]
+            },
+            {
+              "id": "fr_ca_va_bien",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "Ça va bien.",
+              "translation": "I am fine.",
+              "pos": "phrase",
+              "tags": [
+                "A1",
+                "introductions"
+              ]
+            },
+            {
+              "id": "fr_enchante",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "Enchanté.",
+              "translation": "Nice to meet you.",
+              "pos": "phrase",
+              "tags": [
+                "A1",
+                "introductions"
+              ]
+            },
+            {
+              "id": "fr_et_vous",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "Et vous ?",
+              "translation": "And you? (formal)",
+              "pos": "phrase",
+              "tags": [
+                "A1",
+                "introductions"
+              ]
+            },
+            {
+              "id": "fr_et_toi",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "Et toi ?",
+              "translation": "And you? (informal)",
+              "pos": "phrase",
+              "tags": [
+                "A1",
+                "introductions"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr_a1_u2",
+      "title": "Basics",
+      "lessons": [
+        {
+          "id": "fr_a1_u2_l1",
+          "title": "Please and Thanks",
+          "items": [
+            {
+              "id": "fr_merci",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "word",
+              "text": "Merci",
+              "translation": "Thank you",
+              "pos": "interjection",
+              "tags": [
+                "A1",
+                "polite"
+              ]
+            },
+            {
+              "id": "fr_merci_beaucoup",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "Merci beaucoup",
+              "translation": "Thank you very much",
+              "pos": "phrase",
+              "tags": [
+                "A1",
+                "polite"
+              ]
+            },
+            {
+              "id": "fr_sil_vous_plait",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "S'il vous plaît",
+              "translation": "Please (formal)",
+              "pos": "phrase",
+              "tags": [
+                "A1",
+                "polite"
+              ]
+            },
+            {
+              "id": "fr_sil_te_plait",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "S'il te plaît",
+              "translation": "Please (informal)",
+              "pos": "phrase",
+              "tags": [
+                "A1",
+                "polite"
+              ]
+            },
+            {
+              "id": "fr_de_rien",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "De rien",
+              "translation": "You are welcome",
+              "pos": "phrase",
+              "tags": [
+                "A1",
+                "polite"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "fr_a1_u2_l2",
+          "title": "Numbers 1-5",
+          "items": [
+            {
+              "id": "fr_un",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "word",
+              "text": "un",
+              "translation": "one",
+              "pos": "number",
+              "tags": [
+                "A1",
+                "numbers"
+              ]
+            },
+            {
+              "id": "fr_deux",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "word",
+              "text": "deux",
+              "translation": "two",
+              "pos": "number",
+              "tags": [
+                "A1",
+                "numbers"
+              ]
+            },
+            {
+              "id": "fr_trois",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "word",
+              "text": "trois",
+              "translation": "three",
+              "pos": "number",
+              "tags": [
+                "A1",
+                "numbers"
+              ]
+            },
+            {
+              "id": "fr_quatre",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "word",
+              "text": "quatre",
+              "translation": "four",
+              "pos": "number",
+              "tags": [
+                "A1",
+                "numbers"
+              ]
+            },
+            {
+              "id": "fr_cinq",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "word",
+              "text": "cinq",
+              "translation": "five",
+              "pos": "number",
+              "tags": [
+                "A1",
+                "numbers"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr_a1_gen_u1",
+      "title": "Expansion: Cafe Basics",
+      "lessons": [
+        {
+          "id": "fr_a1_gen_u1_l1",
+          "title": "Cafe Basics: Core Vocabulary",
+          "items": [
+            {
+              "id": "fr_a1_gen_u1_l1_i1",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "word",
+              "text": "le cafe",
+              "translation": "coffee",
+              "pos": "noun",
+              "tags": [
+                "A1",
+                "cafe"
+              ]
+            },
+            {
+              "id": "fr_a1_gen_u1_l1_i2",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "word",
+              "text": "le cafe du coin",
+              "translation": "the neighborhood cafe",
+              "pos": "noun",
+              "tags": [
+                "A1",
+                "cafe"
+              ]
+            },
+            {
+              "id": "fr_a1_gen_u1_l1_i3",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "word",
+              "text": "commander",
+              "translation": "ordering",
+              "pos": "verb",
+              "tags": [
+                "A1",
+                "cafe"
+              ]
+            },
+            {
+              "id": "fr_a1_gen_u1_l1_i4",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "Je parle avec le serveur.",
+              "translation": "I speak with the waiter.",
+              "pos": "phrase",
+              "tags": [
+                "A1",
+                "cafe"
+              ]
+            },
+            {
+              "id": "fr_a1_gen_u1_l1_i5",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "J'etudie le cafe le matin.",
+              "translation": "I study coffee in the morning.",
+              "pos": "phrase",
+              "tags": [
+                "A1",
+                "cafe"
+              ]
+            },
+            {
+              "id": "fr_a1_gen_u1_l1_i6",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "J'utilise le cafe du coin pour pratiquer commander.",
+              "translation": "I use the neighborhood cafe to practice ordering.",
+              "pos": "phrase",
+              "tags": [
+                "A1",
+                "cafe"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "fr_a1_gen_u1_l2",
+          "title": "Cafe Basics: Useful Questions",
+          "items": [
+            {
+              "id": "fr_a1_gen_u1_l2_i1",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "Ou se trouve le cafe du coin ?",
+              "translation": "Where is the neighborhood cafe?",
+              "pos": "phrase",
+              "tags": [
+                "A1",
+                "cafe"
+              ]
+            },
+            {
+              "id": "fr_a1_gen_u1_l2_i2",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "Quand commences-tu commander ?",
+              "translation": "When do you start ordering?",
+              "pos": "phrase",
+              "tags": [
+                "A1",
+                "cafe"
+              ]
+            },
+            {
+              "id": "fr_a1_gen_u1_l2_i3",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "Avec qui discutes-tu de le cafe ?",
+              "translation": "Who do you discuss coffee with?",
+              "pos": "phrase",
+              "tags": [
+                "A1",
+                "cafe"
+              ]
+            },
+            {
+              "id": "fr_a1_gen_u1_l2_i4",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "Combien de temps consacres-tu a commander ?",
+              "translation": "How much time do you dedicate to ordering?",
+              "pos": "phrase",
+              "tags": [
+                "A1",
+                "cafe"
+              ]
+            },
+            {
+              "id": "fr_a1_gen_u1_l2_i5",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "Peux-tu expliquer le cafe simplement ?",
+              "translation": "Can you explain coffee simply?",
+              "pos": "phrase",
+              "tags": [
+                "A1",
+                "cafe"
+              ]
+            },
+            {
+              "id": "fr_a1_gen_u1_l2_i6",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "Pourquoi choisis-tu le cafe du coin ?",
+              "translation": "Why do you choose the neighborhood cafe?",
+              "pos": "phrase",
+              "tags": [
+                "A1",
+                "cafe"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "fr_a1_gen_u1_l3",
+          "title": "Cafe Basics: Everyday Responses",
+          "items": [
+            {
+              "id": "fr_a1_gen_u1_l3_i1",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "En general, je commence commander le matin.",
+              "translation": "In general, I start ordering in the morning.",
+              "pos": "phrase",
+              "tags": [
+                "A1",
+                "cafe"
+              ]
+            },
+            {
+              "id": "fr_a1_gen_u1_l3_i2",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "Je prefere le cafe du coin parce que c'est pratique.",
+              "translation": "I prefer the neighborhood cafe because it is practical.",
+              "pos": "phrase",
+              "tags": [
+                "A1",
+                "cafe"
+              ]
+            },
+            {
+              "id": "fr_a1_gen_u1_l3_i3",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "J'en parle souvent avec le serveur.",
+              "translation": "I often talk about it with the waiter.",
+              "pos": "phrase",
+              "tags": [
+                "A1",
+                "cafe"
+              ]
+            },
+            {
+              "id": "fr_a1_gen_u1_l3_i4",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "Je veux progresser en commander.",
+              "translation": "I want to improve in ordering.",
+              "pos": "phrase",
+              "tags": [
+                "A1",
+                "cafe"
+              ]
+            },
+            {
+              "id": "fr_a1_gen_u1_l3_i5",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "J'ai besoin de plus de pratique sur le cafe.",
+              "translation": "I need more practice on coffee.",
+              "pos": "phrase",
+              "tags": [
+                "A1",
+                "cafe"
+              ]
+            },
+            {
+              "id": "fr_a1_gen_u1_l3_i6",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "On peut revoir tout cela calmement.",
+              "translation": "We can review all this calmly.",
+              "pos": "phrase",
+              "tags": [
+                "A1",
+                "cafe"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "fr_a1_gen_u1_l4",
+          "title": "Cafe Basics: Mini Dialogues",
+          "items": [
+            {
+              "id": "fr_a1_gen_u1_l4_i1",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "A: Parlons de le cafe aujourd'hui.",
+              "translation": "A: Let's talk about coffee today.",
+              "pos": "phrase",
+              "tags": [
+                "A1",
+                "cafe"
+              ]
+            },
+            {
+              "id": "fr_a1_gen_u1_l4_i2",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "B: D'accord, on commence le matin.",
+              "translation": "B: Agreed, we start in the morning.",
+              "pos": "phrase",
+              "tags": [
+                "A1",
+                "cafe"
+              ]
+            },
+            {
+              "id": "fr_a1_gen_u1_l4_i3",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "A: On se retrouve a le cafe du coin.",
+              "translation": "A: We will meet at the neighborhood cafe.",
+              "pos": "phrase",
+              "tags": [
+                "A1",
+                "cafe"
+              ]
+            },
+            {
+              "id": "fr_a1_gen_u1_l4_i4",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "B: Parfait, j'apporte des notes sur le cafe.",
+              "translation": "B: Perfect, I will bring notes on coffee.",
+              "pos": "phrase",
+              "tags": [
+                "A1",
+                "cafe"
+              ]
+            },
+            {
+              "id": "fr_a1_gen_u1_l4_i5",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "A: Invitons aussi le serveur.",
+              "translation": "A: Let's invite the waiter too.",
+              "pos": "phrase",
+              "tags": [
+                "A1",
+                "cafe"
+              ]
+            },
+            {
+              "id": "fr_a1_gen_u1_l4_i6",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "B: Bonne idee, on progressera plus vite.",
+              "translation": "B: Good idea, we will progress faster.",
+              "pos": "phrase",
+              "tags": [
+                "A1",
+                "cafe"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr_a1_gen_u2",
+      "title": "Expansion: Family Introductions",
+      "lessons": [
+        {
+          "id": "fr_a1_gen_u2_l1",
+          "title": "Family Introductions: Core Vocabulary",
+          "items": [
+            {
+              "id": "fr_a1_gen_u2_l1_i1",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "word",
+              "text": "la famille",
+              "translation": "family",
+              "pos": "noun",
+              "tags": [
+                "A1",
+                "family"
+              ]
+            },
+            {
+              "id": "fr_a1_gen_u2_l1_i2",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "word",
+              "text": "la maison",
+              "translation": "home",
+              "pos": "noun",
+              "tags": [
+                "A1",
+                "family"
+              ]
+            },
+            {
+              "id": "fr_a1_gen_u2_l1_i3",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "word",
+              "text": "presenter",
+              "translation": "introducing people",
+              "pos": "verb",
+              "tags": [
+                "A1",
+                "family"
+              ]
+            },
+            {
+              "id": "fr_a1_gen_u2_l1_i4",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "Je parle avec mon frere.",
+              "translation": "I speak with my brother.",
+              "pos": "phrase",
+              "tags": [
+                "A1",
+                "family"
+              ]
+            },
+            {
+              "id": "fr_a1_gen_u2_l1_i5",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "J'etudie la famille le soir.",
+              "translation": "I study family in the evening.",
+              "pos": "phrase",
+              "tags": [
+                "A1",
+                "family"
+              ]
+            },
+            {
+              "id": "fr_a1_gen_u2_l1_i6",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "J'utilise la maison pour pratiquer presenter.",
+              "translation": "I use home to practice introducing people.",
+              "pos": "phrase",
+              "tags": [
+                "A1",
+                "family"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "fr_a1_gen_u2_l2",
+          "title": "Family Introductions: Useful Questions",
+          "items": [
+            {
+              "id": "fr_a1_gen_u2_l2_i1",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "Ou se trouve la maison ?",
+              "translation": "Where is home?",
+              "pos": "phrase",
+              "tags": [
+                "A1",
+                "family"
+              ]
+            },
+            {
+              "id": "fr_a1_gen_u2_l2_i2",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "Quand commences-tu presenter ?",
+              "translation": "When do you start introducing people?",
+              "pos": "phrase",
+              "tags": [
+                "A1",
+                "family"
+              ]
+            },
+            {
+              "id": "fr_a1_gen_u2_l2_i3",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "Avec qui discutes-tu de la famille ?",
+              "translation": "Who do you discuss family with?",
+              "pos": "phrase",
+              "tags": [
+                "A1",
+                "family"
+              ]
+            },
+            {
+              "id": "fr_a1_gen_u2_l2_i4",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "Combien de temps consacres-tu a presenter ?",
+              "translation": "How much time do you dedicate to introducing people?",
+              "pos": "phrase",
+              "tags": [
+                "A1",
+                "family"
+              ]
+            },
+            {
+              "id": "fr_a1_gen_u2_l2_i5",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "Peux-tu expliquer la famille simplement ?",
+              "translation": "Can you explain family simply?",
+              "pos": "phrase",
+              "tags": [
+                "A1",
+                "family"
+              ]
+            },
+            {
+              "id": "fr_a1_gen_u2_l2_i6",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "Pourquoi choisis-tu la maison ?",
+              "translation": "Why do you choose home?",
+              "pos": "phrase",
+              "tags": [
+                "A1",
+                "family"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "fr_a1_gen_u2_l3",
+          "title": "Family Introductions: Everyday Responses",
+          "items": [
+            {
+              "id": "fr_a1_gen_u2_l3_i1",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "En general, je commence presenter le soir.",
+              "translation": "In general, I start introducing people in the evening.",
+              "pos": "phrase",
+              "tags": [
+                "A1",
+                "family"
+              ]
+            },
+            {
+              "id": "fr_a1_gen_u2_l3_i2",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "Je prefere la maison parce que c'est pratique.",
+              "translation": "I prefer home because it is practical.",
+              "pos": "phrase",
+              "tags": [
+                "A1",
+                "family"
+              ]
+            },
+            {
+              "id": "fr_a1_gen_u2_l3_i3",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "J'en parle souvent avec mon frere.",
+              "translation": "I often talk about it with my brother.",
+              "pos": "phrase",
+              "tags": [
+                "A1",
+                "family"
+              ]
+            },
+            {
+              "id": "fr_a1_gen_u2_l3_i4",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "Je veux progresser en presenter.",
+              "translation": "I want to improve in introducing people.",
+              "pos": "phrase",
+              "tags": [
+                "A1",
+                "family"
+              ]
+            },
+            {
+              "id": "fr_a1_gen_u2_l3_i5",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "J'ai besoin de plus de pratique sur la famille.",
+              "translation": "I need more practice on family.",
+              "pos": "phrase",
+              "tags": [
+                "A1",
+                "family"
+              ]
+            },
+            {
+              "id": "fr_a1_gen_u2_l3_i6",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "On peut revoir tout cela calmement.",
+              "translation": "We can review all this calmly.",
+              "pos": "phrase",
+              "tags": [
+                "A1",
+                "family"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "fr_a1_gen_u2_l4",
+          "title": "Family Introductions: Mini Dialogues",
+          "items": [
+            {
+              "id": "fr_a1_gen_u2_l4_i1",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "A: Parlons de la famille aujourd'hui.",
+              "translation": "A: Let's talk about family today.",
+              "pos": "phrase",
+              "tags": [
+                "A1",
+                "family"
+              ]
+            },
+            {
+              "id": "fr_a1_gen_u2_l4_i2",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "B: D'accord, on commence le soir.",
+              "translation": "B: Agreed, we start in the evening.",
+              "pos": "phrase",
+              "tags": [
+                "A1",
+                "family"
+              ]
+            },
+            {
+              "id": "fr_a1_gen_u2_l4_i3",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "A: On se retrouve a la maison.",
+              "translation": "A: We will meet at home.",
+              "pos": "phrase",
+              "tags": [
+                "A1",
+                "family"
+              ]
+            },
+            {
+              "id": "fr_a1_gen_u2_l4_i4",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "B: Parfait, j'apporte des notes sur la famille.",
+              "translation": "B: Perfect, I will bring notes on family.",
+              "pos": "phrase",
+              "tags": [
+                "A1",
+                "family"
+              ]
+            },
+            {
+              "id": "fr_a1_gen_u2_l4_i5",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "A: Invitons aussi mon frere.",
+              "translation": "A: Let's invite my brother too.",
+              "pos": "phrase",
+              "tags": [
+                "A1",
+                "family"
+              ]
+            },
+            {
+              "id": "fr_a1_gen_u2_l4_i6",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "B: Bonne idee, on progressera plus vite.",
+              "translation": "B: Good idea, we will progress faster.",
+              "pos": "phrase",
+              "tags": [
+                "A1",
+                "family"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

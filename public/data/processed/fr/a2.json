@@ -1,0 +1,1122 @@
+{
+  "language": "fr",
+  "level": "A2",
+  "units": [
+    {
+      "id": "fr_a2_u1",
+      "title": "Daily Logistics",
+      "lessons": [
+        {
+          "id": "fr_a2_u1_l1",
+          "title": "City and Directions",
+          "items": [
+            {
+              "id": "fr_a2_ou_est_la_gare",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "Ou est la gare ?",
+              "translation": "Where is the train station?",
+              "pos": "phrase",
+              "tags": [
+                "A2",
+                "directions"
+              ]
+            },
+            {
+              "id": "fr_a2_tournez_a_droite",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "Tournez a droite.",
+              "translation": "Turn right.",
+              "pos": "phrase",
+              "tags": [
+                "A2",
+                "directions"
+              ]
+            },
+            {
+              "id": "fr_a2_tout_droit",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "Allez tout droit.",
+              "translation": "Go straight ahead.",
+              "pos": "phrase",
+              "tags": [
+                "A2",
+                "directions"
+              ]
+            },
+            {
+              "id": "fr_a2_cest_loin",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "C'est loin ?",
+              "translation": "Is it far?",
+              "pos": "phrase",
+              "tags": [
+                "A2",
+                "directions"
+              ]
+            },
+            {
+              "id": "fr_a2_cinq_minutes",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "C'est a cinq minutes d'ici.",
+              "translation": "It's five minutes from here.",
+              "pos": "phrase",
+              "tags": [
+                "A2",
+                "directions"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "fr_a2_u1_l2",
+          "title": "Time and Plans",
+          "items": [
+            {
+              "id": "fr_a2_quel_heure_est_il",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "Quelle heure est-il ?",
+              "translation": "What time is it?",
+              "pos": "phrase",
+              "tags": [
+                "A2",
+                "time"
+              ]
+            },
+            {
+              "id": "fr_a2_a_huit_heures",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "A huit heures.",
+              "translation": "At eight o'clock.",
+              "pos": "phrase",
+              "tags": [
+                "A2",
+                "time"
+              ]
+            },
+            {
+              "id": "fr_a2_je_suis_en_retard",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "Je suis en retard.",
+              "translation": "I am late.",
+              "pos": "phrase",
+              "tags": [
+                "A2",
+                "time"
+              ]
+            },
+            {
+              "id": "fr_a2_je_serai_la",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "Je serai la demain.",
+              "translation": "I will be there tomorrow.",
+              "pos": "phrase",
+              "tags": [
+                "A2",
+                "planning"
+              ]
+            },
+            {
+              "id": "fr_a2_on_se_retrouve_ici",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "On se retrouve ici ?",
+              "translation": "Shall we meet here?",
+              "pos": "phrase",
+              "tags": [
+                "A2",
+                "planning"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr_a2_u2",
+      "title": "Food and Services",
+      "lessons": [
+        {
+          "id": "fr_a2_u2_l1",
+          "title": "At the Restaurant",
+          "items": [
+            {
+              "id": "fr_a2_une_table_pour_deux",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "Une table pour deux, s'il vous plait.",
+              "translation": "A table for two, please.",
+              "pos": "phrase",
+              "tags": [
+                "A2",
+                "restaurant"
+              ]
+            },
+            {
+              "id": "fr_a2_la_carte",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "Je peux voir la carte ?",
+              "translation": "Can I see the menu?",
+              "pos": "phrase",
+              "tags": [
+                "A2",
+                "restaurant"
+              ]
+            },
+            {
+              "id": "fr_a2_je_prends",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "Je prends le plat du jour.",
+              "translation": "I'll have the dish of the day.",
+              "pos": "phrase",
+              "tags": [
+                "A2",
+                "restaurant"
+              ]
+            },
+            {
+              "id": "fr_a2_sans_oignon",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "Sans oignon, s'il vous plait.",
+              "translation": "Without onion, please.",
+              "pos": "phrase",
+              "tags": [
+                "A2",
+                "restaurant"
+              ]
+            },
+            {
+              "id": "fr_a2_laddition",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "L'addition, s'il vous plait.",
+              "translation": "The bill, please.",
+              "pos": "phrase",
+              "tags": [
+                "A2",
+                "restaurant"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "fr_a2_u2_l2",
+          "title": "Shopping and Help",
+          "items": [
+            {
+              "id": "fr_a2_combien_ca_coute",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "Combien ca coute ?",
+              "translation": "How much does it cost?",
+              "pos": "phrase",
+              "tags": [
+                "A2",
+                "shopping"
+              ]
+            },
+            {
+              "id": "fr_a2_cest_trop_cher",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "C'est trop cher.",
+              "translation": "It's too expensive.",
+              "pos": "phrase",
+              "tags": [
+                "A2",
+                "shopping"
+              ]
+            },
+            {
+              "id": "fr_a2_avez_vous_en_grand",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "Vous l'avez en plus grand ?",
+              "translation": "Do you have it in a larger size?",
+              "pos": "phrase",
+              "tags": [
+                "A2",
+                "shopping"
+              ]
+            },
+            {
+              "id": "fr_a2_je_regarde",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "Je regarde seulement, merci.",
+              "translation": "I'm just looking, thanks.",
+              "pos": "phrase",
+              "tags": [
+                "A2",
+                "shopping"
+              ]
+            },
+            {
+              "id": "fr_a2_pouvez_vous_maider",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "Pouvez-vous m'aider ?",
+              "translation": "Can you help me?",
+              "pos": "phrase",
+              "tags": [
+                "A2",
+                "services"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr_a2_gen_u1",
+      "title": "Expansion: City Logistics",
+      "lessons": [
+        {
+          "id": "fr_a2_gen_u1_l1",
+          "title": "City Logistics: Core Vocabulary",
+          "items": [
+            {
+              "id": "fr_a2_gen_u1_l1_i1",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "word",
+              "text": "le plan",
+              "translation": "map",
+              "pos": "noun",
+              "tags": [
+                "A2",
+                "city"
+              ]
+            },
+            {
+              "id": "fr_a2_gen_u1_l1_i2",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "word",
+              "text": "le centre-ville",
+              "translation": "the city center",
+              "pos": "noun",
+              "tags": [
+                "A2",
+                "city"
+              ]
+            },
+            {
+              "id": "fr_a2_gen_u1_l1_i3",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "word",
+              "text": "trouver",
+              "translation": "finding places",
+              "pos": "verb",
+              "tags": [
+                "A2",
+                "city"
+              ]
+            },
+            {
+              "id": "fr_a2_gen_u1_l1_i4",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "Je parle avec la receptionniste.",
+              "translation": "I speak with the receptionist.",
+              "pos": "phrase",
+              "tags": [
+                "A2",
+                "city"
+              ]
+            },
+            {
+              "id": "fr_a2_gen_u1_l1_i5",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "J'etudie le plan cet apres-midi.",
+              "translation": "I study map this afternoon.",
+              "pos": "phrase",
+              "tags": [
+                "A2",
+                "city"
+              ]
+            },
+            {
+              "id": "fr_a2_gen_u1_l1_i6",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "J'utilise le centre-ville pour pratiquer trouver.",
+              "translation": "I use the city center to practice finding places.",
+              "pos": "phrase",
+              "tags": [
+                "A2",
+                "city"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "fr_a2_gen_u1_l2",
+          "title": "City Logistics: Useful Questions",
+          "items": [
+            {
+              "id": "fr_a2_gen_u1_l2_i1",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "Ou se trouve le centre-ville ?",
+              "translation": "Where is the city center?",
+              "pos": "phrase",
+              "tags": [
+                "A2",
+                "city"
+              ]
+            },
+            {
+              "id": "fr_a2_gen_u1_l2_i2",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "Quand commences-tu trouver ?",
+              "translation": "When do you start finding places?",
+              "pos": "phrase",
+              "tags": [
+                "A2",
+                "city"
+              ]
+            },
+            {
+              "id": "fr_a2_gen_u1_l2_i3",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "Avec qui discutes-tu de le plan ?",
+              "translation": "Who do you discuss map with?",
+              "pos": "phrase",
+              "tags": [
+                "A2",
+                "city"
+              ]
+            },
+            {
+              "id": "fr_a2_gen_u1_l2_i4",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "Combien de temps consacres-tu a trouver ?",
+              "translation": "How much time do you dedicate to finding places?",
+              "pos": "phrase",
+              "tags": [
+                "A2",
+                "city"
+              ]
+            },
+            {
+              "id": "fr_a2_gen_u1_l2_i5",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "Peux-tu expliquer le plan simplement ?",
+              "translation": "Can you explain map simply?",
+              "pos": "phrase",
+              "tags": [
+                "A2",
+                "city"
+              ]
+            },
+            {
+              "id": "fr_a2_gen_u1_l2_i6",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "Pourquoi choisis-tu le centre-ville ?",
+              "translation": "Why do you choose the city center?",
+              "pos": "phrase",
+              "tags": [
+                "A2",
+                "city"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "fr_a2_gen_u1_l3",
+          "title": "City Logistics: Everyday Responses",
+          "items": [
+            {
+              "id": "fr_a2_gen_u1_l3_i1",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "En general, je commence trouver cet apres-midi.",
+              "translation": "In general, I start finding places this afternoon.",
+              "pos": "phrase",
+              "tags": [
+                "A2",
+                "city"
+              ]
+            },
+            {
+              "id": "fr_a2_gen_u1_l3_i2",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "Je prefere le centre-ville parce que c'est pratique.",
+              "translation": "I prefer the city center because it is practical.",
+              "pos": "phrase",
+              "tags": [
+                "A2",
+                "city"
+              ]
+            },
+            {
+              "id": "fr_a2_gen_u1_l3_i3",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "J'en parle souvent avec la receptionniste.",
+              "translation": "I often talk about it with the receptionist.",
+              "pos": "phrase",
+              "tags": [
+                "A2",
+                "city"
+              ]
+            },
+            {
+              "id": "fr_a2_gen_u1_l3_i4",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "Je veux progresser en trouver.",
+              "translation": "I want to improve in finding places.",
+              "pos": "phrase",
+              "tags": [
+                "A2",
+                "city"
+              ]
+            },
+            {
+              "id": "fr_a2_gen_u1_l3_i5",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "J'ai besoin de plus de pratique sur le plan.",
+              "translation": "I need more practice on map.",
+              "pos": "phrase",
+              "tags": [
+                "A2",
+                "city"
+              ]
+            },
+            {
+              "id": "fr_a2_gen_u1_l3_i6",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "On peut revoir tout cela calmement.",
+              "translation": "We can review all this calmly.",
+              "pos": "phrase",
+              "tags": [
+                "A2",
+                "city"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "fr_a2_gen_u1_l4",
+          "title": "City Logistics: Mini Dialogues",
+          "items": [
+            {
+              "id": "fr_a2_gen_u1_l4_i1",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "A: Parlons de le plan aujourd'hui.",
+              "translation": "A: Let's talk about map today.",
+              "pos": "phrase",
+              "tags": [
+                "A2",
+                "city"
+              ]
+            },
+            {
+              "id": "fr_a2_gen_u1_l4_i2",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "B: D'accord, on commence cet apres-midi.",
+              "translation": "B: Agreed, we start this afternoon.",
+              "pos": "phrase",
+              "tags": [
+                "A2",
+                "city"
+              ]
+            },
+            {
+              "id": "fr_a2_gen_u1_l4_i3",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "A: On se retrouve a le centre-ville.",
+              "translation": "A: We will meet at the city center.",
+              "pos": "phrase",
+              "tags": [
+                "A2",
+                "city"
+              ]
+            },
+            {
+              "id": "fr_a2_gen_u1_l4_i4",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "B: Parfait, j'apporte des notes sur le plan.",
+              "translation": "B: Perfect, I will bring notes on map.",
+              "pos": "phrase",
+              "tags": [
+                "A2",
+                "city"
+              ]
+            },
+            {
+              "id": "fr_a2_gen_u1_l4_i5",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "A: Invitons aussi la receptionniste.",
+              "translation": "A: Let's invite the receptionist too.",
+              "pos": "phrase",
+              "tags": [
+                "A2",
+                "city"
+              ]
+            },
+            {
+              "id": "fr_a2_gen_u1_l4_i6",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "B: Bonne idee, on progressera plus vite.",
+              "translation": "B: Good idea, we will progress faster.",
+              "pos": "phrase",
+              "tags": [
+                "A2",
+                "city"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr_a2_gen_u2",
+      "title": "Expansion: Travel Planning",
+      "lessons": [
+        {
+          "id": "fr_a2_gen_u2_l1",
+          "title": "Travel Planning: Core Vocabulary",
+          "items": [
+            {
+              "id": "fr_a2_gen_u2_l1_i1",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "word",
+              "text": "le billet",
+              "translation": "ticket",
+              "pos": "noun",
+              "tags": [
+                "A2",
+                "travel"
+              ]
+            },
+            {
+              "id": "fr_a2_gen_u2_l1_i2",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "word",
+              "text": "la gare",
+              "translation": "the station",
+              "pos": "noun",
+              "tags": [
+                "A2",
+                "travel"
+              ]
+            },
+            {
+              "id": "fr_a2_gen_u2_l1_i3",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "word",
+              "text": "partir",
+              "translation": "departing",
+              "pos": "verb",
+              "tags": [
+                "A2",
+                "travel"
+              ]
+            },
+            {
+              "id": "fr_a2_gen_u2_l1_i4",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "Je parle avec le controleur.",
+              "translation": "I speak with the ticket inspector.",
+              "pos": "phrase",
+              "tags": [
+                "A2",
+                "travel"
+              ]
+            },
+            {
+              "id": "fr_a2_gen_u2_l1_i5",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "J'etudie le billet demain matin.",
+              "translation": "I study ticket tomorrow morning.",
+              "pos": "phrase",
+              "tags": [
+                "A2",
+                "travel"
+              ]
+            },
+            {
+              "id": "fr_a2_gen_u2_l1_i6",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "J'utilise la gare pour pratiquer partir.",
+              "translation": "I use the station to practice departing.",
+              "pos": "phrase",
+              "tags": [
+                "A2",
+                "travel"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "fr_a2_gen_u2_l2",
+          "title": "Travel Planning: Useful Questions",
+          "items": [
+            {
+              "id": "fr_a2_gen_u2_l2_i1",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "Ou se trouve la gare ?",
+              "translation": "Where is the station?",
+              "pos": "phrase",
+              "tags": [
+                "A2",
+                "travel"
+              ]
+            },
+            {
+              "id": "fr_a2_gen_u2_l2_i2",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "Quand commences-tu partir ?",
+              "translation": "When do you start departing?",
+              "pos": "phrase",
+              "tags": [
+                "A2",
+                "travel"
+              ]
+            },
+            {
+              "id": "fr_a2_gen_u2_l2_i3",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "Avec qui discutes-tu de le billet ?",
+              "translation": "Who do you discuss ticket with?",
+              "pos": "phrase",
+              "tags": [
+                "A2",
+                "travel"
+              ]
+            },
+            {
+              "id": "fr_a2_gen_u2_l2_i4",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "Combien de temps consacres-tu a partir ?",
+              "translation": "How much time do you dedicate to departing?",
+              "pos": "phrase",
+              "tags": [
+                "A2",
+                "travel"
+              ]
+            },
+            {
+              "id": "fr_a2_gen_u2_l2_i5",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "Peux-tu expliquer le billet simplement ?",
+              "translation": "Can you explain ticket simply?",
+              "pos": "phrase",
+              "tags": [
+                "A2",
+                "travel"
+              ]
+            },
+            {
+              "id": "fr_a2_gen_u2_l2_i6",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "Pourquoi choisis-tu la gare ?",
+              "translation": "Why do you choose the station?",
+              "pos": "phrase",
+              "tags": [
+                "A2",
+                "travel"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "fr_a2_gen_u2_l3",
+          "title": "Travel Planning: Everyday Responses",
+          "items": [
+            {
+              "id": "fr_a2_gen_u2_l3_i1",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "En general, je commence partir demain matin.",
+              "translation": "In general, I start departing tomorrow morning.",
+              "pos": "phrase",
+              "tags": [
+                "A2",
+                "travel"
+              ]
+            },
+            {
+              "id": "fr_a2_gen_u2_l3_i2",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "Je prefere la gare parce que c'est pratique.",
+              "translation": "I prefer the station because it is practical.",
+              "pos": "phrase",
+              "tags": [
+                "A2",
+                "travel"
+              ]
+            },
+            {
+              "id": "fr_a2_gen_u2_l3_i3",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "J'en parle souvent avec le controleur.",
+              "translation": "I often talk about it with the ticket inspector.",
+              "pos": "phrase",
+              "tags": [
+                "A2",
+                "travel"
+              ]
+            },
+            {
+              "id": "fr_a2_gen_u2_l3_i4",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "Je veux progresser en partir.",
+              "translation": "I want to improve in departing.",
+              "pos": "phrase",
+              "tags": [
+                "A2",
+                "travel"
+              ]
+            },
+            {
+              "id": "fr_a2_gen_u2_l3_i5",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "J'ai besoin de plus de pratique sur le billet.",
+              "translation": "I need more practice on ticket.",
+              "pos": "phrase",
+              "tags": [
+                "A2",
+                "travel"
+              ]
+            },
+            {
+              "id": "fr_a2_gen_u2_l3_i6",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "On peut revoir tout cela calmement.",
+              "translation": "We can review all this calmly.",
+              "pos": "phrase",
+              "tags": [
+                "A2",
+                "travel"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "fr_a2_gen_u2_l4",
+          "title": "Travel Planning: Mini Dialogues",
+          "items": [
+            {
+              "id": "fr_a2_gen_u2_l4_i1",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "A: Parlons de le billet aujourd'hui.",
+              "translation": "A: Let's talk about ticket today.",
+              "pos": "phrase",
+              "tags": [
+                "A2",
+                "travel"
+              ]
+            },
+            {
+              "id": "fr_a2_gen_u2_l4_i2",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "B: D'accord, on commence demain matin.",
+              "translation": "B: Agreed, we start tomorrow morning.",
+              "pos": "phrase",
+              "tags": [
+                "A2",
+                "travel"
+              ]
+            },
+            {
+              "id": "fr_a2_gen_u2_l4_i3",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "A: On se retrouve a la gare.",
+              "translation": "A: We will meet at the station.",
+              "pos": "phrase",
+              "tags": [
+                "A2",
+                "travel"
+              ]
+            },
+            {
+              "id": "fr_a2_gen_u2_l4_i4",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "B: Parfait, j'apporte des notes sur le billet.",
+              "translation": "B: Perfect, I will bring notes on ticket.",
+              "pos": "phrase",
+              "tags": [
+                "A2",
+                "travel"
+              ]
+            },
+            {
+              "id": "fr_a2_gen_u2_l4_i5",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "A: Invitons aussi le controleur.",
+              "translation": "A: Let's invite the ticket inspector too.",
+              "pos": "phrase",
+              "tags": [
+                "A2",
+                "travel"
+              ]
+            },
+            {
+              "id": "fr_a2_gen_u2_l4_i6",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "B: Bonne idee, on progressera plus vite.",
+              "translation": "B: Good idea, we will progress faster.",
+              "pos": "phrase",
+              "tags": [
+                "A2",
+                "travel"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

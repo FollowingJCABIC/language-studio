@@ -1,0 +1,1542 @@
+{
+  "language": "it",
+  "level": "A1",
+  "units": [
+    {
+      "id": "it_a1_u1",
+      "title": "Greetings",
+      "lessons": [
+        {
+          "id": "it_a1_u1_l1",
+          "title": "Hello and Goodbye",
+          "items": [
+            {
+              "id": "it_ciao",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "it",
+              "type": "phrase",
+              "text": "Ciao",
+              "translation": "Hi / Bye",
+              "pos": "interjection",
+              "tags": [
+                "A1",
+                "greetings"
+              ]
+            },
+            {
+              "id": "it_buongiorno",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "it",
+              "type": "phrase",
+              "text": "Buongiorno",
+              "translation": "Good morning",
+              "pos": "interjection",
+              "tags": [
+                "A1",
+                "greetings"
+              ]
+            },
+            {
+              "id": "it_buonasera",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "it",
+              "type": "phrase",
+              "text": "Buonasera",
+              "translation": "Good evening",
+              "pos": "interjection",
+              "tags": [
+                "A1",
+                "greetings"
+              ]
+            },
+            {
+              "id": "it_arrivederci",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "it",
+              "type": "phrase",
+              "text": "Arrivederci",
+              "translation": "Goodbye",
+              "pos": "phrase",
+              "tags": [
+                "A1",
+                "greetings"
+              ]
+            },
+            {
+              "id": "it_a_presto",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "it",
+              "type": "phrase",
+              "text": "A presto",
+              "translation": "See you soon",
+              "pos": "phrase",
+              "tags": [
+                "A1",
+                "greetings"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "it_a1_u1_l2",
+          "title": "Introductions",
+          "items": [
+            {
+              "id": "it_mi_chiamo",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "it",
+              "type": "phrase",
+              "text": "Mi chiamo ...",
+              "translation": "My name is ...",
+              "pos": "phrase",
+              "tags": [
+                "A1",
+                "introductions"
+              ]
+            },
+            {
+              "id": "it_come_stai",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "it",
+              "type": "phrase",
+              "text": "Come stai?",
+              "translation": "How are you? (informal)",
+              "pos": "phrase",
+              "tags": [
+                "A1",
+                "introductions"
+              ]
+            },
+            {
+              "id": "it_come_sta",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "it",
+              "type": "phrase",
+              "text": "Come sta?",
+              "translation": "How are you? (formal)",
+              "pos": "phrase",
+              "tags": [
+                "A1",
+                "introductions"
+              ]
+            },
+            {
+              "id": "it_sto_bene",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "it",
+              "type": "phrase",
+              "text": "Sto bene.",
+              "translation": "I am fine.",
+              "pos": "phrase",
+              "tags": [
+                "A1",
+                "introductions"
+              ]
+            },
+            {
+              "id": "it_piacere",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "it",
+              "type": "phrase",
+              "text": "Piacere.",
+              "translation": "Nice to meet you.",
+              "pos": "phrase",
+              "tags": [
+                "A1",
+                "introductions"
+              ]
+            },
+            {
+              "id": "it_e_tu",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "it",
+              "type": "phrase",
+              "text": "E tu?",
+              "translation": "And you? (informal)",
+              "pos": "phrase",
+              "tags": [
+                "A1",
+                "introductions"
+              ]
+            },
+            {
+              "id": "it_e_lei",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "it",
+              "type": "phrase",
+              "text": "E Lei?",
+              "translation": "And you? (formal)",
+              "pos": "phrase",
+              "tags": [
+                "A1",
+                "introductions"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "it_a1_u2",
+      "title": "Basics",
+      "lessons": [
+        {
+          "id": "it_a1_u2_l1",
+          "title": "Please and Thanks",
+          "items": [
+            {
+              "id": "it_grazie",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "it",
+              "type": "word",
+              "text": "Grazie",
+              "translation": "Thank you",
+              "pos": "interjection",
+              "tags": [
+                "A1",
+                "polite"
+              ]
+            },
+            {
+              "id": "it_grazie_mille",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "it",
+              "type": "phrase",
+              "text": "Grazie mille",
+              "translation": "Thank you very much",
+              "pos": "phrase",
+              "tags": [
+                "A1",
+                "polite"
+              ]
+            },
+            {
+              "id": "it_per_favore",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "it",
+              "type": "phrase",
+              "text": "Per favore",
+              "translation": "Please",
+              "pos": "phrase",
+              "tags": [
+                "A1",
+                "polite"
+              ]
+            },
+            {
+              "id": "it_prego",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "it",
+              "type": "word",
+              "text": "Prego",
+              "translation": "You are welcome / Please",
+              "pos": "interjection",
+              "tags": [
+                "A1",
+                "polite"
+              ]
+            },
+            {
+              "id": "it_mi_scusi",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "it",
+              "type": "phrase",
+              "text": "Mi scusi",
+              "translation": "Excuse me (formal)",
+              "pos": "phrase",
+              "tags": [
+                "A1",
+                "polite"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "it_a1_u2_l2",
+          "title": "Numbers 1-5",
+          "items": [
+            {
+              "id": "it_uno",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "it",
+              "type": "word",
+              "text": "uno",
+              "translation": "one",
+              "pos": "number",
+              "tags": [
+                "A1",
+                "numbers"
+              ]
+            },
+            {
+              "id": "it_due",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "it",
+              "type": "word",
+              "text": "due",
+              "translation": "two",
+              "pos": "number",
+              "tags": [
+                "A1",
+                "numbers"
+              ]
+            },
+            {
+              "id": "it_tre",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "it",
+              "type": "word",
+              "text": "tre",
+              "translation": "three",
+              "pos": "number",
+              "tags": [
+                "A1",
+                "numbers"
+              ]
+            },
+            {
+              "id": "it_quattro",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "it",
+              "type": "word",
+              "text": "quattro",
+              "translation": "four",
+              "pos": "number",
+              "tags": [
+                "A1",
+                "numbers"
+              ]
+            },
+            {
+              "id": "it_cinque",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "it",
+              "type": "word",
+              "text": "cinque",
+              "translation": "five",
+              "pos": "number",
+              "tags": [
+                "A1",
+                "numbers"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "it_a1_gen_u1",
+      "title": "Expansion: Cafe Basics",
+      "lessons": [
+        {
+          "id": "it_a1_gen_u1_l1",
+          "title": "Cafe Basics: Core Vocabulary",
+          "items": [
+            {
+              "id": "it_a1_gen_u1_l1_i1",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "it",
+              "type": "word",
+              "text": "il caffe",
+              "translation": "coffee",
+              "pos": "noun",
+              "tags": [
+                "A1",
+                "cafe"
+              ]
+            },
+            {
+              "id": "it_a1_gen_u1_l1_i2",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "it",
+              "type": "word",
+              "text": "il bar",
+              "translation": "the cafe",
+              "pos": "noun",
+              "tags": [
+                "A1",
+                "cafe"
+              ]
+            },
+            {
+              "id": "it_a1_gen_u1_l1_i3",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "it",
+              "type": "word",
+              "text": "ordinare",
+              "translation": "ordering",
+              "pos": "verb",
+              "tags": [
+                "A1",
+                "cafe"
+              ]
+            },
+            {
+              "id": "it_a1_gen_u1_l1_i4",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "it",
+              "type": "phrase",
+              "text": "Parlo con il cameriere.",
+              "translation": "I speak with the waiter.",
+              "pos": "phrase",
+              "tags": [
+                "A1",
+                "cafe"
+              ]
+            },
+            {
+              "id": "it_a1_gen_u1_l1_i5",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "it",
+              "type": "phrase",
+              "text": "Studio il caffe la mattina.",
+              "translation": "I study coffee in the morning.",
+              "pos": "phrase",
+              "tags": [
+                "A1",
+                "cafe"
+              ]
+            },
+            {
+              "id": "it_a1_gen_u1_l1_i6",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "it",
+              "type": "phrase",
+              "text": "Uso il bar per praticare ordinare.",
+              "translation": "I use the cafe to practice ordering.",
+              "pos": "phrase",
+              "tags": [
+                "A1",
+                "cafe"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "it_a1_gen_u1_l2",
+          "title": "Cafe Basics: Useful Questions",
+          "items": [
+            {
+              "id": "it_a1_gen_u1_l2_i1",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "it",
+              "type": "phrase",
+              "text": "Dove si trova il bar?",
+              "translation": "Where is the cafe?",
+              "pos": "phrase",
+              "tags": [
+                "A1",
+                "cafe"
+              ]
+            },
+            {
+              "id": "it_a1_gen_u1_l2_i2",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "it",
+              "type": "phrase",
+              "text": "Quando inizi ordinare?",
+              "translation": "When do you start ordering?",
+              "pos": "phrase",
+              "tags": [
+                "A1",
+                "cafe"
+              ]
+            },
+            {
+              "id": "it_a1_gen_u1_l2_i3",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "it",
+              "type": "phrase",
+              "text": "Con chi discuti di il caffe?",
+              "translation": "Who do you discuss coffee with?",
+              "pos": "phrase",
+              "tags": [
+                "A1",
+                "cafe"
+              ]
+            },
+            {
+              "id": "it_a1_gen_u1_l2_i4",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "it",
+              "type": "phrase",
+              "text": "Quanto tempo dedichi a ordinare?",
+              "translation": "How much time do you dedicate to ordering?",
+              "pos": "phrase",
+              "tags": [
+                "A1",
+                "cafe"
+              ]
+            },
+            {
+              "id": "it_a1_gen_u1_l2_i5",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "it",
+              "type": "phrase",
+              "text": "Puoi spiegare il caffe in modo semplice?",
+              "translation": "Can you explain coffee in a simple way?",
+              "pos": "phrase",
+              "tags": [
+                "A1",
+                "cafe"
+              ]
+            },
+            {
+              "id": "it_a1_gen_u1_l2_i6",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "it",
+              "type": "phrase",
+              "text": "Perche scegli il bar?",
+              "translation": "Why do you choose the cafe?",
+              "pos": "phrase",
+              "tags": [
+                "A1",
+                "cafe"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "it_a1_gen_u1_l3",
+          "title": "Cafe Basics: Everyday Responses",
+          "items": [
+            {
+              "id": "it_a1_gen_u1_l3_i1",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "it",
+              "type": "phrase",
+              "text": "Di solito inizio ordinare la mattina.",
+              "translation": "I usually start ordering in the morning.",
+              "pos": "phrase",
+              "tags": [
+                "A1",
+                "cafe"
+              ]
+            },
+            {
+              "id": "it_a1_gen_u1_l3_i2",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "it",
+              "type": "phrase",
+              "text": "Preferisco il bar perche e pratico.",
+              "translation": "I prefer the cafe because it is practical.",
+              "pos": "phrase",
+              "tags": [
+                "A1",
+                "cafe"
+              ]
+            },
+            {
+              "id": "it_a1_gen_u1_l3_i3",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "it",
+              "type": "phrase",
+              "text": "Ne parlo spesso con il cameriere.",
+              "translation": "I often talk about it with the waiter.",
+              "pos": "phrase",
+              "tags": [
+                "A1",
+                "cafe"
+              ]
+            },
+            {
+              "id": "it_a1_gen_u1_l3_i4",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "it",
+              "type": "phrase",
+              "text": "Vorrei migliorare in ordinare.",
+              "translation": "I would like to improve in ordering.",
+              "pos": "phrase",
+              "tags": [
+                "A1",
+                "cafe"
+              ]
+            },
+            {
+              "id": "it_a1_gen_u1_l3_i5",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "it",
+              "type": "phrase",
+              "text": "Ho bisogno di piu pratica su il caffe.",
+              "translation": "I need more practice on coffee.",
+              "pos": "phrase",
+              "tags": [
+                "A1",
+                "cafe"
+              ]
+            },
+            {
+              "id": "it_a1_gen_u1_l3_i6",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "it",
+              "type": "phrase",
+              "text": "Possiamo rivedere tutto con calma.",
+              "translation": "We can review everything calmly.",
+              "pos": "phrase",
+              "tags": [
+                "A1",
+                "cafe"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "it_a1_gen_u1_l4",
+          "title": "Cafe Basics: Mini Dialogues",
+          "items": [
+            {
+              "id": "it_a1_gen_u1_l4_i1",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "it",
+              "type": "phrase",
+              "text": "A: Parliamo di il caffe oggi.",
+              "translation": "A: Let's talk about coffee today.",
+              "pos": "phrase",
+              "tags": [
+                "A1",
+                "cafe"
+              ]
+            },
+            {
+              "id": "it_a1_gen_u1_l4_i2",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "it",
+              "type": "phrase",
+              "text": "B: Va bene, iniziamo la mattina.",
+              "translation": "B: Sounds good, let's start in the morning.",
+              "pos": "phrase",
+              "tags": [
+                "A1",
+                "cafe"
+              ]
+            },
+            {
+              "id": "it_a1_gen_u1_l4_i3",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "it",
+              "type": "phrase",
+              "text": "A: Ci vediamo a il bar.",
+              "translation": "A: Let's meet at the cafe.",
+              "pos": "phrase",
+              "tags": [
+                "A1",
+                "cafe"
+              ]
+            },
+            {
+              "id": "it_a1_gen_u1_l4_i4",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "it",
+              "type": "phrase",
+              "text": "B: Perfetto, porto le note su il caffe.",
+              "translation": "B: Perfect, I will bring notes on coffee.",
+              "pos": "phrase",
+              "tags": [
+                "A1",
+                "cafe"
+              ]
+            },
+            {
+              "id": "it_a1_gen_u1_l4_i5",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "it",
+              "type": "phrase",
+              "text": "A: Chiediamo anche a il cameriere.",
+              "translation": "A: Let's ask the waiter too.",
+              "pos": "phrase",
+              "tags": [
+                "A1",
+                "cafe"
+              ]
+            },
+            {
+              "id": "it_a1_gen_u1_l4_i6",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "it",
+              "type": "phrase",
+              "text": "B: Ottima idea, cosi pratichiamo meglio.",
+              "translation": "B: Great idea, that way we practice better.",
+              "pos": "phrase",
+              "tags": [
+                "A1",
+                "cafe"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "it_a1_gen_u2",
+      "title": "Expansion: Family Introductions",
+      "lessons": [
+        {
+          "id": "it_a1_gen_u2_l1",
+          "title": "Family Introductions: Core Vocabulary",
+          "items": [
+            {
+              "id": "it_a1_gen_u2_l1_i1",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "it",
+              "type": "word",
+              "text": "la famiglia",
+              "translation": "family",
+              "pos": "noun",
+              "tags": [
+                "A1",
+                "family"
+              ]
+            },
+            {
+              "id": "it_a1_gen_u2_l1_i2",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "it",
+              "type": "word",
+              "text": "la casa",
+              "translation": "home",
+              "pos": "noun",
+              "tags": [
+                "A1",
+                "family"
+              ]
+            },
+            {
+              "id": "it_a1_gen_u2_l1_i3",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "it",
+              "type": "word",
+              "text": "presentare",
+              "translation": "introducing people",
+              "pos": "verb",
+              "tags": [
+                "A1",
+                "family"
+              ]
+            },
+            {
+              "id": "it_a1_gen_u2_l1_i4",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "it",
+              "type": "phrase",
+              "text": "Parlo con mia sorella.",
+              "translation": "I speak with my sister.",
+              "pos": "phrase",
+              "tags": [
+                "A1",
+                "family"
+              ]
+            },
+            {
+              "id": "it_a1_gen_u2_l1_i5",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "it",
+              "type": "phrase",
+              "text": "Studio la famiglia la sera.",
+              "translation": "I study family in the evening.",
+              "pos": "phrase",
+              "tags": [
+                "A1",
+                "family"
+              ]
+            },
+            {
+              "id": "it_a1_gen_u2_l1_i6",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "it",
+              "type": "phrase",
+              "text": "Uso la casa per praticare presentare.",
+              "translation": "I use home to practice introducing people.",
+              "pos": "phrase",
+              "tags": [
+                "A1",
+                "family"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "it_a1_gen_u2_l2",
+          "title": "Family Introductions: Useful Questions",
+          "items": [
+            {
+              "id": "it_a1_gen_u2_l2_i1",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "it",
+              "type": "phrase",
+              "text": "Dove si trova la casa?",
+              "translation": "Where is home?",
+              "pos": "phrase",
+              "tags": [
+                "A1",
+                "family"
+              ]
+            },
+            {
+              "id": "it_a1_gen_u2_l2_i2",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "it",
+              "type": "phrase",
+              "text": "Quando inizi presentare?",
+              "translation": "When do you start introducing people?",
+              "pos": "phrase",
+              "tags": [
+                "A1",
+                "family"
+              ]
+            },
+            {
+              "id": "it_a1_gen_u2_l2_i3",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "it",
+              "type": "phrase",
+              "text": "Con chi discuti di la famiglia?",
+              "translation": "Who do you discuss family with?",
+              "pos": "phrase",
+              "tags": [
+                "A1",
+                "family"
+              ]
+            },
+            {
+              "id": "it_a1_gen_u2_l2_i4",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "it",
+              "type": "phrase",
+              "text": "Quanto tempo dedichi a presentare?",
+              "translation": "How much time do you dedicate to introducing people?",
+              "pos": "phrase",
+              "tags": [
+                "A1",
+                "family"
+              ]
+            },
+            {
+              "id": "it_a1_gen_u2_l2_i5",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "it",
+              "type": "phrase",
+              "text": "Puoi spiegare la famiglia in modo semplice?",
+              "translation": "Can you explain family in a simple way?",
+              "pos": "phrase",
+              "tags": [
+                "A1",
+                "family"
+              ]
+            },
+            {
+              "id": "it_a1_gen_u2_l2_i6",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "it",
+              "type": "phrase",
+              "text": "Perche scegli la casa?",
+              "translation": "Why do you choose home?",
+              "pos": "phrase",
+              "tags": [
+                "A1",
+                "family"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "it_a1_gen_u2_l3",
+          "title": "Family Introductions: Everyday Responses",
+          "items": [
+            {
+              "id": "it_a1_gen_u2_l3_i1",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "it",
+              "type": "phrase",
+              "text": "Di solito inizio presentare la sera.",
+              "translation": "I usually start introducing people in the evening.",
+              "pos": "phrase",
+              "tags": [
+                "A1",
+                "family"
+              ]
+            },
+            {
+              "id": "it_a1_gen_u2_l3_i2",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "it",
+              "type": "phrase",
+              "text": "Preferisco la casa perche e pratico.",
+              "translation": "I prefer home because it is practical.",
+              "pos": "phrase",
+              "tags": [
+                "A1",
+                "family"
+              ]
+            },
+            {
+              "id": "it_a1_gen_u2_l3_i3",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "it",
+              "type": "phrase",
+              "text": "Ne parlo spesso con mia sorella.",
+              "translation": "I often talk about it with my sister.",
+              "pos": "phrase",
+              "tags": [
+                "A1",
+                "family"
+              ]
+            },
+            {
+              "id": "it_a1_gen_u2_l3_i4",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "it",
+              "type": "phrase",
+              "text": "Vorrei migliorare in presentare.",
+              "translation": "I would like to improve in introducing people.",
+              "pos": "phrase",
+              "tags": [
+                "A1",
+                "family"
+              ]
+            },
+            {
+              "id": "it_a1_gen_u2_l3_i5",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "it",
+              "type": "phrase",
+              "text": "Ho bisogno di piu pratica su la famiglia.",
+              "translation": "I need more practice on family.",
+              "pos": "phrase",
+              "tags": [
+                "A1",
+                "family"
+              ]
+            },
+            {
+              "id": "it_a1_gen_u2_l3_i6",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "it",
+              "type": "phrase",
+              "text": "Possiamo rivedere tutto con calma.",
+              "translation": "We can review everything calmly.",
+              "pos": "phrase",
+              "tags": [
+                "A1",
+                "family"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "it_a1_gen_u2_l4",
+          "title": "Family Introductions: Mini Dialogues",
+          "items": [
+            {
+              "id": "it_a1_gen_u2_l4_i1",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "it",
+              "type": "phrase",
+              "text": "A: Parliamo di la famiglia oggi.",
+              "translation": "A: Let's talk about family today.",
+              "pos": "phrase",
+              "tags": [
+                "A1",
+                "family"
+              ]
+            },
+            {
+              "id": "it_a1_gen_u2_l4_i2",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "it",
+              "type": "phrase",
+              "text": "B: Va bene, iniziamo la sera.",
+              "translation": "B: Sounds good, let's start in the evening.",
+              "pos": "phrase",
+              "tags": [
+                "A1",
+                "family"
+              ]
+            },
+            {
+              "id": "it_a1_gen_u2_l4_i3",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "it",
+              "type": "phrase",
+              "text": "A: Ci vediamo a la casa.",
+              "translation": "A: Let's meet at home.",
+              "pos": "phrase",
+              "tags": [
+                "A1",
+                "family"
+              ]
+            },
+            {
+              "id": "it_a1_gen_u2_l4_i4",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "it",
+              "type": "phrase",
+              "text": "B: Perfetto, porto le note su la famiglia.",
+              "translation": "B: Perfect, I will bring notes on family.",
+              "pos": "phrase",
+              "tags": [
+                "A1",
+                "family"
+              ]
+            },
+            {
+              "id": "it_a1_gen_u2_l4_i5",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "it",
+              "type": "phrase",
+              "text": "A: Chiediamo anche a mia sorella.",
+              "translation": "A: Let's ask my sister too.",
+              "pos": "phrase",
+              "tags": [
+                "A1",
+                "family"
+              ]
+            },
+            {
+              "id": "it_a1_gen_u2_l4_i6",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "it",
+              "type": "phrase",
+              "text": "B: Ottima idea, cosi pratichiamo meglio.",
+              "translation": "B: Great idea, that way we practice better.",
+              "pos": "phrase",
+              "tags": [
+                "A1",
+                "family"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "it_a1_gen_u3",
+      "title": "Expansion: Daily Routine",
+      "lessons": [
+        {
+          "id": "it_a1_gen_u3_l1",
+          "title": "Daily Routine: Core Vocabulary",
+          "items": [
+            {
+              "id": "it_a1_gen_u3_l1_i1",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "it",
+              "type": "word",
+              "text": "la routine",
+              "translation": "routine",
+              "pos": "noun",
+              "tags": [
+                "A1",
+                "routine"
+              ]
+            },
+            {
+              "id": "it_a1_gen_u3_l1_i2",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "it",
+              "type": "word",
+              "text": "la scuola",
+              "translation": "school",
+              "pos": "noun",
+              "tags": [
+                "A1",
+                "routine"
+              ]
+            },
+            {
+              "id": "it_a1_gen_u3_l1_i3",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "it",
+              "type": "word",
+              "text": "studiare",
+              "translation": "studying",
+              "pos": "verb",
+              "tags": [
+                "A1",
+                "routine"
+              ]
+            },
+            {
+              "id": "it_a1_gen_u3_l1_i4",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "it",
+              "type": "phrase",
+              "text": "Parlo con il professore.",
+              "translation": "I speak with the teacher.",
+              "pos": "phrase",
+              "tags": [
+                "A1",
+                "routine"
+              ]
+            },
+            {
+              "id": "it_a1_gen_u3_l1_i5",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "it",
+              "type": "phrase",
+              "text": "Studio la routine ogni giorno.",
+              "translation": "I study routine every day.",
+              "pos": "phrase",
+              "tags": [
+                "A1",
+                "routine"
+              ]
+            },
+            {
+              "id": "it_a1_gen_u3_l1_i6",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "it",
+              "type": "phrase",
+              "text": "Uso la scuola per praticare studiare.",
+              "translation": "I use school to practice studying.",
+              "pos": "phrase",
+              "tags": [
+                "A1",
+                "routine"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "it_a1_gen_u3_l2",
+          "title": "Daily Routine: Useful Questions",
+          "items": [
+            {
+              "id": "it_a1_gen_u3_l2_i1",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "it",
+              "type": "phrase",
+              "text": "Dove si trova la scuola?",
+              "translation": "Where is school?",
+              "pos": "phrase",
+              "tags": [
+                "A1",
+                "routine"
+              ]
+            },
+            {
+              "id": "it_a1_gen_u3_l2_i2",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "it",
+              "type": "phrase",
+              "text": "Quando inizi studiare?",
+              "translation": "When do you start studying?",
+              "pos": "phrase",
+              "tags": [
+                "A1",
+                "routine"
+              ]
+            },
+            {
+              "id": "it_a1_gen_u3_l2_i3",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "it",
+              "type": "phrase",
+              "text": "Con chi discuti di la routine?",
+              "translation": "Who do you discuss routine with?",
+              "pos": "phrase",
+              "tags": [
+                "A1",
+                "routine"
+              ]
+            },
+            {
+              "id": "it_a1_gen_u3_l2_i4",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "it",
+              "type": "phrase",
+              "text": "Quanto tempo dedichi a studiare?",
+              "translation": "How much time do you dedicate to studying?",
+              "pos": "phrase",
+              "tags": [
+                "A1",
+                "routine"
+              ]
+            },
+            {
+              "id": "it_a1_gen_u3_l2_i5",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "it",
+              "type": "phrase",
+              "text": "Puoi spiegare la routine in modo semplice?",
+              "translation": "Can you explain routine in a simple way?",
+              "pos": "phrase",
+              "tags": [
+                "A1",
+                "routine"
+              ]
+            },
+            {
+              "id": "it_a1_gen_u3_l2_i6",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "it",
+              "type": "phrase",
+              "text": "Perche scegli la scuola?",
+              "translation": "Why do you choose school?",
+              "pos": "phrase",
+              "tags": [
+                "A1",
+                "routine"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "it_a1_gen_u3_l3",
+          "title": "Daily Routine: Everyday Responses",
+          "items": [
+            {
+              "id": "it_a1_gen_u3_l3_i1",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "it",
+              "type": "phrase",
+              "text": "Di solito inizio studiare ogni giorno.",
+              "translation": "I usually start studying every day.",
+              "pos": "phrase",
+              "tags": [
+                "A1",
+                "routine"
+              ]
+            },
+            {
+              "id": "it_a1_gen_u3_l3_i2",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "it",
+              "type": "phrase",
+              "text": "Preferisco la scuola perche e pratico.",
+              "translation": "I prefer school because it is practical.",
+              "pos": "phrase",
+              "tags": [
+                "A1",
+                "routine"
+              ]
+            },
+            {
+              "id": "it_a1_gen_u3_l3_i3",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "it",
+              "type": "phrase",
+              "text": "Ne parlo spesso con il professore.",
+              "translation": "I often talk about it with the teacher.",
+              "pos": "phrase",
+              "tags": [
+                "A1",
+                "routine"
+              ]
+            },
+            {
+              "id": "it_a1_gen_u3_l3_i4",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "it",
+              "type": "phrase",
+              "text": "Vorrei migliorare in studiare.",
+              "translation": "I would like to improve in studying.",
+              "pos": "phrase",
+              "tags": [
+                "A1",
+                "routine"
+              ]
+            },
+            {
+              "id": "it_a1_gen_u3_l3_i5",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "it",
+              "type": "phrase",
+              "text": "Ho bisogno di piu pratica su la routine.",
+              "translation": "I need more practice on routine.",
+              "pos": "phrase",
+              "tags": [
+                "A1",
+                "routine"
+              ]
+            },
+            {
+              "id": "it_a1_gen_u3_l3_i6",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "it",
+              "type": "phrase",
+              "text": "Possiamo rivedere tutto con calma.",
+              "translation": "We can review everything calmly.",
+              "pos": "phrase",
+              "tags": [
+                "A1",
+                "routine"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "it_a1_gen_u3_l4",
+          "title": "Daily Routine: Mini Dialogues",
+          "items": [
+            {
+              "id": "it_a1_gen_u3_l4_i1",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "it",
+              "type": "phrase",
+              "text": "A: Parliamo di la routine oggi.",
+              "translation": "A: Let's talk about routine today.",
+              "pos": "phrase",
+              "tags": [
+                "A1",
+                "routine"
+              ]
+            },
+            {
+              "id": "it_a1_gen_u3_l4_i2",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "it",
+              "type": "phrase",
+              "text": "B: Va bene, iniziamo ogni giorno.",
+              "translation": "B: Sounds good, let's start every day.",
+              "pos": "phrase",
+              "tags": [
+                "A1",
+                "routine"
+              ]
+            },
+            {
+              "id": "it_a1_gen_u3_l4_i3",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "it",
+              "type": "phrase",
+              "text": "A: Ci vediamo a la scuola.",
+              "translation": "A: Let's meet at school.",
+              "pos": "phrase",
+              "tags": [
+                "A1",
+                "routine"
+              ]
+            },
+            {
+              "id": "it_a1_gen_u3_l4_i4",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "it",
+              "type": "phrase",
+              "text": "B: Perfetto, porto le note su la routine.",
+              "translation": "B: Perfect, I will bring notes on routine.",
+              "pos": "phrase",
+              "tags": [
+                "A1",
+                "routine"
+              ]
+            },
+            {
+              "id": "it_a1_gen_u3_l4_i5",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "it",
+              "type": "phrase",
+              "text": "A: Chiediamo anche a il professore.",
+              "translation": "A: Let's ask the teacher too.",
+              "pos": "phrase",
+              "tags": [
+                "A1",
+                "routine"
+              ]
+            },
+            {
+              "id": "it_a1_gen_u3_l4_i6",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "it",
+              "type": "phrase",
+              "text": "B: Ottima idea, cosi pratichiamo meglio.",
+              "translation": "B: Great idea, that way we practice better.",
+              "pos": "phrase",
+              "tags": [
+                "A1",
+                "routine"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

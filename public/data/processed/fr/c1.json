@@ -1,0 +1,1533 @@
+{
+  "language": "fr",
+  "level": "C1",
+  "units": [
+    {
+      "id": "fr_c1_u1",
+      "title": "Discourse and Persuasion",
+      "lessons": [
+        {
+          "id": "fr_c1_u1_l1",
+          "title": "Structured Argument",
+          "items": [
+            {
+              "id": "fr_c1_these_centrale",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "La these centrale repose sur trois constats principaux.",
+              "translation": "The central thesis is based on three main findings.",
+              "pos": "phrase",
+              "tags": [
+                "C1",
+                "argumentation"
+              ]
+            },
+            {
+              "id": "fr_c1_hypothese_verifier",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "Il convient de verifier cette hypothese avec rigueur.",
+              "translation": "This hypothesis should be verified rigorously.",
+              "pos": "phrase",
+              "tags": [
+                "C1",
+                "argumentation"
+              ]
+            },
+            {
+              "id": "fr_c1_raisonnement_coherent",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "Votre raisonnement reste coherent, mais incomplet.",
+              "translation": "Your reasoning remains coherent, but incomplete.",
+              "pos": "phrase",
+              "tags": [
+                "C1",
+                "argumentation"
+              ]
+            },
+            {
+              "id": "fr_c1_premisse_contestable",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "La premisse initiale me parait contestable.",
+              "translation": "The initial premise seems debatable to me.",
+              "pos": "phrase",
+              "tags": [
+                "C1",
+                "argumentation"
+              ]
+            },
+            {
+              "id": "fr_c1_conclusion_nuancer",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "Il faut nuancer la conclusion a la lumiere des donnees.",
+              "translation": "The conclusion must be nuanced in light of the data.",
+              "pos": "phrase",
+              "tags": [
+                "C1",
+                "argumentation"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "fr_c1_u1_l2",
+          "title": "Nuance and Concession",
+          "items": [
+            {
+              "id": "fr_c1_reconnaitre_limites",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "Je reconnais les limites de cette approche.",
+              "translation": "I acknowledge the limits of this approach.",
+              "pos": "phrase",
+              "tags": [
+                "C1",
+                "nuance"
+              ]
+            },
+            {
+              "id": "fr_c1_toutefois_preciser",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "Toutefois, il importe de preciser le contexte.",
+              "translation": "However, it is important to clarify the context.",
+              "pos": "phrase",
+              "tags": [
+                "C1",
+                "nuance"
+              ]
+            },
+            {
+              "id": "fr_c1_partiellement_justifie",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "Votre objection est partiellement justifiee.",
+              "translation": "Your objection is partially justified.",
+              "pos": "phrase",
+              "tags": [
+                "C1",
+                "nuance"
+              ]
+            },
+            {
+              "id": "fr_c1_difficile_trancher",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "Il est difficile de trancher sans criteres explicites.",
+              "translation": "It is difficult to decide without explicit criteria.",
+              "pos": "phrase",
+              "tags": [
+                "C1",
+                "nuance"
+              ]
+            },
+            {
+              "id": "fr_c1_position_equilibree",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "Nous devrions adopter une position plus equilibree.",
+              "translation": "We should adopt a more balanced position.",
+              "pos": "phrase",
+              "tags": [
+                "C1",
+                "nuance"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "fr_c1_u1_l3",
+          "title": "Public Speaking",
+          "items": [
+            {
+              "id": "fr_c1_ouvrir_intervention",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "Je voudrais ouvrir mon intervention par un constat simple.",
+              "translation": "I would like to open my talk with a simple observation.",
+              "pos": "phrase",
+              "tags": [
+                "C1",
+                "speaking"
+              ]
+            },
+            {
+              "id": "fr_c1_anticiper_questions",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "Je vais anticiper les questions les plus frequentes.",
+              "translation": "I will anticipate the most frequent questions.",
+              "pos": "phrase",
+              "tags": [
+                "C1",
+                "speaking"
+              ]
+            },
+            {
+              "id": "fr_c1_rythme_discours",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "Le rythme du discours doit rester soutenu mais clair.",
+              "translation": "The pace of the speech should remain sustained but clear.",
+              "pos": "phrase",
+              "tags": [
+                "C1",
+                "speaking"
+              ]
+            },
+            {
+              "id": "fr_c1_relancer_attention",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "Permettez-moi de relancer votre attention sur ce point.",
+              "translation": "Allow me to bring your attention back to this point.",
+              "pos": "phrase",
+              "tags": [
+                "C1",
+                "speaking"
+              ]
+            },
+            {
+              "id": "fr_c1_clore_intervention",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "Je vais clore mon intervention en formulant trois priorites.",
+              "translation": "I will close my talk by stating three priorities.",
+              "pos": "phrase",
+              "tags": [
+                "C1",
+                "speaking"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr_c1_u2",
+      "title": "Leadership and Collaboration",
+      "lessons": [
+        {
+          "id": "fr_c1_u2_l1",
+          "title": "Strategy and Risk",
+          "items": [
+            {
+              "id": "fr_c1_evaluer_scenarios",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "Nous devons evaluer plusieurs scenarios de risque.",
+              "translation": "We need to evaluate several risk scenarios.",
+              "pos": "phrase",
+              "tags": [
+                "C1",
+                "leadership"
+              ]
+            },
+            {
+              "id": "fr_c1_prioriser_ressources",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "Il faut prioriser les ressources sur les enjeux critiques.",
+              "translation": "Resources must be prioritized on critical issues.",
+              "pos": "phrase",
+              "tags": [
+                "C1",
+                "leadership"
+              ]
+            },
+            {
+              "id": "fr_c1_plan_contingence",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "Un plan de contingence est indispensable.",
+              "translation": "A contingency plan is essential.",
+              "pos": "phrase",
+              "tags": [
+                "C1",
+                "leadership"
+              ]
+            },
+            {
+              "id": "fr_c1_reviser_hypotheses",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "Nous devons reviser nos hypotheses de croissance.",
+              "translation": "We need to revise our growth assumptions.",
+              "pos": "phrase",
+              "tags": [
+                "C1",
+                "leadership"
+              ]
+            },
+            {
+              "id": "fr_c1_bitrage_rapide",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "Un arbitrage rapide s'impose avant la fin de semaine.",
+              "translation": "A quick decision is required before the end of the week.",
+              "pos": "phrase",
+              "tags": [
+                "C1",
+                "leadership"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "fr_c1_u2_l2",
+          "title": "Mediation and Conflict",
+          "items": [
+            {
+              "id": "fr_c1_tension_equipe",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "La tension au sein de l'equipe est palpable.",
+              "translation": "Tension within the team is palpable.",
+              "pos": "phrase",
+              "tags": [
+                "C1",
+                "mediation"
+              ]
+            },
+            {
+              "id": "fr_c1_cadrer_echange",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "Je propose de cadrer l'echange autour des faits.",
+              "translation": "I suggest framing the discussion around facts.",
+              "pos": "phrase",
+              "tags": [
+                "C1",
+                "mediation"
+              ]
+            },
+            {
+              "id": "fr_c1_reformuler_positions",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "Permettez-moi de reformuler vos positions respectives.",
+              "translation": "Allow me to rephrase your respective positions.",
+              "pos": "phrase",
+              "tags": [
+                "C1",
+                "mediation"
+              ]
+            },
+            {
+              "id": "fr_c1_point_accord",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "Nous avons deja un point d'accord substantiel.",
+              "translation": "We already have a substantial point of agreement.",
+              "pos": "phrase",
+              "tags": [
+                "C1",
+                "mediation"
+              ]
+            },
+            {
+              "id": "fr_c1_protocole_resolution",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "Fixons un protocole clair de resolution.",
+              "translation": "Let us set a clear resolution protocol.",
+              "pos": "phrase",
+              "tags": [
+                "C1",
+                "mediation"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "fr_c1_u2_l3",
+          "title": "Feedback and Performance",
+          "items": [
+            {
+              "id": "fr_c1_retour_constructif",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "Je vais vous faire un retour precis et constructif.",
+              "translation": "I will give you precise and constructive feedback.",
+              "pos": "phrase",
+              "tags": [
+                "C1",
+                "performance"
+              ]
+            },
+            {
+              "id": "fr_c1_points_amelioration",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "Deux points d'amelioration meritent votre attention.",
+              "translation": "Two improvement points deserve your attention.",
+              "pos": "phrase",
+              "tags": [
+                "C1",
+                "performance"
+              ]
+            },
+            {
+              "id": "fr_c1_progression_notable",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "Votre progression est notable sur ce trimestre.",
+              "translation": "Your progress this quarter is notable.",
+              "pos": "phrase",
+              "tags": [
+                "C1",
+                "performance"
+              ]
+            },
+            {
+              "id": "fr_c1_attentes_explicites",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "Les attentes doivent etre explicites et mesurables.",
+              "translation": "Expectations must be explicit and measurable.",
+              "pos": "phrase",
+              "tags": [
+                "C1",
+                "performance"
+              ]
+            },
+            {
+              "id": "fr_c1_suivi_regulier",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "Un suivi regulier facilitera la progression.",
+              "translation": "Regular follow-up will facilitate progress.",
+              "pos": "phrase",
+              "tags": [
+                "C1",
+                "performance"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr_c1_u3",
+      "title": "Academic and Abstract Topics",
+      "lessons": [
+        {
+          "id": "fr_c1_u3_l1",
+          "title": "Research Discussion",
+          "items": [
+            {
+              "id": "fr_c1_cadre_theorique",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "Le cadre theorique doit etre clairement delimite.",
+              "translation": "The theoretical framework must be clearly delimited.",
+              "pos": "phrase",
+              "tags": [
+                "C1",
+                "academic"
+              ]
+            },
+            {
+              "id": "fr_c1_methodologie_mixte",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "Une methodologie mixte renforcerait l'etude.",
+              "translation": "A mixed methodology would strengthen the study.",
+              "pos": "phrase",
+              "tags": [
+                "C1",
+                "academic"
+              ]
+            },
+            {
+              "id": "fr_c1_biais_echantillonnage",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "Le biais d'echantillonnage reste une limite majeure.",
+              "translation": "Sampling bias remains a major limitation.",
+              "pos": "phrase",
+              "tags": [
+                "C1",
+                "academic"
+              ]
+            },
+            {
+              "id": "fr_c1_reproductibilite",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "La reproductibilite des resultats est essentielle.",
+              "translation": "Result reproducibility is essential.",
+              "pos": "phrase",
+              "tags": [
+                "C1",
+                "academic"
+              ]
+            },
+            {
+              "id": "fr_c1_resultats_preliminaires",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "Ces resultats demeurent preliminaires.",
+              "translation": "These results remain preliminary.",
+              "pos": "phrase",
+              "tags": [
+                "C1",
+                "academic"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "fr_c1_u3_l2",
+          "title": "Ethics and Policy",
+          "items": [
+            {
+              "id": "fr_c1_dilemme_ethique",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "Nous faisons face a un dilemme ethique complexe.",
+              "translation": "We are facing a complex ethical dilemma.",
+              "pos": "phrase",
+              "tags": [
+                "C1",
+                "policy"
+              ]
+            },
+            {
+              "id": "fr_c1_regulation_proportionnee",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "La regulation devrait rester proportionnee aux risques.",
+              "translation": "Regulation should remain proportional to the risks.",
+              "pos": "phrase",
+              "tags": [
+                "C1",
+                "policy"
+              ]
+            },
+            {
+              "id": "fr_c1_effets_indesirables",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "Cette mesure pourrait produire des effets indesirables.",
+              "translation": "This measure could produce unintended effects.",
+              "pos": "phrase",
+              "tags": [
+                "C1",
+                "policy"
+              ]
+            },
+            {
+              "id": "fr_c1_consultation_parties",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "Une consultation des parties prenantes est necessaire.",
+              "translation": "A stakeholder consultation is necessary.",
+              "pos": "phrase",
+              "tags": [
+                "C1",
+                "policy"
+              ]
+            },
+            {
+              "id": "fr_c1_recommandation_graduee",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "Je recommande une mise en oeuvre graduee.",
+              "translation": "I recommend a phased implementation.",
+              "pos": "phrase",
+              "tags": [
+                "C1",
+                "policy"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "fr_c1_u3_l3",
+          "title": "Synthesis and Critique",
+          "items": [
+            {
+              "id": "fr_c1_synthese_transversale",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "Je propose une synthese transversale des contributions.",
+              "translation": "I propose a cross-cutting synthesis of contributions.",
+              "pos": "phrase",
+              "tags": [
+                "C1",
+                "analysis"
+              ]
+            },
+            {
+              "id": "fr_c1_lecture_critique",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "Votre lecture critique est solide et bien argumentee.",
+              "translation": "Your critical reading is solid and well argued.",
+              "pos": "phrase",
+              "tags": [
+                "C1",
+                "analysis"
+              ]
+            },
+            {
+              "id": "fr_c1_lacune_conceptuelle",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "On observe une lacune conceptuelle dans le modele.",
+              "translation": "A conceptual gap is observed in the model.",
+              "pos": "phrase",
+              "tags": [
+                "C1",
+                "analysis"
+              ]
+            },
+            {
+              "id": "fr_c1_reformuler_problematique",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "Il faudrait reformuler la problematique initiale.",
+              "translation": "The initial research question should be reformulated.",
+              "pos": "phrase",
+              "tags": [
+                "C1",
+                "analysis"
+              ]
+            },
+            {
+              "id": "fr_c1_recommandations_operationnelles",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "Les recommandations doivent rester operationnelles.",
+              "translation": "Recommendations must remain actionable.",
+              "pos": "phrase",
+              "tags": [
+                "C1",
+                "analysis"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr_c1_gen_u1",
+      "title": "Expansion: Policy Analysis",
+      "lessons": [
+        {
+          "id": "fr_c1_gen_u1_l1",
+          "title": "Policy Analysis: Core Vocabulary",
+          "items": [
+            {
+              "id": "fr_c1_gen_u1_l1_i1",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "word",
+              "text": "la strategie",
+              "translation": "strategy",
+              "pos": "noun",
+              "tags": [
+                "C1",
+                "policy"
+              ]
+            },
+            {
+              "id": "fr_c1_gen_u1_l1_i2",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "word",
+              "text": "le conseil",
+              "translation": "the board",
+              "pos": "noun",
+              "tags": [
+                "C1",
+                "policy"
+              ]
+            },
+            {
+              "id": "fr_c1_gen_u1_l1_i3",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "word",
+              "text": "argumenter",
+              "translation": "arguing clearly",
+              "pos": "verb",
+              "tags": [
+                "C1",
+                "policy"
+              ]
+            },
+            {
+              "id": "fr_c1_gen_u1_l1_i4",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "Je parle avec la direction.",
+              "translation": "I speak with leadership.",
+              "pos": "phrase",
+              "tags": [
+                "C1",
+                "policy"
+              ]
+            },
+            {
+              "id": "fr_c1_gen_u1_l1_i5",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "J'etudie la strategie a long terme.",
+              "translation": "I study strategy in the long term.",
+              "pos": "phrase",
+              "tags": [
+                "C1",
+                "policy"
+              ]
+            },
+            {
+              "id": "fr_c1_gen_u1_l1_i6",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "J'utilise le conseil pour pratiquer argumenter.",
+              "translation": "I use the board to practice arguing clearly.",
+              "pos": "phrase",
+              "tags": [
+                "C1",
+                "policy"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "fr_c1_gen_u1_l2",
+          "title": "Policy Analysis: Useful Questions",
+          "items": [
+            {
+              "id": "fr_c1_gen_u1_l2_i1",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "Ou se trouve le conseil ?",
+              "translation": "Where is the board?",
+              "pos": "phrase",
+              "tags": [
+                "C1",
+                "policy"
+              ]
+            },
+            {
+              "id": "fr_c1_gen_u1_l2_i2",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "Quand commences-tu argumenter ?",
+              "translation": "When do you start arguing clearly?",
+              "pos": "phrase",
+              "tags": [
+                "C1",
+                "policy"
+              ]
+            },
+            {
+              "id": "fr_c1_gen_u1_l2_i3",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "Avec qui discutes-tu de la strategie ?",
+              "translation": "Who do you discuss strategy with?",
+              "pos": "phrase",
+              "tags": [
+                "C1",
+                "policy"
+              ]
+            },
+            {
+              "id": "fr_c1_gen_u1_l2_i4",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "Combien de temps consacres-tu a argumenter ?",
+              "translation": "How much time do you dedicate to arguing clearly?",
+              "pos": "phrase",
+              "tags": [
+                "C1",
+                "policy"
+              ]
+            },
+            {
+              "id": "fr_c1_gen_u1_l2_i5",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "Peux-tu expliquer la strategie simplement ?",
+              "translation": "Can you explain strategy simply?",
+              "pos": "phrase",
+              "tags": [
+                "C1",
+                "policy"
+              ]
+            },
+            {
+              "id": "fr_c1_gen_u1_l2_i6",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "Pourquoi choisis-tu le conseil ?",
+              "translation": "Why do you choose the board?",
+              "pos": "phrase",
+              "tags": [
+                "C1",
+                "policy"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "fr_c1_gen_u1_l3",
+          "title": "Policy Analysis: Everyday Responses",
+          "items": [
+            {
+              "id": "fr_c1_gen_u1_l3_i1",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "En general, je commence argumenter a long terme.",
+              "translation": "In general, I start arguing clearly in the long term.",
+              "pos": "phrase",
+              "tags": [
+                "C1",
+                "policy"
+              ]
+            },
+            {
+              "id": "fr_c1_gen_u1_l3_i2",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "Je prefere le conseil parce que c'est pratique.",
+              "translation": "I prefer the board because it is practical.",
+              "pos": "phrase",
+              "tags": [
+                "C1",
+                "policy"
+              ]
+            },
+            {
+              "id": "fr_c1_gen_u1_l3_i3",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "J'en parle souvent avec la direction.",
+              "translation": "I often talk about it with leadership.",
+              "pos": "phrase",
+              "tags": [
+                "C1",
+                "policy"
+              ]
+            },
+            {
+              "id": "fr_c1_gen_u1_l3_i4",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "Je veux progresser en argumenter.",
+              "translation": "I want to improve in arguing clearly.",
+              "pos": "phrase",
+              "tags": [
+                "C1",
+                "policy"
+              ]
+            },
+            {
+              "id": "fr_c1_gen_u1_l3_i5",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "J'ai besoin de plus de pratique sur la strategie.",
+              "translation": "I need more practice on strategy.",
+              "pos": "phrase",
+              "tags": [
+                "C1",
+                "policy"
+              ]
+            },
+            {
+              "id": "fr_c1_gen_u1_l3_i6",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "On peut revoir tout cela calmement.",
+              "translation": "We can review all this calmly.",
+              "pos": "phrase",
+              "tags": [
+                "C1",
+                "policy"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "fr_c1_gen_u1_l4",
+          "title": "Policy Analysis: Mini Dialogues",
+          "items": [
+            {
+              "id": "fr_c1_gen_u1_l4_i1",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "A: Parlons de la strategie aujourd'hui.",
+              "translation": "A: Let's talk about strategy today.",
+              "pos": "phrase",
+              "tags": [
+                "C1",
+                "policy"
+              ]
+            },
+            {
+              "id": "fr_c1_gen_u1_l4_i2",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "B: D'accord, on commence a long terme.",
+              "translation": "B: Agreed, we start in the long term.",
+              "pos": "phrase",
+              "tags": [
+                "C1",
+                "policy"
+              ]
+            },
+            {
+              "id": "fr_c1_gen_u1_l4_i3",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "A: On se retrouve a le conseil.",
+              "translation": "A: We will meet at the board.",
+              "pos": "phrase",
+              "tags": [
+                "C1",
+                "policy"
+              ]
+            },
+            {
+              "id": "fr_c1_gen_u1_l4_i4",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "B: Parfait, j'apporte des notes sur la strategie.",
+              "translation": "B: Perfect, I will bring notes on strategy.",
+              "pos": "phrase",
+              "tags": [
+                "C1",
+                "policy"
+              ]
+            },
+            {
+              "id": "fr_c1_gen_u1_l4_i5",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "A: Invitons aussi la direction.",
+              "translation": "A: Let's invite leadership too.",
+              "pos": "phrase",
+              "tags": [
+                "C1",
+                "policy"
+              ]
+            },
+            {
+              "id": "fr_c1_gen_u1_l4_i6",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "B: Bonne idee, on progressera plus vite.",
+              "translation": "B: Good idea, we will progress faster.",
+              "pos": "phrase",
+              "tags": [
+                "C1",
+                "policy"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr_c1_gen_u2",
+      "title": "Expansion: Research Communication",
+      "lessons": [
+        {
+          "id": "fr_c1_gen_u2_l1",
+          "title": "Research Communication: Core Vocabulary",
+          "items": [
+            {
+              "id": "fr_c1_gen_u2_l1_i1",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "word",
+              "text": "l'analyse",
+              "translation": "analysis",
+              "pos": "noun",
+              "tags": [
+                "C1",
+                "research"
+              ]
+            },
+            {
+              "id": "fr_c1_gen_u2_l1_i2",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "word",
+              "text": "le laboratoire",
+              "translation": "the lab",
+              "pos": "noun",
+              "tags": [
+                "C1",
+                "research"
+              ]
+            },
+            {
+              "id": "fr_c1_gen_u2_l1_i3",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "word",
+              "text": "demontrer",
+              "translation": "demonstrating",
+              "pos": "verb",
+              "tags": [
+                "C1",
+                "research"
+              ]
+            },
+            {
+              "id": "fr_c1_gen_u2_l1_i4",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "Je parle avec la chercheuse.",
+              "translation": "I speak with the researcher.",
+              "pos": "phrase",
+              "tags": [
+                "C1",
+                "research"
+              ]
+            },
+            {
+              "id": "fr_c1_gen_u2_l1_i5",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "J'etudie l'analyse au prochain trimestre.",
+              "translation": "I study analysis next quarter.",
+              "pos": "phrase",
+              "tags": [
+                "C1",
+                "research"
+              ]
+            },
+            {
+              "id": "fr_c1_gen_u2_l1_i6",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "J'utilise le laboratoire pour pratiquer demontrer.",
+              "translation": "I use the lab to practice demonstrating.",
+              "pos": "phrase",
+              "tags": [
+                "C1",
+                "research"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "fr_c1_gen_u2_l2",
+          "title": "Research Communication: Useful Questions",
+          "items": [
+            {
+              "id": "fr_c1_gen_u2_l2_i1",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "Ou se trouve le laboratoire ?",
+              "translation": "Where is the lab?",
+              "pos": "phrase",
+              "tags": [
+                "C1",
+                "research"
+              ]
+            },
+            {
+              "id": "fr_c1_gen_u2_l2_i2",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "Quand commences-tu demontrer ?",
+              "translation": "When do you start demonstrating?",
+              "pos": "phrase",
+              "tags": [
+                "C1",
+                "research"
+              ]
+            },
+            {
+              "id": "fr_c1_gen_u2_l2_i3",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "Avec qui discutes-tu de l'analyse ?",
+              "translation": "Who do you discuss analysis with?",
+              "pos": "phrase",
+              "tags": [
+                "C1",
+                "research"
+              ]
+            },
+            {
+              "id": "fr_c1_gen_u2_l2_i4",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "Combien de temps consacres-tu a demontrer ?",
+              "translation": "How much time do you dedicate to demonstrating?",
+              "pos": "phrase",
+              "tags": [
+                "C1",
+                "research"
+              ]
+            },
+            {
+              "id": "fr_c1_gen_u2_l2_i5",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "Peux-tu expliquer l'analyse simplement ?",
+              "translation": "Can you explain analysis simply?",
+              "pos": "phrase",
+              "tags": [
+                "C1",
+                "research"
+              ]
+            },
+            {
+              "id": "fr_c1_gen_u2_l2_i6",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "Pourquoi choisis-tu le laboratoire ?",
+              "translation": "Why do you choose the lab?",
+              "pos": "phrase",
+              "tags": [
+                "C1",
+                "research"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "fr_c1_gen_u2_l3",
+          "title": "Research Communication: Everyday Responses",
+          "items": [
+            {
+              "id": "fr_c1_gen_u2_l3_i1",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "En general, je commence demontrer au prochain trimestre.",
+              "translation": "In general, I start demonstrating next quarter.",
+              "pos": "phrase",
+              "tags": [
+                "C1",
+                "research"
+              ]
+            },
+            {
+              "id": "fr_c1_gen_u2_l3_i2",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "Je prefere le laboratoire parce que c'est pratique.",
+              "translation": "I prefer the lab because it is practical.",
+              "pos": "phrase",
+              "tags": [
+                "C1",
+                "research"
+              ]
+            },
+            {
+              "id": "fr_c1_gen_u2_l3_i3",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "J'en parle souvent avec la chercheuse.",
+              "translation": "I often talk about it with the researcher.",
+              "pos": "phrase",
+              "tags": [
+                "C1",
+                "research"
+              ]
+            },
+            {
+              "id": "fr_c1_gen_u2_l3_i4",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "Je veux progresser en demontrer.",
+              "translation": "I want to improve in demonstrating.",
+              "pos": "phrase",
+              "tags": [
+                "C1",
+                "research"
+              ]
+            },
+            {
+              "id": "fr_c1_gen_u2_l3_i5",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "J'ai besoin de plus de pratique sur l'analyse.",
+              "translation": "I need more practice on analysis.",
+              "pos": "phrase",
+              "tags": [
+                "C1",
+                "research"
+              ]
+            },
+            {
+              "id": "fr_c1_gen_u2_l3_i6",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "On peut revoir tout cela calmement.",
+              "translation": "We can review all this calmly.",
+              "pos": "phrase",
+              "tags": [
+                "C1",
+                "research"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "fr_c1_gen_u2_l4",
+          "title": "Research Communication: Mini Dialogues",
+          "items": [
+            {
+              "id": "fr_c1_gen_u2_l4_i1",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "A: Parlons de l'analyse aujourd'hui.",
+              "translation": "A: Let's talk about analysis today.",
+              "pos": "phrase",
+              "tags": [
+                "C1",
+                "research"
+              ]
+            },
+            {
+              "id": "fr_c1_gen_u2_l4_i2",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "B: D'accord, on commence au prochain trimestre.",
+              "translation": "B: Agreed, we start next quarter.",
+              "pos": "phrase",
+              "tags": [
+                "C1",
+                "research"
+              ]
+            },
+            {
+              "id": "fr_c1_gen_u2_l4_i3",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "A: On se retrouve a le laboratoire.",
+              "translation": "A: We will meet at the lab.",
+              "pos": "phrase",
+              "tags": [
+                "C1",
+                "research"
+              ]
+            },
+            {
+              "id": "fr_c1_gen_u2_l4_i4",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "B: Parfait, j'apporte des notes sur l'analyse.",
+              "translation": "B: Perfect, I will bring notes on analysis.",
+              "pos": "phrase",
+              "tags": [
+                "C1",
+                "research"
+              ]
+            },
+            {
+              "id": "fr_c1_gen_u2_l4_i5",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "A: Invitons aussi la chercheuse.",
+              "translation": "A: Let's invite the researcher too.",
+              "pos": "phrase",
+              "tags": [
+                "C1",
+                "research"
+              ]
+            },
+            {
+              "id": "fr_c1_gen_u2_l4_i6",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "B: Bonne idee, on progressera plus vite.",
+              "translation": "B: Good idea, we will progress faster.",
+              "pos": "phrase",
+              "tags": [
+                "C1",
+                "research"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

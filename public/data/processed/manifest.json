@@ -1,0 +1,14 @@
+{
+  "bundles": [
+    {"language": "fr", "level": "A1", "path": "fr/a1.json"},
+    {"language": "fr", "level": "A2", "path": "fr/a2.json"},
+    {"language": "fr", "level": "B1", "path": "fr/b1.json"},
+    {"language": "fr", "level": "B2", "path": "fr/b2.json"},
+    {"language": "fr", "level": "C1", "path": "fr/c1.json"},
+    {"language": "it", "level": "A1", "path": "it/a1.json"},
+    {"language": "it", "level": "A2", "path": "it/a2.json"},
+    {"language": "it", "level": "B1", "path": "it/b1.json"},
+    {"language": "it", "level": "B2", "path": "it/b2.json"},
+    {"language": "it", "level": "C1", "path": "it/c1.json"}
+  ]
+}

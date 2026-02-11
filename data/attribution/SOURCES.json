@@ -1,0 +1,32 @@
+{
+  "sources": [
+    {
+      "id": "curated",
+      "name": "Curated Starter Content",
+      "license": "Proprietary (app-owned)",
+      "url": null,
+      "notes": "Initial A1 content written in-house."
+    },
+    {
+      "id": "tatoeba",
+      "name": "Tatoeba",
+      "license": "CC BY 2.0 FR (text); some entries CC0",
+      "url": "https://tatoeba.org/",
+      "notes": "MVP uses text-only sentences. Audio excluded."
+    },
+    {
+      "id": "wiktionary",
+      "name": "Wiktionary",
+      "license": "CC BY-SA 4.0 / GFDL",
+      "url": "https://www.wiktionary.org/",
+      "notes": "Use one license consistently for derivative data."
+    },
+    {
+      "id": "freedict",
+      "name": "FreeDict",
+      "license": "Varies by dictionary (often GPL)",
+      "url": "https://freedict.org/",
+      "notes": "Check the TEI header for each dictionary license."
+    }
+  ]
+}

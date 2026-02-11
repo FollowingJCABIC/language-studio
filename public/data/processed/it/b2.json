@@ -1,0 +1,1923 @@
+{
+  "language": "it",
+  "level": "B2",
+  "units": [
+    {
+      "id": "it_b2_u1",
+      "title": "Professional Communication",
+      "lessons": [
+        {
+          "id": "it_b2_u1_l1",
+          "title": "Formal Email and Requests",
+          "items": [
+            {
+              "id": "it_b2_scrivo_in_merito",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "it",
+              "type": "phrase",
+              "text": "Le scrivo in merito al nostro progetto comune.",
+              "translation": "I am writing regarding our joint project.",
+              "pos": "phrase",
+              "tags": [
+                "B2",
+                "professional"
+              ]
+            },
+            {
+              "id": "it_b2_confermare_disponibilita",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "it",
+              "type": "phrase",
+              "text": "Potrebbe confermarmi la sua disponibilita?",
+              "translation": "Could you confirm your availability?",
+              "pos": "phrase",
+              "tags": [
+                "B2",
+                "professional"
+              ]
+            },
+            {
+              "id": "it_b2_ringrazio_anticipo",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "it",
+              "type": "phrase",
+              "text": "La ringrazio in anticipo per la risposta.",
+              "translation": "Thank you in advance for your reply.",
+              "pos": "phrase",
+              "tags": [
+                "B2",
+                "professional"
+              ]
+            },
+            {
+              "id": "it_b2_resto_disposizione",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "it",
+              "type": "phrase",
+              "text": "Resto a sua disposizione per eventuali chiarimenti.",
+              "translation": "I remain at your disposal for any clarification.",
+              "pos": "phrase",
+              "tags": [
+                "B2",
+                "professional"
+              ]
+            },
+            {
+              "id": "it_b2_allegato_documento",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "it",
+              "type": "phrase",
+              "text": "In allegato trova il documento firmato.",
+              "translation": "You will find the signed document attached.",
+              "pos": "phrase",
+              "tags": [
+                "B2",
+                "professional"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "it_b2_u1_l2",
+          "title": "Negotiation and Constraints",
+          "items": [
+            {
+              "id": "it_b2_budget_limitato",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "it",
+              "type": "phrase",
+              "text": "Il nostro budget e limitato per questo trimestre.",
+              "translation": "Our budget is limited for this quarter.",
+              "pos": "phrase",
+              "tags": [
+                "B2",
+                "negotiation"
+              ]
+            },
+            {
+              "id": "it_b2_valutare_alternativa",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "it",
+              "type": "phrase",
+              "text": "Possiamo valutare un'alternativa realistica?",
+              "translation": "Can we consider a realistic alternative?",
+              "pos": "phrase",
+              "tags": [
+                "B2",
+                "negotiation"
+              ]
+            },
+            {
+              "id": "it_b2_non_risponde_vincoli",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "it",
+              "type": "phrase",
+              "text": "Questa proposta non risponde ai nostri vincoli.",
+              "translation": "This proposal does not meet our constraints.",
+              "pos": "phrase",
+              "tags": [
+                "B2",
+                "negotiation"
+              ]
+            },
+            {
+              "id": "it_b2_accettare_condizioni",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "it",
+              "type": "phrase",
+              "text": "Possiamo accettare a determinate condizioni.",
+              "translation": "We can accept under certain conditions.",
+              "pos": "phrase",
+              "tags": [
+                "B2",
+                "negotiation"
+              ]
+            },
+            {
+              "id": "it_b2_rivedere_calendario",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "it",
+              "type": "phrase",
+              "text": "Sara necessario rivedere il calendario di consegna.",
+              "translation": "We will need to revise the delivery schedule.",
+              "pos": "phrase",
+              "tags": [
+                "B2",
+                "negotiation"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "it_b2_u1_l3",
+          "title": "Presenting and Arguing",
+          "items": [
+            {
+              "id": "it_b2_approfondire_punto",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "it",
+              "type": "phrase",
+              "text": "Mi permetta di approfondire questo punto.",
+              "translation": "Allow me to expand on this point.",
+              "pos": "phrase",
+              "tags": [
+                "B2",
+                "argumentation"
+              ]
+            },
+            {
+              "id": "it_b2_tendenza_chiara",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "it",
+              "type": "phrase",
+              "text": "I dati mostrano una tendenza chiara.",
+              "translation": "The data show a clear trend.",
+              "pos": "phrase",
+              "tags": [
+                "B2",
+                "argumentation"
+              ]
+            },
+            {
+              "id": "it_b2_argomento_discutibile",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "it",
+              "type": "phrase",
+              "text": "Questo argomento mi sembra discutibile.",
+              "translation": "That argument seems debatable to me.",
+              "pos": "phrase",
+              "tags": [
+                "B2",
+                "argumentation"
+              ]
+            },
+            {
+              "id": "it_b2_causa_conseguenza",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "it",
+              "type": "phrase",
+              "text": "Dobbiamo distinguere causa e conseguenza.",
+              "translation": "We must distinguish cause and consequence.",
+              "pos": "phrase",
+              "tags": [
+                "B2",
+                "argumentation"
+              ]
+            },
+            {
+              "id": "it_b2_soluzione_sostenibile",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "it",
+              "type": "phrase",
+              "text": "In conclusione, questa e la soluzione piu sostenibile.",
+              "translation": "In conclusion, this is the most sustainable solution.",
+              "pos": "phrase",
+              "tags": [
+                "B2",
+                "argumentation"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "it_b2_u2",
+      "title": "Society and Media",
+      "lessons": [
+        {
+          "id": "it_b2_u2_l1",
+          "title": "News and Information",
+          "items": [
+            {
+              "id": "it_b2_fonti_affidabili",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "it",
+              "type": "phrase",
+              "text": "Secondo diverse fonti affidabili, la situazione evolve.",
+              "translation": "According to several reliable sources, the situation is evolving.",
+              "pos": "phrase",
+              "tags": [
+                "B2",
+                "media"
+              ]
+            },
+            {
+              "id": "it_b2_informazione_verificare",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "it",
+              "type": "phrase",
+              "text": "Questa informazione va verificata prima della pubblicazione.",
+              "translation": "This information must be verified before publication.",
+              "pos": "phrase",
+              "tags": [
+                "B2",
+                "media"
+              ]
+            },
+            {
+              "id": "it_b2_reportage_contesto",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "it",
+              "type": "phrase",
+              "text": "Il servizio manca di contesto storico.",
+              "translation": "The report lacks historical context.",
+              "pos": "phrase",
+              "tags": [
+                "B2",
+                "media"
+              ]
+            },
+            {
+              "id": "it_b2_dibattito_polarizzato",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "it",
+              "type": "phrase",
+              "text": "Il dibattito pubblico resta molto polarizzato.",
+              "translation": "The public debate remains highly polarized.",
+              "pos": "phrase",
+              "tags": [
+                "B2",
+                "media"
+              ]
+            },
+            {
+              "id": "it_b2_numeri_cautela",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "it",
+              "type": "phrase",
+              "text": "I numeri vanno interpretati con cautela.",
+              "translation": "Numbers must be interpreted carefully.",
+              "pos": "phrase",
+              "tags": [
+                "B2",
+                "media"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "it_b2_u2_l2",
+          "title": "Civic Services",
+          "items": [
+            {
+              "id": "it_b2_contestare_decisione",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "it",
+              "type": "phrase",
+              "text": "Vorrei contestare questa decisione.",
+              "translation": "I wish to challenge this decision.",
+              "pos": "phrase",
+              "tags": [
+                "B2",
+                "services"
+              ]
+            },
+            {
+              "id": "it_b2_termine_ricorso",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "it",
+              "type": "phrase",
+              "text": "Qual e il termine per il ricorso?",
+              "translation": "What is the appeal deadline?",
+              "pos": "phrase",
+              "tags": [
+                "B2",
+                "services"
+              ]
+            },
+            {
+              "id": "it_b2_pratica_lavorazione",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "it",
+              "type": "phrase",
+              "text": "La pratica e in fase di lavorazione.",
+              "translation": "The file is being processed.",
+              "pos": "phrase",
+              "tags": [
+                "B2",
+                "services"
+              ]
+            },
+            {
+              "id": "it_b2_documento_mancante",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "it",
+              "type": "phrase",
+              "text": "Manca un documento giustificativo essenziale.",
+              "translation": "An essential supporting document is missing.",
+              "pos": "phrase",
+              "tags": [
+                "B2",
+                "services"
+              ]
+            },
+            {
+              "id": "it_b2_procedura_esatta",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "it",
+              "type": "phrase",
+              "text": "Mi indichi per favore la procedura esatta.",
+              "translation": "Please indicate the exact procedure.",
+              "pos": "phrase",
+              "tags": [
+                "B2",
+                "services"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "it_b2_u2_l3",
+          "title": "Culture and Interpretation",
+          "items": [
+            {
+              "id": "it_b2_film_temi_complessi",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "it",
+              "type": "phrase",
+              "text": "Questo film affronta temi complessi.",
+              "translation": "This film addresses complex themes.",
+              "pos": "phrase",
+              "tags": [
+                "B2",
+                "culture"
+              ]
+            },
+            {
+              "id": "it_b2_opera_norme_sociali",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "it",
+              "type": "phrase",
+              "text": "L'opera mette in discussione le norme sociali.",
+              "translation": "The work questions social norms.",
+              "pos": "phrase",
+              "tags": [
+                "B2",
+                "culture"
+              ]
+            },
+            {
+              "id": "it_b2_regia_sobria",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "it",
+              "type": "phrase",
+              "text": "La regia e volutamente sobria.",
+              "translation": "The direction is deliberately understated.",
+              "pos": "phrase",
+              "tags": [
+                "B2",
+                "culture"
+              ]
+            },
+            {
+              "id": "it_b2_finale_aperto",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "it",
+              "type": "phrase",
+              "text": "Sono stato colpito dal finale aperto.",
+              "translation": "I was moved by the open ending.",
+              "pos": "phrase",
+              "tags": [
+                "B2",
+                "culture"
+              ]
+            },
+            {
+              "id": "it_b2_interpretazione_riduttiva",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "it",
+              "type": "phrase",
+              "text": "Questa interpretazione mi sembra riduttiva.",
+              "translation": "This interpretation seems reductive to me.",
+              "pos": "phrase",
+              "tags": [
+                "B2",
+                "culture"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "it_b2_u3",
+      "title": "Advanced Daily Life",
+      "lessons": [
+        {
+          "id": "it_b2_u3_l1",
+          "title": "Housing and Contracts",
+          "items": [
+            {
+              "id": "it_b2_contratto_rinnovo",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "it",
+              "type": "phrase",
+              "text": "Il contratto verra rinnovato automaticamente.",
+              "translation": "The lease will be renewed automatically.",
+              "pos": "phrase",
+              "tags": [
+                "B2",
+                "housing"
+              ]
+            },
+            {
+              "id": "it_b2_clausola_ambigua",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "it",
+              "type": "phrase",
+              "text": "Questa clausola mi sembra ambigua.",
+              "translation": "This clause seems ambiguous to me.",
+              "pos": "phrase",
+              "tags": [
+                "B2",
+                "housing"
+              ]
+            },
+            {
+              "id": "it_b2_verbale_consegna",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "it",
+              "type": "phrase",
+              "text": "Dobbiamo fare un verbale di consegna.",
+              "translation": "We need to carry out an inventory inspection.",
+              "pos": "phrase",
+              "tags": [
+                "B2",
+                "housing"
+              ]
+            },
+            {
+              "id": "it_b2_proprietario_garante",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "it",
+              "type": "phrase",
+              "text": "Il proprietario richiede un garante.",
+              "translation": "The landlord requires a guarantor.",
+              "pos": "phrase",
+              "tags": [
+                "B2",
+                "housing"
+              ]
+            },
+            {
+              "id": "it_b2_spese_non_incluse",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "it",
+              "type": "phrase",
+              "text": "Le spese non sono incluse nell'affitto.",
+              "translation": "Utilities are not included in the rent.",
+              "pos": "phrase",
+              "tags": [
+                "B2",
+                "housing"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "it_b2_u3_l2",
+          "title": "Health and Advice",
+          "items": [
+            {
+              "id": "it_b2_sintomi_persistono",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "it",
+              "type": "phrase",
+              "text": "I sintomi persistono nonostante la terapia.",
+              "translation": "The symptoms persist despite treatment.",
+              "pos": "phrase",
+              "tags": [
+                "B2",
+                "health"
+              ]
+            },
+            {
+              "id": "it_b2_precedenti_clinici",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "it",
+              "type": "phrase",
+              "text": "Ha precedenti clinici rilevanti?",
+              "translation": "Do you have any relevant medical history?",
+              "pos": "phrase",
+              "tags": [
+                "B2",
+                "health"
+              ]
+            },
+            {
+              "id": "it_b2_secondo_parere",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "it",
+              "type": "phrase",
+              "text": "E preferibile chiedere un secondo parere.",
+              "translation": "It is preferable to seek a second opinion.",
+              "pos": "phrase",
+              "tags": [
+                "B2",
+                "health"
+              ]
+            },
+            {
+              "id": "it_b2_effetti_collaterali",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "it",
+              "type": "phrase",
+              "text": "Questo farmaco puo causare effetti collaterali.",
+              "translation": "This medicine may cause side effects.",
+              "pos": "phrase",
+              "tags": [
+                "B2",
+                "health"
+              ]
+            },
+            {
+              "id": "it_b2_dolore_peggiora",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "it",
+              "type": "phrase",
+              "text": "Prenoti una visita se il dolore peggiora.",
+              "translation": "Book an appointment if the pain worsens.",
+              "pos": "phrase",
+              "tags": [
+                "B2",
+                "health"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "it_b2_u3_l3",
+          "title": "Travel and Incidents",
+          "items": [
+            {
+              "id": "it_b2_volo_rinviato",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "it",
+              "type": "phrase",
+              "text": "Il mio volo e stato rinviato senza spiegazioni.",
+              "translation": "My flight was delayed without explanation.",
+              "pos": "phrase",
+              "tags": [
+                "B2",
+                "travel"
+              ]
+            },
+            {
+              "id": "it_b2_presentare_reclamo",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "it",
+              "type": "phrase",
+              "text": "Vorrei presentare un reclamo ufficiale.",
+              "translation": "I want to file an official complaint.",
+              "pos": "phrase",
+              "tags": [
+                "B2",
+                "travel"
+              ]
+            },
+            {
+              "id": "it_b2_bagagli_non_trasferiti",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "it",
+              "type": "phrase",
+              "text": "I miei bagagli non sono stati trasferiti.",
+              "translation": "My luggage was not transferred.",
+              "pos": "phrase",
+              "tags": [
+                "B2",
+                "travel"
+              ]
+            },
+            {
+              "id": "it_b2_contatto_prioritario",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "it",
+              "type": "phrase",
+              "text": "A chi devo rivolgermi con priorita?",
+              "translation": "Whom should I contact first?",
+              "pos": "phrase",
+              "tags": [
+                "B2",
+                "travel"
+              ]
+            },
+            {
+              "id": "it_b2_attestato_scritto",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "it",
+              "type": "phrase",
+              "text": "Puo fornirmi un attestato scritto?",
+              "translation": "Can you provide me with a written statement?",
+              "pos": "phrase",
+              "tags": [
+                "B2",
+                "travel"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "it_b2_gen_u1",
+      "title": "Expansion: Negotiation Practice",
+      "lessons": [
+        {
+          "id": "it_b2_gen_u1_l1",
+          "title": "Negotiation Practice: Core Vocabulary",
+          "items": [
+            {
+              "id": "it_b2_gen_u1_l1_i1",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "it",
+              "type": "word",
+              "text": "la proposta",
+              "translation": "proposal",
+              "pos": "noun",
+              "tags": [
+                "B2",
+                "negotiation"
+              ]
+            },
+            {
+              "id": "it_b2_gen_u1_l1_i2",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "it",
+              "type": "word",
+              "text": "la riunione",
+              "translation": "the meeting",
+              "pos": "noun",
+              "tags": [
+                "B2",
+                "negotiation"
+              ]
+            },
+            {
+              "id": "it_b2_gen_u1_l1_i3",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "it",
+              "type": "word",
+              "text": "negoziare",
+              "translation": "negotiating",
+              "pos": "verb",
+              "tags": [
+                "B2",
+                "negotiation"
+              ]
+            },
+            {
+              "id": "it_b2_gen_u1_l1_i4",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "it",
+              "type": "phrase",
+              "text": "Parlo con il cliente.",
+              "translation": "I speak with the client.",
+              "pos": "phrase",
+              "tags": [
+                "B2",
+                "negotiation"
+              ]
+            },
+            {
+              "id": "it_b2_gen_u1_l1_i5",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "it",
+              "type": "phrase",
+              "text": "Studio la proposta a breve.",
+              "translation": "I study proposal soon.",
+              "pos": "phrase",
+              "tags": [
+                "B2",
+                "negotiation"
+              ]
+            },
+            {
+              "id": "it_b2_gen_u1_l1_i6",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "it",
+              "type": "phrase",
+              "text": "Uso la riunione per praticare negoziare.",
+              "translation": "I use the meeting to practice negotiating.",
+              "pos": "phrase",
+              "tags": [
+                "B2",
+                "negotiation"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "it_b2_gen_u1_l2",
+          "title": "Negotiation Practice: Useful Questions",
+          "items": [
+            {
+              "id": "it_b2_gen_u1_l2_i1",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "it",
+              "type": "phrase",
+              "text": "Dove si trova la riunione?",
+              "translation": "Where is the meeting?",
+              "pos": "phrase",
+              "tags": [
+                "B2",
+                "negotiation"
+              ]
+            },
+            {
+              "id": "it_b2_gen_u1_l2_i2",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "it",
+              "type": "phrase",
+              "text": "Quando inizi negoziare?",
+              "translation": "When do you start negotiating?",
+              "pos": "phrase",
+              "tags": [
+                "B2",
+                "negotiation"
+              ]
+            },
+            {
+              "id": "it_b2_gen_u1_l2_i3",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "it",
+              "type": "phrase",
+              "text": "Con chi discuti di la proposta?",
+              "translation": "Who do you discuss proposal with?",
+              "pos": "phrase",
+              "tags": [
+                "B2",
+                "negotiation"
+              ]
+            },
+            {
+              "id": "it_b2_gen_u1_l2_i4",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "it",
+              "type": "phrase",
+              "text": "Quanto tempo dedichi a negoziare?",
+              "translation": "How much time do you dedicate to negotiating?",
+              "pos": "phrase",
+              "tags": [
+                "B2",
+                "negotiation"
+              ]
+            },
+            {
+              "id": "it_b2_gen_u1_l2_i5",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "it",
+              "type": "phrase",
+              "text": "Puoi spiegare la proposta in modo semplice?",
+              "translation": "Can you explain proposal in a simple way?",
+              "pos": "phrase",
+              "tags": [
+                "B2",
+                "negotiation"
+              ]
+            },
+            {
+              "id": "it_b2_gen_u1_l2_i6",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "it",
+              "type": "phrase",
+              "text": "Perche scegli la riunione?",
+              "translation": "Why do you choose the meeting?",
+              "pos": "phrase",
+              "tags": [
+                "B2",
+                "negotiation"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "it_b2_gen_u1_l3",
+          "title": "Negotiation Practice: Everyday Responses",
+          "items": [
+            {
+              "id": "it_b2_gen_u1_l3_i1",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "it",
+              "type": "phrase",
+              "text": "Di solito inizio negoziare a breve.",
+              "translation": "I usually start negotiating soon.",
+              "pos": "phrase",
+              "tags": [
+                "B2",
+                "negotiation"
+              ]
+            },
+            {
+              "id": "it_b2_gen_u1_l3_i2",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "it",
+              "type": "phrase",
+              "text": "Preferisco la riunione perche e pratico.",
+              "translation": "I prefer the meeting because it is practical.",
+              "pos": "phrase",
+              "tags": [
+                "B2",
+                "negotiation"
+              ]
+            },
+            {
+              "id": "it_b2_gen_u1_l3_i3",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "it",
+              "type": "phrase",
+              "text": "Ne parlo spesso con il cliente.",
+              "translation": "I often talk about it with the client.",
+              "pos": "phrase",
+              "tags": [
+                "B2",
+                "negotiation"
+              ]
+            },
+            {
+              "id": "it_b2_gen_u1_l3_i4",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "it",
+              "type": "phrase",
+              "text": "Vorrei migliorare in negoziare.",
+              "translation": "I would like to improve in negotiating.",
+              "pos": "phrase",
+              "tags": [
+                "B2",
+                "negotiation"
+              ]
+            },
+            {
+              "id": "it_b2_gen_u1_l3_i5",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "it",
+              "type": "phrase",
+              "text": "Ho bisogno di piu pratica su la proposta.",
+              "translation": "I need more practice on proposal.",
+              "pos": "phrase",
+              "tags": [
+                "B2",
+                "negotiation"
+              ]
+            },
+            {
+              "id": "it_b2_gen_u1_l3_i6",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "it",
+              "type": "phrase",
+              "text": "Possiamo rivedere tutto con calma.",
+              "translation": "We can review everything calmly.",
+              "pos": "phrase",
+              "tags": [
+                "B2",
+                "negotiation"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "it_b2_gen_u1_l4",
+          "title": "Negotiation Practice: Mini Dialogues",
+          "items": [
+            {
+              "id": "it_b2_gen_u1_l4_i1",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "it",
+              "type": "phrase",
+              "text": "A: Parliamo di la proposta oggi.",
+              "translation": "A: Let's talk about proposal today.",
+              "pos": "phrase",
+              "tags": [
+                "B2",
+                "negotiation"
+              ]
+            },
+            {
+              "id": "it_b2_gen_u1_l4_i2",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "it",
+              "type": "phrase",
+              "text": "B: Va bene, iniziamo a breve.",
+              "translation": "B: Sounds good, let's start soon.",
+              "pos": "phrase",
+              "tags": [
+                "B2",
+                "negotiation"
+              ]
+            },
+            {
+              "id": "it_b2_gen_u1_l4_i3",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "it",
+              "type": "phrase",
+              "text": "A: Ci vediamo a la riunione.",
+              "translation": "A: Let's meet at the meeting.",
+              "pos": "phrase",
+              "tags": [
+                "B2",
+                "negotiation"
+              ]
+            },
+            {
+              "id": "it_b2_gen_u1_l4_i4",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "it",
+              "type": "phrase",
+              "text": "B: Perfetto, porto le note su la proposta.",
+              "translation": "B: Perfect, I will bring notes on proposal.",
+              "pos": "phrase",
+              "tags": [
+                "B2",
+                "negotiation"
+              ]
+            },
+            {
+              "id": "it_b2_gen_u1_l4_i5",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "it",
+              "type": "phrase",
+              "text": "A: Chiediamo anche a il cliente.",
+              "translation": "A: Let's ask the client too.",
+              "pos": "phrase",
+              "tags": [
+                "B2",
+                "negotiation"
+              ]
+            },
+            {
+              "id": "it_b2_gen_u1_l4_i6",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "it",
+              "type": "phrase",
+              "text": "B: Ottima idea, cosi pratichiamo meglio.",
+              "translation": "B: Great idea, that way we practice better.",
+              "pos": "phrase",
+              "tags": [
+                "B2",
+                "negotiation"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "it_b2_gen_u2",
+      "title": "Expansion: Public Services",
+      "lessons": [
+        {
+          "id": "it_b2_gen_u2_l1",
+          "title": "Public Services: Core Vocabulary",
+          "items": [
+            {
+              "id": "it_b2_gen_u2_l1_i1",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "it",
+              "type": "word",
+              "text": "la procedura",
+              "translation": "procedure",
+              "pos": "noun",
+              "tags": [
+                "B2",
+                "policy"
+              ]
+            },
+            {
+              "id": "it_b2_gen_u2_l1_i2",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "it",
+              "type": "word",
+              "text": "il comune",
+              "translation": "city hall",
+              "pos": "noun",
+              "tags": [
+                "B2",
+                "policy"
+              ]
+            },
+            {
+              "id": "it_b2_gen_u2_l1_i3",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "it",
+              "type": "word",
+              "text": "verificare",
+              "translation": "verifying",
+              "pos": "verb",
+              "tags": [
+                "B2",
+                "policy"
+              ]
+            },
+            {
+              "id": "it_b2_gen_u2_l1_i4",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "it",
+              "type": "phrase",
+              "text": "Parlo con il funzionario.",
+              "translation": "I speak with the official.",
+              "pos": "phrase",
+              "tags": [
+                "B2",
+                "policy"
+              ]
+            },
+            {
+              "id": "it_b2_gen_u2_l1_i5",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "it",
+              "type": "phrase",
+              "text": "Studio la procedura entro venerdi.",
+              "translation": "I study procedure by Friday.",
+              "pos": "phrase",
+              "tags": [
+                "B2",
+                "policy"
+              ]
+            },
+            {
+              "id": "it_b2_gen_u2_l1_i6",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "it",
+              "type": "phrase",
+              "text": "Uso il comune per praticare verificare.",
+              "translation": "I use city hall to practice verifying.",
+              "pos": "phrase",
+              "tags": [
+                "B2",
+                "policy"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "it_b2_gen_u2_l2",
+          "title": "Public Services: Useful Questions",
+          "items": [
+            {
+              "id": "it_b2_gen_u2_l2_i1",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "it",
+              "type": "phrase",
+              "text": "Dove si trova il comune?",
+              "translation": "Where is city hall?",
+              "pos": "phrase",
+              "tags": [
+                "B2",
+                "policy"
+              ]
+            },
+            {
+              "id": "it_b2_gen_u2_l2_i2",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "it",
+              "type": "phrase",
+              "text": "Quando inizi verificare?",
+              "translation": "When do you start verifying?",
+              "pos": "phrase",
+              "tags": [
+                "B2",
+                "policy"
+              ]
+            },
+            {
+              "id": "it_b2_gen_u2_l2_i3",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "it",
+              "type": "phrase",
+              "text": "Con chi discuti di la procedura?",
+              "translation": "Who do you discuss procedure with?",
+              "pos": "phrase",
+              "tags": [
+                "B2",
+                "policy"
+              ]
+            },
+            {
+              "id": "it_b2_gen_u2_l2_i4",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "it",
+              "type": "phrase",
+              "text": "Quanto tempo dedichi a verificare?",
+              "translation": "How much time do you dedicate to verifying?",
+              "pos": "phrase",
+              "tags": [
+                "B2",
+                "policy"
+              ]
+            },
+            {
+              "id": "it_b2_gen_u2_l2_i5",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "it",
+              "type": "phrase",
+              "text": "Puoi spiegare la procedura in modo semplice?",
+              "translation": "Can you explain procedure in a simple way?",
+              "pos": "phrase",
+              "tags": [
+                "B2",
+                "policy"
+              ]
+            },
+            {
+              "id": "it_b2_gen_u2_l2_i6",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "it",
+              "type": "phrase",
+              "text": "Perche scegli il comune?",
+              "translation": "Why do you choose city hall?",
+              "pos": "phrase",
+              "tags": [
+                "B2",
+                "policy"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "it_b2_gen_u2_l3",
+          "title": "Public Services: Everyday Responses",
+          "items": [
+            {
+              "id": "it_b2_gen_u2_l3_i1",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "it",
+              "type": "phrase",
+              "text": "Di solito inizio verificare entro venerdi.",
+              "translation": "I usually start verifying by Friday.",
+              "pos": "phrase",
+              "tags": [
+                "B2",
+                "policy"
+              ]
+            },
+            {
+              "id": "it_b2_gen_u2_l3_i2",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "it",
+              "type": "phrase",
+              "text": "Preferisco il comune perche e pratico.",
+              "translation": "I prefer city hall because it is practical.",
+              "pos": "phrase",
+              "tags": [
+                "B2",
+                "policy"
+              ]
+            },
+            {
+              "id": "it_b2_gen_u2_l3_i3",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "it",
+              "type": "phrase",
+              "text": "Ne parlo spesso con il funzionario.",
+              "translation": "I often talk about it with the official.",
+              "pos": "phrase",
+              "tags": [
+                "B2",
+                "policy"
+              ]
+            },
+            {
+              "id": "it_b2_gen_u2_l3_i4",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "it",
+              "type": "phrase",
+              "text": "Vorrei migliorare in verificare.",
+              "translation": "I would like to improve in verifying.",
+              "pos": "phrase",
+              "tags": [
+                "B2",
+                "policy"
+              ]
+            },
+            {
+              "id": "it_b2_gen_u2_l3_i5",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "it",
+              "type": "phrase",
+              "text": "Ho bisogno di piu pratica su la procedura.",
+              "translation": "I need more practice on procedure.",
+              "pos": "phrase",
+              "tags": [
+                "B2",
+                "policy"
+              ]
+            },
+            {
+              "id": "it_b2_gen_u2_l3_i6",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "it",
+              "type": "phrase",
+              "text": "Possiamo rivedere tutto con calma.",
+              "translation": "We can review everything calmly.",
+              "pos": "phrase",
+              "tags": [
+                "B2",
+                "policy"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "it_b2_gen_u2_l4",
+          "title": "Public Services: Mini Dialogues",
+          "items": [
+            {
+              "id": "it_b2_gen_u2_l4_i1",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "it",
+              "type": "phrase",
+              "text": "A: Parliamo di la procedura oggi.",
+              "translation": "A: Let's talk about procedure today.",
+              "pos": "phrase",
+              "tags": [
+                "B2",
+                "policy"
+              ]
+            },
+            {
+              "id": "it_b2_gen_u2_l4_i2",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "it",
+              "type": "phrase",
+              "text": "B: Va bene, iniziamo entro venerdi.",
+              "translation": "B: Sounds good, let's start by Friday.",
+              "pos": "phrase",
+              "tags": [
+                "B2",
+                "policy"
+              ]
+            },
+            {
+              "id": "it_b2_gen_u2_l4_i3",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "it",
+              "type": "phrase",
+              "text": "A: Ci vediamo a il comune.",
+              "translation": "A: Let's meet at city hall.",
+              "pos": "phrase",
+              "tags": [
+                "B2",
+                "policy"
+              ]
+            },
+            {
+              "id": "it_b2_gen_u2_l4_i4",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "it",
+              "type": "phrase",
+              "text": "B: Perfetto, porto le note su la procedura.",
+              "translation": "B: Perfect, I will bring notes on procedure.",
+              "pos": "phrase",
+              "tags": [
+                "B2",
+                "policy"
+              ]
+            },
+            {
+              "id": "it_b2_gen_u2_l4_i5",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "it",
+              "type": "phrase",
+              "text": "A: Chiediamo anche a il funzionario.",
+              "translation": "A: Let's ask the official too.",
+              "pos": "phrase",
+              "tags": [
+                "B2",
+                "policy"
+              ]
+            },
+            {
+              "id": "it_b2_gen_u2_l4_i6",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "it",
+              "type": "phrase",
+              "text": "B: Ottima idea, cosi pratichiamo meglio.",
+              "translation": "B: Great idea, that way we practice better.",
+              "pos": "phrase",
+              "tags": [
+                "B2",
+                "policy"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "it_b2_gen_u3",
+      "title": "Expansion: Cultural Events",
+      "lessons": [
+        {
+          "id": "it_b2_gen_u3_l1",
+          "title": "Cultural Events: Core Vocabulary",
+          "items": [
+            {
+              "id": "it_b2_gen_u3_l1_i1",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "it",
+              "type": "word",
+              "text": "la mostra",
+              "translation": "exhibition",
+              "pos": "noun",
+              "tags": [
+                "B2",
+                "culture"
+              ]
+            },
+            {
+              "id": "it_b2_gen_u3_l1_i2",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "it",
+              "type": "word",
+              "text": "il museo",
+              "translation": "the museum",
+              "pos": "noun",
+              "tags": [
+                "B2",
+                "culture"
+              ]
+            },
+            {
+              "id": "it_b2_gen_u3_l1_i3",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "it",
+              "type": "word",
+              "text": "presentare",
+              "translation": "presenting",
+              "pos": "verb",
+              "tags": [
+                "B2",
+                "culture"
+              ]
+            },
+            {
+              "id": "it_b2_gen_u3_l1_i4",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "it",
+              "type": "phrase",
+              "text": "Parlo con il curatore.",
+              "translation": "I speak with the curator.",
+              "pos": "phrase",
+              "tags": [
+                "B2",
+                "culture"
+              ]
+            },
+            {
+              "id": "it_b2_gen_u3_l1_i5",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "it",
+              "type": "phrase",
+              "text": "Studio la mostra questo mese.",
+              "translation": "I study exhibition this month.",
+              "pos": "phrase",
+              "tags": [
+                "B2",
+                "culture"
+              ]
+            },
+            {
+              "id": "it_b2_gen_u3_l1_i6",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "it",
+              "type": "phrase",
+              "text": "Uso il museo per praticare presentare.",
+              "translation": "I use the museum to practice presenting.",
+              "pos": "phrase",
+              "tags": [
+                "B2",
+                "culture"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "it_b2_gen_u3_l2",
+          "title": "Cultural Events: Useful Questions",
+          "items": [
+            {
+              "id": "it_b2_gen_u3_l2_i1",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "it",
+              "type": "phrase",
+              "text": "Dove si trova il museo?",
+              "translation": "Where is the museum?",
+              "pos": "phrase",
+              "tags": [
+                "B2",
+                "culture"
+              ]
+            },
+            {
+              "id": "it_b2_gen_u3_l2_i2",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "it",
+              "type": "phrase",
+              "text": "Quando inizi presentare?",
+              "translation": "When do you start presenting?",
+              "pos": "phrase",
+              "tags": [
+                "B2",
+                "culture"
+              ]
+            },
+            {
+              "id": "it_b2_gen_u3_l2_i3",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "it",
+              "type": "phrase",
+              "text": "Con chi discuti di la mostra?",
+              "translation": "Who do you discuss exhibition with?",
+              "pos": "phrase",
+              "tags": [
+                "B2",
+                "culture"
+              ]
+            },
+            {
+              "id": "it_b2_gen_u3_l2_i4",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "it",
+              "type": "phrase",
+              "text": "Quanto tempo dedichi a presentare?",
+              "translation": "How much time do you dedicate to presenting?",
+              "pos": "phrase",
+              "tags": [
+                "B2",
+                "culture"
+              ]
+            },
+            {
+              "id": "it_b2_gen_u3_l2_i5",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "it",
+              "type": "phrase",
+              "text": "Puoi spiegare la mostra in modo semplice?",
+              "translation": "Can you explain exhibition in a simple way?",
+              "pos": "phrase",
+              "tags": [
+                "B2",
+                "culture"
+              ]
+            },
+            {
+              "id": "it_b2_gen_u3_l2_i6",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "it",
+              "type": "phrase",
+              "text": "Perche scegli il museo?",
+              "translation": "Why do you choose the museum?",
+              "pos": "phrase",
+              "tags": [
+                "B2",
+                "culture"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "it_b2_gen_u3_l3",
+          "title": "Cultural Events: Everyday Responses",
+          "items": [
+            {
+              "id": "it_b2_gen_u3_l3_i1",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "it",
+              "type": "phrase",
+              "text": "Di solito inizio presentare questo mese.",
+              "translation": "I usually start presenting this month.",
+              "pos": "phrase",
+              "tags": [
+                "B2",
+                "culture"
+              ]
+            },
+            {
+              "id": "it_b2_gen_u3_l3_i2",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "it",
+              "type": "phrase",
+              "text": "Preferisco il museo perche e pratico.",
+              "translation": "I prefer the museum because it is practical.",
+              "pos": "phrase",
+              "tags": [
+                "B2",
+                "culture"
+              ]
+            },
+            {
+              "id": "it_b2_gen_u3_l3_i3",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "it",
+              "type": "phrase",
+              "text": "Ne parlo spesso con il curatore.",
+              "translation": "I often talk about it with the curator.",
+              "pos": "phrase",
+              "tags": [
+                "B2",
+                "culture"
+              ]
+            },
+            {
+              "id": "it_b2_gen_u3_l3_i4",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "it",
+              "type": "phrase",
+              "text": "Vorrei migliorare in presentare.",
+              "translation": "I would like to improve in presenting.",
+              "pos": "phrase",
+              "tags": [
+                "B2",
+                "culture"
+              ]
+            },
+            {
+              "id": "it_b2_gen_u3_l3_i5",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "it",
+              "type": "phrase",
+              "text": "Ho bisogno di piu pratica su la mostra.",
+              "translation": "I need more practice on exhibition.",
+              "pos": "phrase",
+              "tags": [
+                "B2",
+                "culture"
+              ]
+            },
+            {
+              "id": "it_b2_gen_u3_l3_i6",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "it",
+              "type": "phrase",
+              "text": "Possiamo rivedere tutto con calma.",
+              "translation": "We can review everything calmly.",
+              "pos": "phrase",
+              "tags": [
+                "B2",
+                "culture"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "it_b2_gen_u3_l4",
+          "title": "Cultural Events: Mini Dialogues",
+          "items": [
+            {
+              "id": "it_b2_gen_u3_l4_i1",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "it",
+              "type": "phrase",
+              "text": "A: Parliamo di la mostra oggi.",
+              "translation": "A: Let's talk about exhibition today.",
+              "pos": "phrase",
+              "tags": [
+                "B2",
+                "culture"
+              ]
+            },
+            {
+              "id": "it_b2_gen_u3_l4_i2",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "it",
+              "type": "phrase",
+              "text": "B: Va bene, iniziamo questo mese.",
+              "translation": "B: Sounds good, let's start this month.",
+              "pos": "phrase",
+              "tags": [
+                "B2",
+                "culture"
+              ]
+            },
+            {
+              "id": "it_b2_gen_u3_l4_i3",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "it",
+              "type": "phrase",
+              "text": "A: Ci vediamo a il museo.",
+              "translation": "A: Let's meet at the museum.",
+              "pos": "phrase",
+              "tags": [
+                "B2",
+                "culture"
+              ]
+            },
+            {
+              "id": "it_b2_gen_u3_l4_i4",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "it",
+              "type": "phrase",
+              "text": "B: Perfetto, porto le note su la mostra.",
+              "translation": "B: Perfect, I will bring notes on exhibition.",
+              "pos": "phrase",
+              "tags": [
+                "B2",
+                "culture"
+              ]
+            },
+            {
+              "id": "it_b2_gen_u3_l4_i5",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "it",
+              "type": "phrase",
+              "text": "A: Chiediamo anche a il curatore.",
+              "translation": "A: Let's ask the curator too.",
+              "pos": "phrase",
+              "tags": [
+                "B2",
+                "culture"
+              ]
+            },
+            {
+              "id": "it_b2_gen_u3_l4_i6",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "it",
+              "type": "phrase",
+              "text": "B: Ottima idea, cosi pratichiamo meglio.",
+              "translation": "B: Great idea, that way we practice better.",
+              "pos": "phrase",
+              "tags": [
+                "B2",
+                "culture"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

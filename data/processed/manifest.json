@@ -1,0 +1,6 @@
+{
+  "bundles": [
+    {"language": "fr", "level": "A1", "path": "fr/a1.json"},
+    {"language": "it", "level": "A1", "path": "it/a1.json"}
+  ]
+}

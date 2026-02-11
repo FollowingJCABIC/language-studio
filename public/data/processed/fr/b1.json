@@ -1,0 +1,1533 @@
+{
+  "language": "fr",
+  "level": "B1",
+  "units": [
+    {
+      "id": "fr_b1_u1",
+      "title": "Everyday Interaction",
+      "lessons": [
+        {
+          "id": "fr_b1_u1_l1",
+          "title": "Planning and Appointments",
+          "items": [
+            {
+              "id": "fr_b1_deplacer_rendez_vous",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "Je peux deplacer le rendez-vous ?",
+              "translation": "Can I move the appointment?",
+              "pos": "phrase",
+              "tags": [
+                "B1",
+                "planning"
+              ]
+            },
+            {
+              "id": "fr_b1_disponible_mardi",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "Je suis disponible mardi apres-midi.",
+              "translation": "I am available Tuesday afternoon.",
+              "pos": "phrase",
+              "tags": [
+                "B1",
+                "planning"
+              ]
+            },
+            {
+              "id": "fr_b1_confirmer_dix_heures",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "On confirme pour dix heures.",
+              "translation": "Let's confirm for ten o'clock.",
+              "pos": "phrase",
+              "tags": [
+                "B1",
+                "planning"
+              ]
+            },
+            {
+              "id": "fr_b1_prefere_matin",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "Je prefere tot le matin.",
+              "translation": "I prefer early in the morning.",
+              "pos": "phrase",
+              "tags": [
+                "B1",
+                "planning"
+              ]
+            },
+            {
+              "id": "fr_b1_message_rappel",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "Je vous envoie un message de rappel.",
+              "translation": "I will send you a reminder message.",
+              "pos": "phrase",
+              "tags": [
+                "B1",
+                "planning"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "fr_b1_u1_l2",
+          "title": "Clarifying and Verifying",
+          "items": [
+            {
+              "id": "fr_b1_repeter_lentement",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "Pouvez-vous repeter plus lentement ?",
+              "translation": "Can you repeat more slowly?",
+              "pos": "phrase",
+              "tags": [
+                "B1",
+                "clarification"
+              ]
+            },
+            {
+              "id": "fr_b1_si_jai_bien_compris",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "Si j'ai bien compris, ...",
+              "translation": "If I understood correctly, ...",
+              "pos": "phrase",
+              "tags": [
+                "B1",
+                "clarification"
+              ]
+            },
+            {
+              "id": "fr_b1_voulez_vous_dire",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "Que voulez-vous dire exactement ?",
+              "translation": "What exactly do you mean?",
+              "pos": "phrase",
+              "tags": [
+                "B1",
+                "clarification"
+              ]
+            },
+            {
+              "id": "fr_b1_donner_exemple",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "Pouvez-vous me donner un exemple ?",
+              "translation": "Can you give me an example?",
+              "pos": "phrase",
+              "tags": [
+                "B1",
+                "clarification"
+              ]
+            },
+            {
+              "id": "fr_b1_reformuler_verifier",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "Je vais reformuler pour verifier.",
+              "translation": "I will rephrase to verify.",
+              "pos": "phrase",
+              "tags": [
+                "B1",
+                "clarification"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "fr_b1_u1_l3",
+          "title": "Opinions and Comparisons",
+          "items": [
+            {
+              "id": "fr_b1_a_mon_avis",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "A mon avis, cette option est plus pratique.",
+              "translation": "In my opinion, this option is more practical.",
+              "pos": "phrase",
+              "tags": [
+                "B1",
+                "opinions"
+              ]
+            },
+            {
+              "id": "fr_b1_pas_tout_a_fait",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "Je ne suis pas tout a fait d'accord.",
+              "translation": "I do not fully agree.",
+              "pos": "phrase",
+              "tags": [
+                "B1",
+                "opinions"
+              ]
+            },
+            {
+              "id": "fr_b1_deux_solutions",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "Les deux solutions ont des avantages.",
+              "translation": "Both solutions have advantages.",
+              "pos": "phrase",
+              "tags": [
+                "B1",
+                "opinions"
+              ]
+            },
+            {
+              "id": "fr_b1_depend_situation",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "Cela depend de la situation.",
+              "translation": "That depends on the situation.",
+              "pos": "phrase",
+              "tags": [
+                "B1",
+                "opinions"
+              ]
+            },
+            {
+              "id": "fr_b1_premiere_idee",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "Je penche plutot pour la premiere idee.",
+              "translation": "I lean toward the first idea.",
+              "pos": "phrase",
+              "tags": [
+                "B1",
+                "opinions"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr_b1_u2",
+      "title": "Work and Study",
+      "lessons": [
+        {
+          "id": "fr_b1_u2_l1",
+          "title": "Teamwork and Deadlines",
+          "items": [
+            {
+              "id": "fr_b1_respecter_date_limite",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "Nous devons respecter la date limite.",
+              "translation": "We must meet the deadline.",
+              "pos": "phrase",
+              "tags": [
+                "B1",
+                "work"
+              ]
+            },
+            {
+              "id": "fr_b1_qui_soccupe_tache",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "Qui s'occupe de cette tache ?",
+              "translation": "Who is handling this task?",
+              "pos": "phrase",
+              "tags": [
+                "B1",
+                "work"
+              ]
+            },
+            {
+              "id": "fr_b1_prendre_premiere_partie",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "Je peux prendre la premiere partie.",
+              "translation": "I can take the first part.",
+              "pos": "phrase",
+              "tags": [
+                "B1",
+                "work"
+              ]
+            },
+            {
+              "id": "fr_b1_point_demain",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "On fait un point demain matin.",
+              "translation": "Let's do a check-in tomorrow morning.",
+              "pos": "phrase",
+              "tags": [
+                "B1",
+                "work"
+              ]
+            },
+            {
+              "id": "fr_b1_partager_document_final",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "Merci de partager le document final.",
+              "translation": "Please share the final document.",
+              "pos": "phrase",
+              "tags": [
+                "B1",
+                "work"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "fr_b1_u2_l2",
+          "title": "Meetings and Decisions",
+          "items": [
+            {
+              "id": "fr_b1_ordre_du_jour",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "Commencons par l'ordre du jour.",
+              "translation": "Let's start with the agenda.",
+              "pos": "phrase",
+              "tags": [
+                "B1",
+                "meetings"
+              ]
+            },
+            {
+              "id": "fr_b1_prioriser_sujet",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "Je propose de prioriser ce sujet.",
+              "translation": "I suggest prioritizing this topic.",
+              "pos": "phrase",
+              "tags": [
+                "B1",
+                "meetings"
+              ]
+            },
+            {
+              "id": "fr_b1_manque_donnees",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "On manque de donnees pour decider.",
+              "translation": "We are missing data to decide.",
+              "pos": "phrase",
+              "tags": [
+                "B1",
+                "meetings"
+              ]
+            },
+            {
+              "id": "fr_b1_resumer_decision",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "Pouvez-vous resumer la decision ?",
+              "translation": "Can you summarize the decision?",
+              "pos": "phrase",
+              "tags": [
+                "B1",
+                "meetings"
+              ]
+            },
+            {
+              "id": "fr_b1_noter_prochaines_etapes",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "Je note les prochaines etapes.",
+              "translation": "I am noting the next steps.",
+              "pos": "phrase",
+              "tags": [
+                "B1",
+                "meetings"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "fr_b1_u2_l3",
+          "title": "Learning and Progress",
+          "items": [
+            {
+              "id": "fr_b1_pratiquer_tous_les_jours",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "J'essaie de pratiquer tous les jours.",
+              "translation": "I try to practice every day.",
+              "pos": "phrase",
+              "tags": [
+                "B1",
+                "learning"
+              ]
+            },
+            {
+              "id": "fr_b1_mieux_oral_ecrit",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "Je comprends mieux a l'oral qu'a l'ecrit.",
+              "translation": "I understand spoken language better than written language.",
+              "pos": "phrase",
+              "tags": [
+                "B1",
+                "learning"
+              ]
+            },
+            {
+              "id": "fr_b1_mal_prononciation",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "J'ai encore du mal avec la prononciation.",
+              "translation": "I still struggle with pronunciation.",
+              "pos": "phrase",
+              "tags": [
+                "B1",
+                "learning"
+              ]
+            },
+            {
+              "id": "fr_b1_methode_memoriser",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "Cette methode m'aide a memoriser.",
+              "translation": "This method helps me memorize.",
+              "pos": "phrase",
+              "tags": [
+                "B1",
+                "learning"
+              ]
+            },
+            {
+              "id": "fr_b1_progres_mois_dernier",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "Je vois des progres depuis le mois dernier.",
+              "translation": "I can see progress since last month.",
+              "pos": "phrase",
+              "tags": [
+                "B1",
+                "learning"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr_b1_u3",
+      "title": "Travel and Services",
+      "lessons": [
+        {
+          "id": "fr_b1_u3_l1",
+          "title": "Transport Problems",
+          "items": [
+            {
+              "id": "fr_b1_train_retard",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "Le train a trente minutes de retard.",
+              "translation": "The train is thirty minutes late.",
+              "pos": "phrase",
+              "tags": [
+                "B1",
+                "travel"
+              ]
+            },
+            {
+              "id": "fr_b1_correspondance_annulee",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "La correspondance est annulee.",
+              "translation": "The connection is canceled.",
+              "pos": "phrase",
+              "tags": [
+                "B1",
+                "travel"
+              ]
+            },
+            {
+              "id": "fr_b1_billet_retour",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "Ou puis-je acheter un billet retour ?",
+              "translation": "Where can I buy a return ticket?",
+              "pos": "phrase",
+              "tags": [
+                "B1",
+                "travel"
+              ]
+            },
+            {
+              "id": "fr_b1_quai_bon",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "Ce quai est-il le bon ?",
+              "translation": "Is this the right platform?",
+              "pos": "phrase",
+              "tags": [
+                "B1",
+                "travel"
+              ]
+            },
+            {
+              "id": "fr_b1_sortie_principale",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "Je cherche la sortie principale.",
+              "translation": "I am looking for the main exit.",
+              "pos": "phrase",
+              "tags": [
+                "B1",
+                "travel"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "fr_b1_u3_l2",
+          "title": "Health and Pharmacy",
+          "items": [
+            {
+              "id": "fr_b1_mal_gorge",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "J'ai mal a la gorge depuis hier.",
+              "translation": "I have had a sore throat since yesterday.",
+              "pos": "phrase",
+              "tags": [
+                "B1",
+                "health"
+              ]
+            },
+            {
+              "id": "fr_b1_contre_fievre",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "Avez-vous quelque chose contre la fievre ?",
+              "translation": "Do you have something for fever?",
+              "pos": "phrase",
+              "tags": [
+                "B1",
+                "health"
+              ]
+            },
+            {
+              "id": "fr_b1_apres_repas",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "Je dois prendre ce medicament apres le repas.",
+              "translation": "I need to take this medicine after meals.",
+              "pos": "phrase",
+              "tags": [
+                "B1",
+                "health"
+              ]
+            },
+            {
+              "id": "fr_b1_allergique_penicilline",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "Je suis allergique a la penicilline.",
+              "translation": "I am allergic to penicillin.",
+              "pos": "phrase",
+              "tags": [
+                "B1",
+                "health"
+              ]
+            },
+            {
+              "id": "fr_b1_faut_ordonnance",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "Faut-il une ordonnance pour ce produit ?",
+              "translation": "Do I need a prescription for this product?",
+              "pos": "phrase",
+              "tags": [
+                "B1",
+                "health"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "fr_b1_u3_l3",
+          "title": "Administrative Tasks",
+          "items": [
+            {
+              "id": "fr_b1_ouvrir_compte",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "Je voudrais ouvrir un compte.",
+              "translation": "I would like to open an account.",
+              "pos": "phrase",
+              "tags": [
+                "B1",
+                "services"
+              ]
+            },
+            {
+              "id": "fr_b1_documents_fournir",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "Quels documents faut-il fournir ?",
+              "translation": "Which documents must be provided?",
+              "pos": "phrase",
+              "tags": [
+                "B1",
+                "services"
+              ]
+            },
+            {
+              "id": "fr_b1_changement_adresse",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "Je dois declarer un changement d'adresse.",
+              "translation": "I need to report a change of address.",
+              "pos": "phrase",
+              "tags": [
+                "B1",
+                "services"
+              ]
+            },
+            {
+              "id": "fr_b1_tamponner_formulaire",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "Pouvez-vous tamponner ce formulaire ?",
+              "translation": "Can you stamp this form?",
+              "pos": "phrase",
+              "tags": [
+                "B1",
+                "services"
+              ]
+            },
+            {
+              "id": "fr_b1_temps_procedure",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "Combien de temps prend la procedure ?",
+              "translation": "How long does the process take?",
+              "pos": "phrase",
+              "tags": [
+                "B1",
+                "services"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr_b1_gen_u1",
+      "title": "Expansion: Work Meetings",
+      "lessons": [
+        {
+          "id": "fr_b1_gen_u1_l1",
+          "title": "Work Meetings: Core Vocabulary",
+          "items": [
+            {
+              "id": "fr_b1_gen_u1_l1_i1",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "word",
+              "text": "le projet",
+              "translation": "project",
+              "pos": "noun",
+              "tags": [
+                "B1",
+                "projects"
+              ]
+            },
+            {
+              "id": "fr_b1_gen_u1_l1_i2",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "word",
+              "text": "la reunion",
+              "translation": "the meeting",
+              "pos": "noun",
+              "tags": [
+                "B1",
+                "projects"
+              ]
+            },
+            {
+              "id": "fr_b1_gen_u1_l1_i3",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "word",
+              "text": "organiser",
+              "translation": "organizing",
+              "pos": "verb",
+              "tags": [
+                "B1",
+                "projects"
+              ]
+            },
+            {
+              "id": "fr_b1_gen_u1_l1_i4",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "Je parle avec la collegue.",
+              "translation": "I speak with the colleague.",
+              "pos": "phrase",
+              "tags": [
+                "B1",
+                "projects"
+              ]
+            },
+            {
+              "id": "fr_b1_gen_u1_l1_i5",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "J'etudie le projet cette semaine.",
+              "translation": "I study project this week.",
+              "pos": "phrase",
+              "tags": [
+                "B1",
+                "projects"
+              ]
+            },
+            {
+              "id": "fr_b1_gen_u1_l1_i6",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "J'utilise la reunion pour pratiquer organiser.",
+              "translation": "I use the meeting to practice organizing.",
+              "pos": "phrase",
+              "tags": [
+                "B1",
+                "projects"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "fr_b1_gen_u1_l2",
+          "title": "Work Meetings: Useful Questions",
+          "items": [
+            {
+              "id": "fr_b1_gen_u1_l2_i1",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "Ou se trouve la reunion ?",
+              "translation": "Where is the meeting?",
+              "pos": "phrase",
+              "tags": [
+                "B1",
+                "projects"
+              ]
+            },
+            {
+              "id": "fr_b1_gen_u1_l2_i2",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "Quand commences-tu organiser ?",
+              "translation": "When do you start organizing?",
+              "pos": "phrase",
+              "tags": [
+                "B1",
+                "projects"
+              ]
+            },
+            {
+              "id": "fr_b1_gen_u1_l2_i3",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "Avec qui discutes-tu de le projet ?",
+              "translation": "Who do you discuss project with?",
+              "pos": "phrase",
+              "tags": [
+                "B1",
+                "projects"
+              ]
+            },
+            {
+              "id": "fr_b1_gen_u1_l2_i4",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "Combien de temps consacres-tu a organiser ?",
+              "translation": "How much time do you dedicate to organizing?",
+              "pos": "phrase",
+              "tags": [
+                "B1",
+                "projects"
+              ]
+            },
+            {
+              "id": "fr_b1_gen_u1_l2_i5",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "Peux-tu expliquer le projet simplement ?",
+              "translation": "Can you explain project simply?",
+              "pos": "phrase",
+              "tags": [
+                "B1",
+                "projects"
+              ]
+            },
+            {
+              "id": "fr_b1_gen_u1_l2_i6",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "Pourquoi choisis-tu la reunion ?",
+              "translation": "Why do you choose the meeting?",
+              "pos": "phrase",
+              "tags": [
+                "B1",
+                "projects"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "fr_b1_gen_u1_l3",
+          "title": "Work Meetings: Everyday Responses",
+          "items": [
+            {
+              "id": "fr_b1_gen_u1_l3_i1",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "En general, je commence organiser cette semaine.",
+              "translation": "In general, I start organizing this week.",
+              "pos": "phrase",
+              "tags": [
+                "B1",
+                "projects"
+              ]
+            },
+            {
+              "id": "fr_b1_gen_u1_l3_i2",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "Je prefere la reunion parce que c'est pratique.",
+              "translation": "I prefer the meeting because it is practical.",
+              "pos": "phrase",
+              "tags": [
+                "B1",
+                "projects"
+              ]
+            },
+            {
+              "id": "fr_b1_gen_u1_l3_i3",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "J'en parle souvent avec la collegue.",
+              "translation": "I often talk about it with the colleague.",
+              "pos": "phrase",
+              "tags": [
+                "B1",
+                "projects"
+              ]
+            },
+            {
+              "id": "fr_b1_gen_u1_l3_i4",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "Je veux progresser en organiser.",
+              "translation": "I want to improve in organizing.",
+              "pos": "phrase",
+              "tags": [
+                "B1",
+                "projects"
+              ]
+            },
+            {
+              "id": "fr_b1_gen_u1_l3_i5",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "J'ai besoin de plus de pratique sur le projet.",
+              "translation": "I need more practice on project.",
+              "pos": "phrase",
+              "tags": [
+                "B1",
+                "projects"
+              ]
+            },
+            {
+              "id": "fr_b1_gen_u1_l3_i6",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "On peut revoir tout cela calmement.",
+              "translation": "We can review all this calmly.",
+              "pos": "phrase",
+              "tags": [
+                "B1",
+                "projects"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "fr_b1_gen_u1_l4",
+          "title": "Work Meetings: Mini Dialogues",
+          "items": [
+            {
+              "id": "fr_b1_gen_u1_l4_i1",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "A: Parlons de le projet aujourd'hui.",
+              "translation": "A: Let's talk about project today.",
+              "pos": "phrase",
+              "tags": [
+                "B1",
+                "projects"
+              ]
+            },
+            {
+              "id": "fr_b1_gen_u1_l4_i2",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "B: D'accord, on commence cette semaine.",
+              "translation": "B: Agreed, we start this week.",
+              "pos": "phrase",
+              "tags": [
+                "B1",
+                "projects"
+              ]
+            },
+            {
+              "id": "fr_b1_gen_u1_l4_i3",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "A: On se retrouve a la reunion.",
+              "translation": "A: We will meet at the meeting.",
+              "pos": "phrase",
+              "tags": [
+                "B1",
+                "projects"
+              ]
+            },
+            {
+              "id": "fr_b1_gen_u1_l4_i4",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "B: Parfait, j'apporte des notes sur le projet.",
+              "translation": "B: Perfect, I will bring notes on project.",
+              "pos": "phrase",
+              "tags": [
+                "B1",
+                "projects"
+              ]
+            },
+            {
+              "id": "fr_b1_gen_u1_l4_i5",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "A: Invitons aussi la collegue.",
+              "translation": "A: Let's invite the colleague too.",
+              "pos": "phrase",
+              "tags": [
+                "B1",
+                "projects"
+              ]
+            },
+            {
+              "id": "fr_b1_gen_u1_l4_i6",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "B: Bonne idee, on progressera plus vite.",
+              "translation": "B: Good idea, we will progress faster.",
+              "pos": "phrase",
+              "tags": [
+                "B1",
+                "projects"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr_b1_gen_u2",
+      "title": "Expansion: Media Discussion",
+      "lessons": [
+        {
+          "id": "fr_b1_gen_u2_l1",
+          "title": "Media Discussion: Core Vocabulary",
+          "items": [
+            {
+              "id": "fr_b1_gen_u2_l1_i1",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "word",
+              "text": "l'article",
+              "translation": "article",
+              "pos": "noun",
+              "tags": [
+                "B1",
+                "media"
+              ]
+            },
+            {
+              "id": "fr_b1_gen_u2_l1_i2",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "word",
+              "text": "la redaction",
+              "translation": "the newsroom",
+              "pos": "noun",
+              "tags": [
+                "B1",
+                "media"
+              ]
+            },
+            {
+              "id": "fr_b1_gen_u2_l1_i3",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "word",
+              "text": "analyser",
+              "translation": "analyzing",
+              "pos": "verb",
+              "tags": [
+                "B1",
+                "media"
+              ]
+            },
+            {
+              "id": "fr_b1_gen_u2_l1_i4",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "Je parle avec le redacteur.",
+              "translation": "I speak with the editor.",
+              "pos": "phrase",
+              "tags": [
+                "B1",
+                "media"
+              ]
+            },
+            {
+              "id": "fr_b1_gen_u2_l1_i5",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "J'etudie l'article ce soir.",
+              "translation": "I study article this evening.",
+              "pos": "phrase",
+              "tags": [
+                "B1",
+                "media"
+              ]
+            },
+            {
+              "id": "fr_b1_gen_u2_l1_i6",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "J'utilise la redaction pour pratiquer analyser.",
+              "translation": "I use the newsroom to practice analyzing.",
+              "pos": "phrase",
+              "tags": [
+                "B1",
+                "media"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "fr_b1_gen_u2_l2",
+          "title": "Media Discussion: Useful Questions",
+          "items": [
+            {
+              "id": "fr_b1_gen_u2_l2_i1",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "Ou se trouve la redaction ?",
+              "translation": "Where is the newsroom?",
+              "pos": "phrase",
+              "tags": [
+                "B1",
+                "media"
+              ]
+            },
+            {
+              "id": "fr_b1_gen_u2_l2_i2",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "Quand commences-tu analyser ?",
+              "translation": "When do you start analyzing?",
+              "pos": "phrase",
+              "tags": [
+                "B1",
+                "media"
+              ]
+            },
+            {
+              "id": "fr_b1_gen_u2_l2_i3",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "Avec qui discutes-tu de l'article ?",
+              "translation": "Who do you discuss article with?",
+              "pos": "phrase",
+              "tags": [
+                "B1",
+                "media"
+              ]
+            },
+            {
+              "id": "fr_b1_gen_u2_l2_i4",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "Combien de temps consacres-tu a analyser ?",
+              "translation": "How much time do you dedicate to analyzing?",
+              "pos": "phrase",
+              "tags": [
+                "B1",
+                "media"
+              ]
+            },
+            {
+              "id": "fr_b1_gen_u2_l2_i5",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "Peux-tu expliquer l'article simplement ?",
+              "translation": "Can you explain article simply?",
+              "pos": "phrase",
+              "tags": [
+                "B1",
+                "media"
+              ]
+            },
+            {
+              "id": "fr_b1_gen_u2_l2_i6",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "Pourquoi choisis-tu la redaction ?",
+              "translation": "Why do you choose the newsroom?",
+              "pos": "phrase",
+              "tags": [
+                "B1",
+                "media"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "fr_b1_gen_u2_l3",
+          "title": "Media Discussion: Everyday Responses",
+          "items": [
+            {
+              "id": "fr_b1_gen_u2_l3_i1",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "En general, je commence analyser ce soir.",
+              "translation": "In general, I start analyzing this evening.",
+              "pos": "phrase",
+              "tags": [
+                "B1",
+                "media"
+              ]
+            },
+            {
+              "id": "fr_b1_gen_u2_l3_i2",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "Je prefere la redaction parce que c'est pratique.",
+              "translation": "I prefer the newsroom because it is practical.",
+              "pos": "phrase",
+              "tags": [
+                "B1",
+                "media"
+              ]
+            },
+            {
+              "id": "fr_b1_gen_u2_l3_i3",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "J'en parle souvent avec le redacteur.",
+              "translation": "I often talk about it with the editor.",
+              "pos": "phrase",
+              "tags": [
+                "B1",
+                "media"
+              ]
+            },
+            {
+              "id": "fr_b1_gen_u2_l3_i4",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "Je veux progresser en analyser.",
+              "translation": "I want to improve in analyzing.",
+              "pos": "phrase",
+              "tags": [
+                "B1",
+                "media"
+              ]
+            },
+            {
+              "id": "fr_b1_gen_u2_l3_i5",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "J'ai besoin de plus de pratique sur l'article.",
+              "translation": "I need more practice on article.",
+              "pos": "phrase",
+              "tags": [
+                "B1",
+                "media"
+              ]
+            },
+            {
+              "id": "fr_b1_gen_u2_l3_i6",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "On peut revoir tout cela calmement.",
+              "translation": "We can review all this calmly.",
+              "pos": "phrase",
+              "tags": [
+                "B1",
+                "media"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "fr_b1_gen_u2_l4",
+          "title": "Media Discussion: Mini Dialogues",
+          "items": [
+            {
+              "id": "fr_b1_gen_u2_l4_i1",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "A: Parlons de l'article aujourd'hui.",
+              "translation": "A: Let's talk about article today.",
+              "pos": "phrase",
+              "tags": [
+                "B1",
+                "media"
+              ]
+            },
+            {
+              "id": "fr_b1_gen_u2_l4_i2",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "B: D'accord, on commence ce soir.",
+              "translation": "B: Agreed, we start this evening.",
+              "pos": "phrase",
+              "tags": [
+                "B1",
+                "media"
+              ]
+            },
+            {
+              "id": "fr_b1_gen_u2_l4_i3",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "A: On se retrouve a la redaction.",
+              "translation": "A: We will meet at the newsroom.",
+              "pos": "phrase",
+              "tags": [
+                "B1",
+                "media"
+              ]
+            },
+            {
+              "id": "fr_b1_gen_u2_l4_i4",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "B: Parfait, j'apporte des notes sur l'article.",
+              "translation": "B: Perfect, I will bring notes on article.",
+              "pos": "phrase",
+              "tags": [
+                "B1",
+                "media"
+              ]
+            },
+            {
+              "id": "fr_b1_gen_u2_l4_i5",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "A: Invitons aussi le redacteur.",
+              "translation": "A: Let's invite the editor too.",
+              "pos": "phrase",
+              "tags": [
+                "B1",
+                "media"
+              ]
+            },
+            {
+              "id": "fr_b1_gen_u2_l4_i6",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "B: Bonne idee, on progressera plus vite.",
+              "translation": "B: Good idea, we will progress faster.",
+              "pos": "phrase",
+              "tags": [
+                "B1",
+                "media"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

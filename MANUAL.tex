@@ -1,0 +1,167 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{hyperref}
+\usepackage{enumitem}
+\usepackage{booktabs}
+\usepackage{parskip}
+\usepackage[T1]{fontenc}
+
+\title{Language Studio: Technical Review Breakdown}
+\author{Project Review Draft}
+\date{\today}
+
+\begin{document}
+\maketitle
+
+\section{Purpose}
+This document provides a technical breakdown of the Language Studio web application,
+focused on architecture, routing, data flow, pronunciation support, progress tracking,
+and near-term scale requirements.
+
+\section{Current Scope}
+The application currently supports:
+\begin{itemize}[leftmargin=*]
+  \item Two languages: French (\texttt{fr}) and Italian (\texttt{it}).
+  \item Five published CEFR bundle levels in production data: \texttt{A1}, \texttt{A2}, \texttt{B1}, \texttt{B2}, \texttt{C1}.
+  \item Lesson sessions with mixed activity types (flashcard, multiple choice, typing).
+  \item Review sessions generated from spaced-repetition due items.
+  \item Browser-local progress storage.
+  \item Browser speech pronunciation playback using Web Speech synthesis.
+\end{itemize}
+
+\section{Architecture}
+\subsection{Stack}
+\begin{itemize}[leftmargin=*]
+  \item Frontend: React 18 + Vite.
+  \item Routing: \texttt{react-router-dom} (nested routes).
+  \item State: React hooks and outlet context (no Redux at this stage).
+  \item Persistence: \texttt{localStorage}.
+\end{itemize}
+
+\subsection{Source Layout}
+\begin{itemize}[leftmargin=*]
+  \item \texttt{src/App.jsx}: top-level routes and shell.
+  \item \texttt{src/pages/Learn.jsx}: learning layout + manifest/progress context.
+  \item \texttt{src/pages/LanguageWorkspace.jsx}: language-level layout and shared state.
+  \item \texttt{src/pages/LessonsPage.jsx}: lesson browsing and preview.
+  \item \texttt{src/pages/ReviewPage.jsx}: due queue and review launch.
+  \item \texttt{src/pages/ProgressPage.jsx}: tracked item metrics.
+  \item \texttt{src/components/LessonRunner.jsx}: activity runtime.
+  \item \texttt{src/utils/progress.js}: spaced repetition and summaries.
+  \item \texttt{src/utils/lesson.js}: activity generation.
+  \item \texttt{src/utils/pronunciation.js}: Web Speech playback wrapper.
+\end{itemize}
+
+\section{Routing and Subpages}
+The learning area is now route-nested to reduce page complexity and support future scale:
+\begin{itemize}[leftmargin=*]
+  \item \texttt{/learn}: language landing selector.
+  \item \texttt{/learn/:language}: redirect to default level and lessons tab.
+  \item \texttt{/learn/:language/:level/lessons}: lesson browsing.
+  \item \texttt{/learn/:language/:level/review}: due-review queue.
+  \item \texttt{/learn/:language/:level/progress}: learner metrics.
+\end{itemize}
+
+\section{Data Model}
+\subsection{Manifest}
+\texttt{public/data/processed/manifest.json} maps language/level bundles to files:
+\begin{itemize}[leftmargin=*]
+  \item \texttt{language}: e.g., \texttt{fr}, \texttt{it}
+  \item \texttt{level}: e.g., \texttt{A1}
+  \item \texttt{path}: bundle JSON path
+\end{itemize}
+
+\subsection{Bundle Schema}
+Each bundle file contains:
+\begin{itemize}[leftmargin=*]
+  \item \texttt{units[]} $\rightarrow$ \texttt{lessons[]} $\rightarrow$ \texttt{items[]}
+  \item Item fields: \texttt{id}, \texttt{text}, \texttt{translation}, \texttt{type},
+  \texttt{pos}, \texttt{tags}, \texttt{source}, \texttt{license}, \texttt{attribution}
+\end{itemize}
+
+\subsection{Progress Schema}
+Progress is stored as keyed entries in \texttt{localStorage}:
+\begin{itemize}[leftmargin=*]
+  \item Global key: \texttt{language-studio-progress}
+  \item Item key format: \texttt{<language>:<itemId>}
+  \item Fields: strength, attempts, correct, lastSeen, nextDue, lastResult
+\end{itemize}
+
+\section{Spaced Repetition Logic}
+Current interval ladder is deterministic and local-only:
+\begin{itemize}[leftmargin=*]
+  \item Strength index controls next due delay.
+  \item Correct answers increment strength; incorrect answers decrement strength.
+  \item Review queue selects items where \texttt{nextDue <= now}.
+\end{itemize}
+
+\begin{table}[h]
+\centering
+\begin{tabular}{@{}ll@{}}
+\toprule
+Strength & Next Review Delay \\
+\midrule
+0 & immediate \\
+1 & 6 hours \\
+2 & 24 hours \\
+3 & 3 days \\
+4 & 7 days \\
+5 & 14 days \\
+\bottomrule
+\end{tabular}
+\caption{Current review intervals}
+\end{table}
+
+\section{Pronunciation Subsystem}
+Pronunciation uses the browser Web Speech synthesis API:
+\begin{itemize}[leftmargin=*]
+  \item Utility: \texttt{src/utils/pronunciation.js}
+  \item Voice mapping: \texttt{fr -> fr-FR}, \texttt{it -> it-IT}
+  \item Playback controls in lessons, review queue, and session runner.
+\end{itemize}
+
+This design has no external key management and no backend dependency. Quality depends
+on client OS/browser voice availability.
+
+\section{Why No Redux Yet}
+Redux is deferred because current state domains are localized by route boundary:
+\begin{itemize}[leftmargin=*]
+  \item Learn-level: manifest and progress context.
+  \item Language-level: active bundle, lesson selection, session state.
+\end{itemize}
+For current scope, hook state plus outlet context is lower overhead and adequate.
+
+\section{Scalability Requirements (Content)}
+The immediate bottleneck is lesson volume, not runtime architecture. To add far more
+lessons per language:
+\begin{enumerate}[leftmargin=*]
+  \item Add more bundle files by level (A2, B1, B2) and update manifest.
+  \item Add content generation/normalization scripts in \texttt{scripts/data/}.
+  \item Enforce validation checks for duplicate IDs, missing fields, and provenance.
+  \item Add test fixtures for bundle compatibility with activity generation.
+\end{enumerate}
+
+\section{Operational Notes}
+\begin{itemize}[leftmargin=*]
+  \item Build command: \texttt{npm run build}
+  \item Dev command: \texttt{npm run dev}
+  \item Data path served by Vite: \texttt{public/data/processed/}
+\end{itemize}
+
+\section{Known Gaps}
+\begin{itemize}[leftmargin=*]
+  \item No backend persistence or account sync.
+  \item No pronunciation scoring (TTS only, no STT evaluation).
+  \item No automated dataset ingestion pipeline yet.
+  \item Current published manifest contains A1 through C1.
+\end{itemize}
+
+\section{Recommended Next Milestones}
+\begin{enumerate}[leftmargin=*]
+  \item Content milestone: publish C2 starter bundles for both languages.
+  \item Assessment milestone: add pronunciation scoring with server STT endpoint.
+  \item Reliability milestone: add route/component tests and bundle schema validation.
+  \item Product milestone: account-based progress sync.
+\end{enumerate}
+
+\end{document}

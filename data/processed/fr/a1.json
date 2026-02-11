@@ -1,0 +1,294 @@
+{
+  "language": "fr",
+  "level": "A1",
+  "units": [
+    {
+      "id": "fr_a1_u1",
+      "title": "Greetings",
+      "lessons": [
+        {
+          "id": "fr_a1_u1_l1",
+          "title": "Hello and Goodbye",
+          "items": [
+            {
+              "id": "fr_bonjour",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "Bonjour",
+              "translation": "Hello",
+              "pos": "interjection",
+              "tags": ["A1", "greetings"]
+            },
+            {
+              "id": "fr_salut",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "Salut",
+              "translation": "Hi",
+              "pos": "interjection",
+              "tags": ["A1", "greetings"]
+            },
+            {
+              "id": "fr_au_revoir",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "Au revoir",
+              "translation": "Goodbye",
+              "pos": "phrase",
+              "tags": ["A1", "greetings"]
+            },
+            {
+              "id": "fr_a_bientot",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "À bientôt",
+              "translation": "See you soon",
+              "pos": "phrase",
+              "tags": ["A1", "greetings"]
+            },
+            {
+              "id": "fr_bonsoir",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "Bonsoir",
+              "translation": "Good evening",
+              "pos": "interjection",
+              "tags": ["A1", "greetings"]
+            }
+          ]
+        },
+        {
+          "id": "fr_a1_u1_l2",
+          "title": "Introductions",
+          "items": [
+            {
+              "id": "fr_je_mappelle",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "Je m'appelle ...",
+              "translation": "My name is ...",
+              "pos": "phrase",
+              "tags": ["A1", "introductions"]
+            },
+            {
+              "id": "fr_comment_ca_va",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "Comment ça va ?",
+              "translation": "How are you?",
+              "pos": "phrase",
+              "tags": ["A1", "introductions"]
+            },
+            {
+              "id": "fr_ca_va_bien",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "Ça va bien.",
+              "translation": "I am fine.",
+              "pos": "phrase",
+              "tags": ["A1", "introductions"]
+            },
+            {
+              "id": "fr_enchante",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "Enchanté.",
+              "translation": "Nice to meet you.",
+              "pos": "phrase",
+              "tags": ["A1", "introductions"]
+            },
+            {
+              "id": "fr_et_vous",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "Et vous ?",
+              "translation": "And you? (formal)",
+              "pos": "phrase",
+              "tags": ["A1", "introductions"]
+            },
+            {
+              "id": "fr_et_toi",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "Et toi ?",
+              "translation": "And you? (informal)",
+              "pos": "phrase",
+              "tags": ["A1", "introductions"]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr_a1_u2",
+      "title": "Basics",
+      "lessons": [
+        {
+          "id": "fr_a1_u2_l1",
+          "title": "Please and Thanks",
+          "items": [
+            {
+              "id": "fr_merci",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "word",
+              "text": "Merci",
+              "translation": "Thank you",
+              "pos": "interjection",
+              "tags": ["A1", "polite"]
+            },
+            {
+              "id": "fr_merci_beaucoup",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "Merci beaucoup",
+              "translation": "Thank you very much",
+              "pos": "phrase",
+              "tags": ["A1", "polite"]
+            },
+            {
+              "id": "fr_sil_vous_plait",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "S'il vous plaît",
+              "translation": "Please (formal)",
+              "pos": "phrase",
+              "tags": ["A1", "polite"]
+            },
+            {
+              "id": "fr_sil_te_plait",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "S'il te plaît",
+              "translation": "Please (informal)",
+              "pos": "phrase",
+              "tags": ["A1", "polite"]
+            },
+            {
+              "id": "fr_de_rien",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "phrase",
+              "text": "De rien",
+              "translation": "You are welcome",
+              "pos": "phrase",
+              "tags": ["A1", "polite"]
+            }
+          ]
+        },
+        {
+          "id": "fr_a1_u2_l2",
+          "title": "Numbers 1-5",
+          "items": [
+            {
+              "id": "fr_un",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "word",
+              "text": "un",
+              "translation": "one",
+              "pos": "number",
+              "tags": ["A1", "numbers"]
+            },
+            {
+              "id": "fr_deux",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "word",
+              "text": "deux",
+              "translation": "two",
+              "pos": "number",
+              "tags": ["A1", "numbers"]
+            },
+            {
+              "id": "fr_trois",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "word",
+              "text": "trois",
+              "translation": "three",
+              "pos": "number",
+              "tags": ["A1", "numbers"]
+            },
+            {
+              "id": "fr_quatre",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "word",
+              "text": "quatre",
+              "translation": "four",
+              "pos": "number",
+              "tags": ["A1", "numbers"]
+            },
+            {
+              "id": "fr_cinq",
+              "source": "curated",
+              "license": "Proprietary (app-owned)",
+              "attribution": "Created in-house",
+              "language": "fr",
+              "type": "word",
+              "text": "cinq",
+              "translation": "five",
+              "pos": "number",
+              "tags": ["A1", "numbers"]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

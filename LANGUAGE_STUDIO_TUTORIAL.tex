@@ -1,0 +1,722 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{hyperref}
+\usepackage{enumitem}
+\usepackage{xcolor}
+\usepackage{listings}
+\usepackage{longtable}
+\usepackage{setspace}
+\usepackage{fancyhdr}
+\usepackage{titlesec}
+
+\setstretch{1.12}
+\setlength{\parskip}{0.6em}
+\setlength{\parindent}{0pt}
+
+\definecolor{codebg}{RGB}{245,245,245}
+\definecolor{codekw}{RGB}{0,60,140}
+\definecolor{codecmt}{RGB}{100,100,100}
+\definecolor{codestr}{RGB}{120,20,20}
+
+\lstdefinestyle{appcode}{
+  backgroundcolor=\color{codebg},
+  basicstyle=\ttfamily\small,
+  keywordstyle=\color{codekw}\bfseries,
+  commentstyle=\color{codecmt},
+  stringstyle=\color{codestr},
+  showstringspaces=false,
+  breaklines=true,
+  frame=single,
+  rulecolor=\color{black!20}
+}
+
+\lstset{style=appcode}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{Language Studio Tutorial}
+\fancyhead[R]{\thepage}
+
+\titleformat{\section}{\large\bfseries}{}{0em}{}
+\titleformat{\subsection}{\normalsize\bfseries}{}{0em}{}
+
+\title{Language Studio Programming Tutorial\\
+\large From JavaScript and HTML Foundations to a Full React App}
+\author{Project Companion Guide}
+\date{\today}
+
+\begin{document}
+\maketitle
+\tableofcontents
+\newpage
+
+\section*{How To Use This Tutorial}
+\addcontentsline{toc}{section}{How To Use This Tutorial}
+This tutorial assumes you already understand the basics of HTML and JavaScript syntax and now want
+clear project-level understanding. We focus on the real code in this repository and explain how each
+piece maps to concepts you already know.
+
+The app we are studying is a language learning platform with these core ideas:
+\begin{itemize}[leftmargin=*]
+  \item React components render the interface.
+  \item React Router controls page and subpage navigation.
+  \item Local JSON bundles provide lesson content.
+  \item Local storage tracks learning progress.
+  \item Browser speech synthesis provides pronunciation playback.
+\end{itemize}
+
+Read in order for a complete path from fundamentals to advanced implementation details.
+
+\newpage
+\section{Lesson 1: From Static HTML to an App Architecture}
+In a static HTML site, you write a page and the browser displays it directly. In this project, we still
+start with HTML, but we use one small shell page and let JavaScript build the interface dynamically.
+
+Your HTML knowledge is still essential:
+\begin{itemize}[leftmargin=*]
+  \item There is a single root element where the app mounts.
+  \item CSS classes and semantic structure still matter.
+  \item Browser events and network requests still work the same.
+\end{itemize}
+
+The difference is architectural: instead of many hand-authored HTML pages, we create reusable components
+that render based on state and route.
+
+Project tie-in:
+\begin{itemize}[leftmargin=*]
+  \item \texttt{index.html} is the shell page.
+  \item \texttt{src/main.jsx} mounts React into \texttt{<div id="root">}.
+  \item \texttt{src/App.jsx} contains the top-level interface and routing.
+\end{itemize}
+
+Think of React as a layer that generates HTML for you from JavaScript state.
+
+\newpage
+\section{Lesson 2: The Entry Point and Mounting Flow}
+In plain JavaScript, you might run code after \texttt{DOMContentLoaded}. In React, the flow is similar,
+but cleaner and centralized.
+
+The current entry file is:
+\begin{lstlisting}[language=Java]
+import React from "react";
+import { createRoot } from "react-dom/client";
+import App from "./App.jsx";
+import "./styles.css";
+
+createRoot(document.getElementById("root")).render(
+  <React.StrictMode>
+    <App />
+  </React.StrictMode>
+);
+\end{lstlisting}
+
+Key mapping to what you know:
+\begin{itemize}[leftmargin=*]
+  \item \texttt{document.getElementById("root")} is familiar DOM targeting.
+  \item \texttt{createRoot(...).render(...)} is React's mount call.
+  \item \texttt{App} is your root component, like your main page template.
+\end{itemize}
+
+This pattern gives one reliable boot sequence every time the app loads.
+
+\newpage
+\section{Lesson 3: JSX Is HTML-Like, But It Is JavaScript}
+JSX looks like HTML, but it is JavaScript syntax compiled into function calls.
+
+What remains familiar:
+\begin{itemize}[leftmargin=*]
+  \item Tags become rendered HTML elements.
+  \item Class names still map to CSS classes.
+  \item Structure and hierarchy still matter.
+\end{itemize}
+
+What changes:
+\begin{itemize}[leftmargin=*]
+  \item You can embed variables with braces: \texttt{\{value\}}.
+  \item You can render conditionally with JavaScript expressions.
+  \item You can map arrays into repeated UI nodes.
+\end{itemize}
+
+In this app, JSX appears in every page component. For example, the navigation and route layout in
+\texttt{src/App.jsx} are JSX structures driven by JavaScript values.
+
+Mental model: if HTML is static markup, JSX is programmable markup.
+
+\newpage
+\section{Lesson 4: Components as Reusable Functions}
+A React component is a function that returns UI. If you know JavaScript functions, you already know the core idea.
+
+Simple pattern:
+\begin{lstlisting}[language=Java]
+export default function Home() {
+  return (
+    <div className="page">
+      <h1>Learn French and Italian</h1>
+    </div>
+  );
+}
+\end{lstlisting}
+
+Why components matter in this project:
+\begin{itemize}[leftmargin=*]
+  \item Each major page is isolated in \texttt{src/pages/}.
+  \item Shared behavior is encapsulated in \texttt{LessonRunner.jsx}.
+  \item Utilities are separated in \texttt{src/utils/}.
+\end{itemize}
+
+This decomposition keeps the app maintainable as lesson content expands from A1 to C1.
+
+\newpage
+\section{Lesson 5: Props and Composition}
+Props are just function arguments for components. Instead of hardcoding everything, parent components pass data down.
+
+Example from the runner usage:
+\begin{lstlisting}[language=Java]
+<LessonRunner
+  session={session}
+  onExit={() => setSession(null)}
+  onRestart={...}
+  onComplete={handleComplete}
+/>
+\end{lstlisting}
+
+Interpretation:
+\begin{itemize}[leftmargin=*]
+  \item \texttt{session} is data.
+  \item \texttt{onExit}, \texttt{onRestart}, \texttt{onComplete} are callbacks.
+  \item Child component controls interaction, parent controls ownership of state.
+\end{itemize}
+
+This parent-child contract is one of the most important patterns in React applications.
+
+\newpage
+\section{Lesson 6: Routing Basics}
+In multi-page HTML, each URL usually maps to a physical file. In React Router, URLs map to components.
+
+Core setup in \texttt{src/App.jsx}:
+\begin{lstlisting}[language=Java]
+<Routes>
+  <Route path="/" element={<Home />} />
+  <Route path="/learn" element={<Learn />}>
+    ...
+  </Route>
+</Routes>
+\end{lstlisting}
+
+Concept bridge:
+\begin{itemize}[leftmargin=*]
+  \item URL path still identifies page context.
+  \item Rendering is now handled by React in one runtime app.
+  \item Navigation can happen without full page reload.
+\end{itemize}
+
+This gives app-like flow while retaining clean URLs.
+
+\newpage
+\section{Lesson 7: Nested Routes for Subpages}
+Your current workspace uses nested routes heavily, which is a major structural improvement.
+
+Example:
+\begin{lstlisting}[language=Java]
+<Route path=":language/:level" element={<LanguageWorkspace />}>
+  <Route index element={<Navigate to="lessons" replace />} />
+  <Route path="lessons" element={<LessonsPage />} />
+  <Route path="review" element={<ReviewPage />} />
+  <Route path="progress" element={<ProgressPage />} />
+</Route>
+\end{lstlisting}
+
+This is equivalent to saying:
+\begin{itemize}[leftmargin=*]
+  \item One layout shell for a language level.
+  \item Three focused subpages for distinct tasks.
+\end{itemize}
+
+Nested routes reduce large monolithic page files and make each screen simpler.
+
+\newpage
+\section{Lesson 8: Dynamic URL Parameters}
+In HTML-only sites, dynamic URLs often require server templates. In React Router, client code can read parameters.
+
+Current pattern:
+\begin{lstlisting}[language=Java]
+const { language: languageParam, level: levelParam } = useParams();
+\end{lstlisting}
+
+Then normalized:
+\begin{lstlisting}[language=Java]
+const language = normalizeLanguage(languageParam);
+const routeLevel = normalizeLevel(levelParam);
+\end{lstlisting}
+
+Why normalize?
+\begin{itemize}[leftmargin=*]
+  \item Prevent casing bugs.
+  \item Keep manifest matching deterministic.
+  \item Avoid subtle route inconsistencies.
+\end{itemize}
+
+This is defensive programming and worth adopting everywhere URLs enter logic.
+
+\newpage
+\section{Lesson 9: Layout Routes and Outlet Context}
+The \texttt{Learn} page is a layout route. It loads manifest and shared progress state once, then exposes it to children.
+
+Pattern:
+\begin{lstlisting}[language=Java]
+<Outlet context={{ manifest, status, languages, progress, setProgress, getLanguageLabel }} />
+\end{lstlisting}
+
+Child pages read that context:
+\begin{lstlisting}[language=Java]
+const { manifest, progress } = useOutletContext();
+\end{lstlisting}
+
+This avoids prop drilling through many intermediate layers and keeps route-level ownership explicit.
+
+\newpage
+\section{Lesson 10: State with useState}
+\texttt{useState} gives mutable, reactive state in function components.
+
+Example from language workspace:
+\begin{lstlisting}[language=Java]
+const [bundle, setBundle] = useState(null);
+const [bundleStatus, setBundleStatus] = useState("idle");
+const [activeLessonId, setActiveLessonId] = useState(null);
+const [session, setSession] = useState(null);
+\end{lstlisting}
+
+State controls rendering branches directly:
+\begin{itemize}[leftmargin=*]
+  \item loading and error cards
+  \item active lesson selection
+  \item session runner visibility
+\end{itemize}
+
+React re-renders when state changes, so the UI always reflects current app data.
+
+\newpage
+\section{Lesson 11: Side Effects with useEffect}
+\texttt{useEffect} runs logic after render for tasks like fetch, storage sync, and redirects.
+
+Project examples:
+\begin{itemize}[leftmargin=*]
+  \item loading manifest data from JSON
+  \item saving active language to localStorage
+  \item redirecting invalid level URLs to default
+\end{itemize}
+
+One fetch pattern in this app:
+\begin{lstlisting}[language=Java]
+useEffect(() => {
+  let active = true;
+  const init = async () => { ... };
+  init();
+  return () => { active = false; };
+}, []);
+\end{lstlisting}
+
+The \texttt{active} flag prevents stale async responses from updating state after unmount.
+
+\newpage
+\section{Lesson 12: Asynchronous Data Loading}
+Instead of hardcoding all lesson content in JS files, this app fetches JSON from \texttt{/data/processed/...}.
+
+Flow:
+\begin{enumerate}[leftmargin=*]
+  \item Load \texttt{manifest.json}.
+  \item Select bundle path based on language and level.
+  \item Fetch bundle JSON.
+  \item Render pages from fetched data.
+\end{enumerate}
+
+Benefits:
+\begin{itemize}[leftmargin=*]
+  \item Content can scale independently of UI code.
+  \item New CEFR levels are data additions, not UI rewrites.
+  \item Validator can enforce schema before build.
+\end{itemize}
+
+This separation is one of the strongest architectural choices in the project.
+
+\newpage
+\section{Lesson 13: Derived Data with useMemo}
+\texttt{useMemo} caches expensive derived values and recomputes only when dependencies change.
+
+Examples:
+\begin{itemize}[leftmargin=*]
+  \item \texttt{levels} derived from manifest entries.
+  \item \texttt{lessons} flattened from units.
+  \item \texttt{progressSummary} derived from progress + items.
+\end{itemize}
+
+This avoids redundant computation every render and keeps code intention clear: these values are computed, not stored.
+
+Rule of thumb:
+\begin{itemize}[leftmargin=*]
+  \item Use \texttt{useState} for owned mutable values.
+  \item Use \texttt{useMemo} for deterministic derived values.
+\end{itemize}
+
+\newpage
+\section{Lesson 14: Local Persistence with localStorage}
+Progress survives refresh because it is persisted locally.
+
+Utility responsibilities in \texttt{src/utils/progress.js}:
+\begin{itemize}[leftmargin=*]
+  \item \texttt{loadProgress()} reads and validates stored JSON.
+  \item \texttt{saveProgress()} writes current progress.
+  \item Key format \texttt{<language>:<itemId>} isolates language scopes.
+\end{itemize}
+
+The Learn layout saves whenever progress changes:
+\begin{lstlisting}[language=Java]
+useEffect(() => {
+  saveProgress(progress);
+}, [progress]);
+\end{lstlisting}
+
+You can map this directly to vanilla JavaScript localStorage usage; React just makes updates declarative.
+
+\newpage
+\section{Lesson 15: Progress Algorithm and Spaced Review}
+The current review system is deterministic and readable.
+
+Strength intervals:
+\begin{itemize}[leftmargin=*]
+  \item 0: immediate
+  \item 1: 6 hours
+  \item 2: 24 hours
+  \item 3: 3 days
+  \item 4: 7 days
+  \item 5: 14 days
+\end{itemize}
+
+Update behavior:
+\begin{itemize}[leftmargin=*]
+  \item correct response increases strength
+  \item incorrect response decreases strength
+  \item next due date is recalculated from strength
+\end{itemize}
+
+This is implemented in \texttt{updateItemProgress(...)} and consumed by \texttt{summarizeProgress(...)}.
+
+\newpage
+\section{Lesson 16: The Content Schema}
+Every bundle has predictable structure:
+\begin{lstlisting}[language=Java]
+{
+  "language": "fr",
+  "level": "B2",
+  "units": [
+    {
+      "id": "...",
+      "title": "...",
+      "lessons": [
+        {
+          "id": "...",
+          "title": "...",
+          "items": [ ... ]
+        }
+      ]
+    }
+  ]
+}
+\end{lstlisting}
+
+Each item includes source, license, attribution, and language metadata. That provenance work is critical if
+content growth continues.
+
+You now have A1 through C1 for French and Italian. This schema made that expansion straightforward.
+
+\newpage
+\section{Lesson 17: Lesson Activity Generation}
+Raw content items become practice activities via \texttt{buildLessonActivities(...)} in \texttt{src/utils/lesson.js}.
+
+The function currently creates:
+\begin{itemize}[leftmargin=*]
+  \item flashcards
+  \item multiple choice prompts
+  \item typed-answer prompts (for eligible short items)
+\end{itemize}
+
+This is a great example of transforming domain data into interaction data. Your items are stable facts.
+Activities are dynamic exercise views generated from those facts.
+
+Design advantage: if you later add new activity types, you can extend this transformation layer without
+rewriting bundle schema.
+
+\newpage
+\section{Lesson 18: Session Runner as a State Machine}
+The session runner is effectively a state machine:
+\begin{itemize}[leftmargin=*]
+  \item current step index
+  \item response collection
+  \item correctness feedback
+  \item completion summary
+\end{itemize}
+
+Core transitions:
+\begin{itemize}[leftmargin=*]
+  \item \texttt{handleChoice}, \texttt{handleCheck}, \texttt{handleRate} record responses
+  \item \texttt{goNext} advances to next activity
+  \item completion triggers \texttt{onComplete}
+\end{itemize}
+
+This architecture is robust because transitions are explicit and traceable.
+
+\newpage
+\section{Lesson 19: Review Queue as a Subpage}
+Review now has its own route: \texttt{/learn/:language/:level/review}.
+
+Why this is better than one giant page:
+\begin{itemize}[leftmargin=*]
+  \item Clear user intent by URL.
+  \item Smaller component responsibility.
+  \item Easier testing and debugging.
+\end{itemize}
+
+In \texttt{ReviewPage.jsx}, due items are listed and pronunciation can be played before starting a review session.
+This gives users a preparation mode before full interaction.
+
+\newpage
+\section{Lesson 20: Progress Subpage Design}
+The progress screen summarizes tracked items, due counts, and per-item metrics.
+
+Key metrics shown:
+\begin{itemize}[leftmargin=*]
+  \item attempts
+  \item correct answers
+  \item accuracy percentage
+  \item strength level
+  \item next due timestamp
+\end{itemize}
+
+This view directly reflects the local progress map and demonstrates how to turn low-level state into
+human-readable learning analytics.
+
+\newpage
+\section{Lesson 21: Pronunciation with Web Speech API}
+Pronunciation uses browser speech synthesis in \texttt{src/utils/pronunciation.js}.
+
+Core points:
+\begin{itemize}[leftmargin=*]
+  \item Detect support with \texttt{canSpeak()}.
+  \item Select locale mapping (\texttt{fr-FR}, \texttt{it-IT}).
+  \item Call \texttt{speechSynthesis.speak(...)} with current text.
+\end{itemize}
+
+This was a pragmatic choice because it avoids backend infrastructure and keys while still giving immediate
+value to learners.
+
+\newpage
+\section{Lesson 22: CSS and Visual System}
+Even with React, CSS remains fundamental. This project uses one main stylesheet with:
+\begin{itemize}[leftmargin=*]
+  \item reusable utility classes
+  \item card and layout patterns
+  \item responsive breakpoints
+  \item specific classes for lesson and progress views
+\end{itemize}
+
+You can read \texttt{src/styles.css} as a design system document: variables at top, component-like class groups,
+then media-query overrides.
+
+The mental model is familiar from HTML+CSS projects, just applied consistently across component-driven markup.
+
+\newpage
+\section{Lesson 23: Data Validation Before Build}
+You added a key reliability layer: \texttt{scripts/data/validate-bundles.mjs}.
+
+What it enforces:
+\begin{itemize}[leftmargin=*]
+  \item manifest shape and uniqueness
+  \item bundle existence and parseability
+  \item language/level consistency
+  \item non-empty units, lessons, and items
+  \item required item fields
+  \item duplicate item ID detection in each language scope
+\end{itemize}
+
+This script runs in \texttt{prebuild}, so invalid data blocks deployment early.
+
+\newpage
+\section{Lesson 24: NPM Scripts and Build Pipeline}
+Current script flow in \texttt{package.json}:
+\begin{lstlisting}[language=Java]
+"scripts": {
+  "dev": "vite",
+  "validate:data": "node scripts/data/validate-bundles.mjs",
+  "prebuild": "npm run validate:data",
+  "build": "vite build",
+  "preview": "vite preview"
+}
+\end{lstlisting}
+
+Pipeline meaning:
+\begin{itemize}[leftmargin=*]
+  \item \texttt{npm run dev}: local development server
+  \item \texttt{npm run build}: validation plus production bundle
+  \item \texttt{npm run preview}: inspect built output
+\end{itemize}
+
+This is a professional baseline: quality gate before artifact generation.
+
+\newpage
+\section{Lesson 25: Adding a New CEFR Layer}
+You already followed this pattern while adding B2 and C1.
+
+Checklist:
+\begin{enumerate}[leftmargin=*]
+  \item Create \texttt{fr/<level>.json} and \texttt{it/<level>.json} bundles.
+  \item Add entries to \texttt{manifest.json}.
+  \item Run \texttt{npm run validate:data}.
+  \item Run \texttt{npm run build}.
+\end{enumerate}
+
+Because routes derive levels from manifest, the UI automatically exposes new levels without route code changes.
+That is strong design: new content should not require UI rewiring.
+
+\newpage
+\section{Lesson 26: Debugging Strategy}
+A practical debugging flow for this codebase:
+\begin{enumerate}[leftmargin=*]
+  \item Reproduce using concrete URL (example: \texttt{/learn/fr/C1/lessons}).
+  \item Check manifest entry for the route level.
+  \item Check bundle file exists and parses.
+  \item Confirm validation script output.
+  \item Use browser devtools to inspect network fetch status.
+\end{enumerate}
+
+If UI is blank, verify state branch conditions in \texttt{LanguageWorkspace.jsx}:
+\begin{itemize}[leftmargin=*]
+  \item \texttt{manifestStatus}
+  \item \texttt{bundleStatus}
+  \item \texttt{languageExists}
+\end{itemize}
+
+\newpage
+\section{Lesson 27: Refactoring in Small Steps}
+When improving structure, use this pattern:
+\begin{enumerate}[leftmargin=*]
+  \item Extract one subpage from a large component.
+  \item Keep inputs explicit via props or outlet context.
+  \item Compile and run validation after each extraction.
+\end{enumerate}
+
+You already did this moving from one large language page to:
+\begin{itemize}[leftmargin=*]
+  \item \texttt{LessonsPage.jsx}
+  \item \texttt{ReviewPage.jsx}
+  \item \texttt{ProgressPage.jsx}
+\end{itemize}
+
+That is the right scaling move and should continue as features grow.
+
+\newpage
+\section{Lesson 28: Mapping Book Knowledge to This Project}
+If you recently finished JavaScript and HTML material, map concepts like this:
+\begin{longtable}{p{0.32\textwidth}p{0.62\textwidth}}
+\textbf{What You Learned} & \textbf{Where It Appears Here} \\
+DOM targeting & \texttt{document.getElementById("root")} in \texttt{main.jsx} \\
+Functions & Every component and utility function \\
+Objects and arrays & Manifest and bundle JSON data \\
+Events & Button handlers in lessons and runner \\
+Local storage & Progress persistence utilities \\
+Fetch API & Manifest and bundle loading \\
+Modular code & \texttt{import}/\texttt{export} across \texttt{src/} \\
+\end{longtable}
+
+React does not replace fundamentals; it organizes them.
+
+\newpage
+\section{Lesson 29: A Practical Feature Exercise}
+Exercise: add a \texttt{favorites} feature for lesson items.
+
+Suggested implementation:
+\begin{enumerate}[leftmargin=*]
+  \item Add \texttt{favorites} map in local storage utility.
+  \item Add a toggle button in \texttt{LessonsPage.jsx} item cards.
+  \item Add a new subpage \texttt{/learn/:language/:level/favorites}.
+  \item Filter items by favorite flag.
+\end{enumerate}
+
+Why this is a good exercise:
+\begin{itemize}[leftmargin=*]
+  \item touches state, persistence, routing, and UI composition
+  \item follows established project patterns
+  \item reinforces data-flow thinking
+\end{itemize}
+
+\newpage
+\section{Lesson 30: Capstone Walkthrough and Nightly Checklist}
+Before ending a work session, run this checklist:
+\begin{enumerate}[leftmargin=*]
+  \item Validate content: \texttt{npm run validate:data}
+  \item Build app: \texttt{npm run build}
+  \item Smoke-test key URLs:
+\end{enumerate}
+
+\begin{lstlisting}[language=Java]
+/
+/learn
+/learn/fr/A1/lessons
+/learn/fr/C1/progress
+/learn/it/B2/review
+\end{lstlisting}
+
+Session quality checklist:
+\begin{itemize}[leftmargin=*]
+  \item Did we keep one source of truth for data?
+  \item Did we avoid duplicating logic across subpages?
+  \item Did we preserve manifest-driven routing behavior?
+  \item Did we keep validation and build passing?
+\end{itemize}
+
+If all four are true, your session was technically strong.
+
+\newpage
+\section*{Appendix A: Current Project File Map}
+\addcontentsline{toc}{section}{Appendix A: Current Project File Map}
+\begin{itemize}[leftmargin=*]
+  \item \texttt{src/main.jsx} --- mount entry point
+  \item \texttt{src/App.jsx} --- route tree and app shell
+  \item \texttt{src/pages/Learn.jsx} --- learning layout and shared context
+  \item \texttt{src/pages/LanguageWorkspace.jsx} --- language-level layout and session wiring
+  \item \texttt{src/pages/LessonsPage.jsx} --- lesson browsing and preview
+  \item \texttt{src/pages/ReviewPage.jsx} --- due-review queue
+  \item \texttt{src/pages/ProgressPage.jsx} --- local progress metrics
+  \item \texttt{src/components/LessonRunner.jsx} --- activity session runtime
+  \item \texttt{src/utils/lesson.js} --- activity generation logic
+  \item \texttt{src/utils/progress.js} --- persistence and spaced repetition
+  \item \texttt{src/utils/pronunciation.js} --- Web Speech API wrapper
+  \item \texttt{public/data/processed/manifest.json} --- bundle index
+  \item \texttt{public/data/processed/fr/*.json} --- French bundles A1-C1
+  \item \texttt{public/data/processed/it/*.json} --- Italian bundles A1-C1
+  \item \texttt{scripts/data/validate-bundles.mjs} --- content quality gate
+\end{itemize}
+
+\newpage
+\section*{Appendix B: Command Quick Reference}
+\addcontentsline{toc}{section}{Appendix B: Command Quick Reference}
+\begin{lstlisting}[language=bash]
+cd /Users/josechavez/Documents/language-studio
+npm install
+npm run dev
+npm run validate:data
+npm run build
+npm run preview
+\end{lstlisting}
+
+\section*{Appendix C: Suggested Next Steps}
+\addcontentsline{toc}{section}{Appendix C: Suggested Next Steps}
+\begin{enumerate}[leftmargin=*]
+  \item Add automated tests for utility functions in \texttt{src/utils/}.
+  \item Add server-side pronunciation scoring for speaking feedback.
+  \item Add account-based sync so progress survives device changes.
+  \item Add content generation scripts under \texttt{scripts/data/}.
+\end{enumerate}
+
+\end{document}
